@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page 81 - 07.3 Compare Suppliers &amp; Software Options · AI at Work</title>
+
+  <!-- Self-Hosted Fonts, Compiled Tailwind & Shared Styles (100% Offline Ready) -->
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/fonts.css" />
+  <link rel="stylesheet" href="../assets/css/tailwind.min.css" />
+  <link rel="stylesheet" href="../assets/css/ebook.css" />
+</head>
+<body data-page="81" data-section="MODULE 07 · 07.3 COMPARE SUPPLIERS & SOFTWARE" class="studio-bg min-h-screen flex flex-col selection:bg-emerald-500/30 selection:text-emerald-900">
+
+  <!-- ==================== A4 PAGE 81: 07.3 — COMPARE SUPPLIERS & SOFTWARE OPTIONS ==================== -->
+  <article id="a4-canvas" class="a4-sheet rounded-2xl overflow-hidden flex flex-col page-animate">
+
+    <!-- Shared Top Quick-Nav Bar -->
+    <div id="a4-top-nav"></div>
+
+    <!-- Main Content -->
+    <div class="flex-1 px-7 sm:px-10 py-6 flex flex-col gap-5">
+
+      <!-- Editorial Masthead -->
+      <div class="flex flex-wrap items-end justify-between gap-3 border-b border-slate-900/15 pb-3.5">
+        <div>
+          <span class="font-mono text-[9.5px] font-semibold uppercase tracking-[0.2em] text-cyan-700">Module 07 · Lesson 07.3</span>
+          <h1 class="font-serif text-[27px] sm:text-[31px] font-medium text-ink tracking-[-0.02em] leading-[1.1] mt-0.5">
+            07.3 - Compare Suppliers &amp; Software Options
+          </h1>
+          <p class="text-xs text-slate-600 mt-1 max-w-2xl leading-relaxed">
+            One of the highest-value office tasks you can hand to AI is turning three messy supplier quotes or software websites into a clean, weighted comparison table your manager can decide on in two minutes.
+          </p>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0 mb-0.5">
+          <span class="px-2.5 py-0.5 rounded-full text-[9.5px] font-medium bg-amber-50 text-amber-900 border border-amber-200/80">Operations &amp; Accounts</span>
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[9.5px] font-mono font-semibold bg-indigo-50 text-indigo-900 border border-indigo-200/80 uppercase">
+            <span class="w-1.5 h-1.5 rounded-full bg-indigo-600"></span>Try It
+          </span>
+        </div>
+      </div>
+
+      <!-- Step 1: Pick 5 Clear Criteria -->
+      <section>
+        <div class="flex items-baseline gap-2 mb-2">
+          <span class="font-serif italic text-base text-cyan-700">Step 1</span>
+          <h2 class="font-sans text-[11px] font-bold uppercase tracking-[0.14em] text-ink">Pick 5 Clear Criteria Before Prompting</h2>
+        </div>
+        <div class="editorial-card rounded-2xl p-4 grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-[11px] text-slate-600">
+          <div><strong class="text-ink">1. Total Annual Cost ($ / €):</strong> Including setup fees and local tax/VAT.</div>
+          <div><strong class="text-ink">2. Ease of Use:</strong> For non-technical office staff.</div>
+          <div><strong class="text-ink">3. Integrations:</strong> Works with M365 / Outlook / Excel / Xero.</div>
+          <div><strong class="text-ink">4. Regional Support &amp; Compliance:</strong> Data residency (EU/US/UK), GDPR/SOC 2, local hours.</div>
+          <div class="sm:col-span-2 pt-1.5 border-t border-slate-100"><strong class="text-ink">5. Key Limitations or Lock-In:</strong> 12-month contract, hidden per-user fees, cancellation notice.</div>
+        </div>
+      </section>
+
+      <!-- Step 2: Weighted Comparison Matrix Prompt -->
+      <section>
+        <div class="flex items-baseline gap-2 mb-2">
+          <span class="font-serif italic text-base text-emerald-700">Step 2</span>
+          <h2 class="font-sans text-[11px] font-bold uppercase tracking-[0.14em] text-ink">Run the Weighted Comparison Matrix Prompt</h2>
+        </div>
+        <div class="rounded-2xl bg-[#0B1220] text-slate-100 p-5 border border-white/10 shadow-lg editorial-grain overflow-hidden">
+          <div class="relative z-10 flex flex-wrap items-center justify-between gap-2 mb-3 pb-2 border-b border-white/10">
+            <span class="font-mono text-[9.5px] uppercase tracking-[0.18em] text-emerald-400 font-semibold">Weighted Comparison Matrix Prompt</span>
+            <button type="button" id="copy-matrix-btn"
+              class="px-3.5 py-1.5 rounded-lg bg-white hover:bg-emerald-50 text-slate-950 font-mono text-[10px] font-semibold transition">
+              Copy Comparison Matrix Prompt
+            </button>
+          </div>
+          <div class="relative z-10 font-mono text-[10.5px] leading-[1.68] space-y-1.5 text-slate-200">
+            <p>Build a clean comparison matrix in clear workplace English comparing these three options for a <span class="px-1 rounded bg-white/10">[Company size, e.g., 25-person]</span> office in [Country/Region]: <span class="text-cyan-300">[Option A]</span>, <span class="text-cyan-300">[Option B]</span>, and <span class="text-cyan-300">[Option C]</span>.</p>
+            <p class="text-emerald-300 font-semibold">Criteria (table rows):</p>
+            <ul class="list-disc pl-4 space-y-0.5 text-slate-200">
+              <li>Pricing Structure (in USD/EUR/local currency if publicly listed, otherwise mark "Quote required")</li>
+              <li>Ease of Use for Beginners · Microsoft 365 / Everyday Office Integrations</li>
+              <li>Data Residency (GDPR/SOC 2) &amp; Support Hours · Biggest Limitation / Watch-Out</li>
+            </ul>
+            <p><strong class="text-sky-300">Format:</strong> A clear 4-column table (Criteria | Option A | Option B | Option C), followed by 3 specific questions I should email each supplier before making a shortlist.</p>
+            <p><strong class="text-amber-300">Guardrail:</strong> Use only the quotes/facts I pasted below (or live verified vendor pages). Mark any unconfirmed detail as <strong>Verify with vendor</strong>.</p>
+            <p class="text-slate-400">My Anonymised Quote Notes: <span class="text-emerald-300">[Paste notes or leave blank if using Perplexity web search]</span></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pro Tip + Next CTA -->
+      <div class="mt-auto space-y-3">
+        <blockquote class="rounded-xl bg-cyan-50/70 border border-cyan-200/80 border-l-[3px] border-l-cyan-600 px-4 py-3.5">
+          <div class="font-mono text-[9px] font-semibold uppercase tracking-[0.18em] text-cyan-900 mb-1">Pro Tip</div>
+          <p class="text-[11.5px] text-ink leading-relaxed">
+            Never let AI pick the winner blindly. Ask it to highlight <strong>"Best for tight budgets"</strong>, <strong>"Best for Microsoft 365 teams"</strong>, and <strong>"What we still need to confirm."</strong>
+          </p>
+        </blockquote>
+
+        <div class="flex justify-end">
+          <a href="page-082.html"
+            class="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-xl bg-[#0B1220] hover:bg-slate-800 text-white font-semibold text-xs transition shadow-md">
+            <span>Next: Synthesise Findings Into Recommendations</span>
+            <span class="font-mono text-emerald-400">→ P.82</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Shared Footer -->
+    <div id="a4-footer"></div>
+  </article>
+
+  <script src="../assets/js/manifest.js"></script>
+  <script src="../assets/js/shell.js"></script>
+  <script>
+    const MATRIX_PROMPT = `Build a clean comparison matrix in clear workplace English comparing these three options for a [Company size, e.g., 25-person] office in [Country/Region]: [Option A], [Option B], and [Option C].
+Criteria (table rows):
+- Pricing Structure (in USD/EUR/local currency if publicly listed, otherwise mark "Quote required")
+- Ease of Use for Beginners
+- Microsoft 365 / Everyday Office Integrations
+- Data Residency (GDPR/SOC 2) & Support Hours
+- Biggest Limitation / Watch-Out
+Format: A clear 4-column table (Criteria | Option A | Option B | Option C), followed by 3 specific questions I should email each supplier before making a shortlist.
+Guardrail: Use only the quotes/facts I pasted below (or live verified vendor pages). Mark any unconfirmed detail as Verify with vendor.
+My Anonymised Quote Notes: [Paste notes or leave blank if using Perplexity web search]`;
+
+    document.getElementById('copy-matrix-btn').addEventListener('click', () => {
+      window.copyText(MATRIX_PROMPT, 'Weighted Comparison Matrix Prompt copied!');
+    });
+  </script>
+</body>
+</html>

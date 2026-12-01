@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page 62 — 05.4 Extract Action Lists &amp; Flag Missing Info · AI at Work</title>
+
+  <!-- Self-Hosted Fonts, Compiled Tailwind & Shared Styles (100% Offline Ready) -->
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/fonts.css" />
+  <link rel="stylesheet" href="../assets/css/tailwind.min.css" />
+  <link rel="stylesheet" href="../assets/css/ebook.css" />
+</head>
+<body data-page="62" data-section="MODULE 05 · 05.4 EXTRACT ACTION LISTS" class="studio-bg min-h-screen flex flex-col selection:bg-emerald-500/30 selection:text-emerald-900">
+
+  <!-- ==================== A4 PAGE 62: 05.4 — EXTRACT ACTION LISTS & FLAG MISSING INFO ==================== -->
+  <article id="a4-canvas" class="a4-sheet rounded-2xl overflow-hidden flex flex-col page-animate">
+
+    <!-- Shared Top Quick-Nav Bar -->
+    <div id="a4-top-nav"></div>
+
+    <!-- Main Content -->
+    <div class="flex-1 px-7 sm:px-10 py-6 flex flex-col gap-5">
+
+      <!-- Editorial Masthead -->
+      <div class="flex flex-wrap items-end justify-between gap-3 border-b border-slate-900/15 pb-3.5">
+        <div>
+          <span class="font-mono text-[9.5px] font-semibold uppercase tracking-[0.2em] text-violet-700">Module 05 · Lesson 05.4</span>
+          <h1 class="font-serif text-[27px] sm:text-[31px] font-medium text-ink tracking-[-0.02em] leading-[1.1] mt-0.5">
+            05.4 - Extract Action Lists &amp; Flag Missing Info
+          </h1>
+          <p class="text-xs text-slate-600 mt-1 max-w-2xl leading-relaxed">
+            A meeting summary without clear owners is just a diary entry. The real power move is prompting AI to build an <strong>Action Table</strong> and a separate <strong>Missing Info Box</strong> so orphaned tasks never fall through the cracks.
+          </p>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0 mb-0.5">
+          <span class="px-2.5 py-0.5 rounded-full text-[9.5px] font-medium bg-emerald-50 text-emerald-900 border border-emerald-200/80">All Roles</span>
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[9.5px] font-mono font-semibold bg-emerald-50 text-emerald-900 border border-emerald-200/80 uppercase">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>Save · Desk Ref
+          </span>
+        </div>
+      </div>
+
+      <!-- The Action-Extractor Prompt -->
+      <section class="rounded-2xl bg-[#0B1220] text-slate-100 p-5 border border-white/10 shadow-lg editorial-grain overflow-hidden">
+        <div class="relative z-10 flex flex-wrap items-center justify-between gap-2 mb-3 pb-2 border-b border-white/10">
+          <span class="font-mono text-[9.5px] uppercase tracking-[0.18em] text-emerald-400 font-semibold">The Action-Extractor Prompt</span>
+          <button type="button" id="copy-action-btn"
+            class="px-3.5 py-1.5 rounded-lg bg-white hover:bg-emerald-50 text-slate-950 font-mono text-[10px] font-semibold transition">
+            Copy Action-Extractor Prompt
+          </button>
+        </div>
+        <div class="relative z-10 font-mono text-[10.5px] leading-[1.7] space-y-2 text-slate-200">
+          <p>Review the anonymised meeting notes or transcript below and extract every follow-up task into a structured action tracker (clear workplace English).</p>
+          <p class="text-emerald-300 font-semibold">Format:</p>
+          <ul class="list-disc pl-4 space-y-1 text-slate-200">
+            <li><strong class="text-white">Confirmed Actions Table:</strong> Columns <span class="text-sky-300">Action Item | Confirmed Owner | Deadline | Status</span>.</li>
+            <li><strong class="text-amber-300">Gaps &amp; Clarifications Needed:</strong> Bullet list of every task that has no confirmed owner, no clear deadline, or conflicting information.</li>
+          </ul>
+          <p><strong class="text-rose-300">Strict Rule:</strong> Never guess who owns a task. If someone only said "we should probably do X", place it under Gaps &amp; Clarifications Needed with Owner marked as <strong>Unassigned</strong>.</p>
+          <p class="text-slate-400">Notes / Transcript: <span class="text-emerald-300">[Paste anonymised notes or fictional transcript here]</span></p>
+        </div>
+      </section>
+
+      <!-- Side-by-Side vs. Microsoft Teams Copilot -->
+      <section>
+        <h2 class="font-sans text-[11px] font-bold uppercase tracking-[0.14em] text-ink mb-2">Side-by-Side vs. Microsoft Teams Copilot</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-[11.5px]">
+          <div class="editorial-card rounded-xl p-4 border-t-2 border-t-emerald-600">
+            <div class="font-mono text-[9.5px] font-bold uppercase tracking-wider text-emerald-800 mb-1.5">Free Web Tools</div>
+            <p class="text-slate-600 leading-relaxed">
+              Paste your anonymised rough notes or a cleaned-up transcript excerpt-into ChatGPT, Claude, or Copilot using the prompt above.
+            </p>
+          </div>
+          <div class="editorial-card rounded-xl p-4 border-t-2 border-t-sky-600">
+            <div class="font-mono text-[9.5px] font-bold uppercase tracking-wider text-sky-800 mb-1.5">Paid Microsoft 365 Copilot in Teams</div>
+            <p class="text-slate-600 leading-relaxed">
+              When meeting transcription is turned on (with attendees' knowledge and in line with company policy), <strong>Intelligent Recap</strong> automatically generates meeting notes and suggested follow-up tasks directly inside Teams. Still verify every owner and date-Teams can mishear regional accents or attribute a casual remark as a real commitment!
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- The 10-Second Send Habit + Next CTA -->
+      <div class="mt-auto space-y-3">
+        <blockquote class="rounded-xl bg-violet-50/70 border border-violet-200/80 border-l-[3px] border-l-violet-600 px-4 py-3.5">
+          <div class="font-mono text-[9px] font-semibold uppercase tracking-[0.18em] text-violet-900 mb-1">The 10-Second Send Habit</div>
+          <p class="text-[12px] text-ink leading-relaxed">
+            Email the Action Table to attendees within 15 minutes of the call ending, highlighting the <strong>Unassigned</strong> lines in bold so someone claims them while the meeting is still fresh.
+          </p>
+        </blockquote>
+
+        <div class="flex justify-end">
+          <a href="page-063.html"
+            class="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-xl bg-rose-700 hover:bg-rose-800 text-white font-semibold text-xs transition shadow-md">
+            <span>Test Your Eye: Transcript-to-Actions Red-Pen Test</span>
+            <span class="font-mono text-rose-200">→ P.63</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Shared Footer -->
+    <div id="a4-footer"></div>
+  </article>
+
+  <script src="../assets/js/manifest.js"></script>
+  <script src="../assets/js/shell.js"></script>
+  <script>
+    const ACTION_PROMPT = `Review the anonymised meeting notes or transcript below and extract every follow-up task into a structured action tracker (clear workplace English).
+Format:
+- Confirmed Actions Table: Columns Action Item | Confirmed Owner | Deadline | Status.
+- Gaps & Clarifications Needed: Bullet list of every task that has no confirmed owner, no clear deadline, or conflicting information.
+Strict Rule: Never guess who owns a task. If someone only said "we should probably do X", place it under Gaps & Clarifications Needed with Owner marked as Unassigned.
+Notes / Transcript: [Paste anonymised notes or fictional transcript here]`;
+
+    document.getElementById('copy-action-btn').addEventListener('click', () => {
+      window.copyText(ACTION_PROMPT, 'Action-Extractor Prompt copied!');
+    });
+  </script>
+</body>
+</html>

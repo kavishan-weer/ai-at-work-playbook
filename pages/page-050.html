@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page 50 - Interactive: Formula-Building Challenge · AI at Work</title>
+
+  <!-- Self-Hosted Fonts, Compiled Tailwind & Shared Styles (100% Offline Ready) -->
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/fonts.css" />
+  <link rel="stylesheet" href="../assets/css/tailwind.min.css" />
+  <link rel="stylesheet" href="../assets/css/ebook.css" />
+</head>
+<body data-page="50" data-section="MODULE 04 · FORMULA-BUILDING CHALLENGE" class="studio-bg min-h-screen flex flex-col selection:bg-emerald-500/30 selection:text-emerald-900">
+
+  <!-- ==================== A4 PAGE 50: INTERACTIVE CHALLENGE — BUILD 3 REAL FORMULAS ==================== -->
+  <article id="a4-canvas" class="a4-sheet rounded-2xl overflow-hidden flex flex-col page-animate">
+
+    <!-- Shared Top Quick-Nav Bar -->
+    <div id="a4-top-nav"></div>
+
+    <!-- Main Content -->
+    <div class="flex-1 px-7 sm:px-10 py-6 flex flex-col gap-4">
+
+      <!-- Editorial Masthead -->
+      <div class="flex flex-wrap items-end justify-between gap-3 border-b border-slate-900/15 pb-3.5">
+        <div>
+          <span class="font-mono text-[9.5px] font-semibold uppercase tracking-[0.2em] text-indigo-700">Module 04 · Hands-On Practice</span>
+          <h1 class="font-serif text-[28px] sm:text-[32px] font-medium text-ink tracking-[-0.02em] leading-[1.1] mt-0.5">
+            Interactive Challenge: Build 3 Real Formulas
+          </h1>
+          <p class="text-xs text-slate-600 mt-1 max-w-2xl leading-relaxed">
+            Open <strong>Tab 2 (Orders_Q3)</strong> in <code class="font-mono text-[10.5px] bg-slate-100 px-1 rounded text-ink">Module04_Global_Sales_Practice.xlsx</code> (or use the column layout below). Use AI to write each formula, test it in Excel, and record your working formula below.
+          </p>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0 mb-0.5">
+          <span class="px-2.5 py-0.5 rounded-full text-[9.5px] font-medium bg-amber-50 text-amber-900 border border-amber-200/80">Accounts &amp; Operations</span>
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[9.5px] font-mono font-semibold bg-indigo-50 text-indigo-900 border border-indigo-200/80 uppercase">
+            <span class="w-1.5 h-1.5 rounded-full bg-indigo-600"></span>Try It Challenge
+          </span>
+        </div>
+      </div>
+
+      <!-- Sheet Layout Reference Bar -->
+      <div class="rounded-xl bg-[#0B1220] text-slate-200 p-3.5 border border-white/10">
+        <div class="font-mono text-[9px] uppercase tracking-[0.18em] text-emerald-400 font-semibold mb-1.5">Sheet Layout · Orders_Q3 (Rows 2–120)</div>
+        <div class="flex flex-wrap gap-2 font-mono text-[10px]">
+          <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10"><strong class="text-white">Col A:</strong> Order ID</span>
+          <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10"><strong class="text-white">Col B:</strong> Region (New York, Dublin, Singapore)</span>
+          <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10"><strong class="text-white">Col C:</strong> Order Value ($)</span>
+          <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10"><strong class="text-white">Col D:</strong> Status (Delivered, Pending, Cancelled)</span>
+          <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10"><strong class="text-white">Col E:</strong> Product Code</span>
+        </div>
+      </div>
+
+      <!-- 3 Formula Challenges -->
+      <div class="space-y-3">
+
+        <!-- Challenge 1 -->
+        <section class="editorial-card rounded-xl p-4 border-l-[3px] border-l-emerald-600 space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <h2 class="font-sans font-bold text-xs text-ink"><span class="font-serif italic text-emerald-700 mr-1.5">Challenge 1</span>Count Pending New York Orders</h2>
+            <span class="font-mono text-[9px] text-emerald-800 bg-emerald-50 px-2 py-0.5 rounded">HINT: COUNTIFS</span>
+          </div>
+          <p class="text-[11.5px] text-slate-600 leading-snug">
+            <strong>Goal:</strong> Write a single formula to count how many rows have Region = "New York" AND Status = "Pending".
+          </p>
+          <input type="text" data-persist="mod04_formula_1" placeholder="=COUNTIFS(...)" class="ebook-input font-mono text-xs py-2" />
+          <div class="formula-sol hidden p-2.5 rounded-lg bg-emerald-50/80 border border-emerald-200 font-mono text-[11px] text-emerald-950">
+            <strong class="text-emerald-800">Working Formula:</strong> =COUNTIFS(B2:B120,"New York",D2:D120,"Pending")
+          </div>
+        </section>
+
+        <!-- Challenge 2 -->
+        <section class="editorial-card rounded-xl p-4 border-l-[3px] border-l-indigo-600 space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <h2 class="font-sans font-bold text-xs text-ink"><span class="font-serif italic text-indigo-700 mr-1.5">Challenge 2</span>Total Delivered Sales in Dublin</h2>
+            <span class="font-mono text-[9px] text-indigo-800 bg-indigo-50 px-2 py-0.5 rounded">HINT: SUMIFS</span>
+          </div>
+          <p class="text-[11.5px] text-slate-600 leading-snug">
+            <strong>Goal:</strong> Write a single formula to sum the dollar values in Column C (C2:C120) only where Region = "Dublin" and Status = "Delivered".
+          </p>
+          <input type="text" data-persist="mod04_formula_2" placeholder="=SUMIFS(...)" class="ebook-input font-mono text-xs py-2" />
+          <div class="formula-sol hidden p-2.5 rounded-lg bg-emerald-50/80 border border-emerald-200 font-mono text-[11px] text-emerald-950">
+            <strong class="text-emerald-800">Working Formula:</strong> =SUMIFS(C2:C120,B2:B120,"Dublin",D2:D120,"Delivered")
+          </div>
+        </section>
+
+        <!-- Challenge 3 -->
+        <section class="editorial-card rounded-xl p-4 border-l-[3px] border-l-amber-500 space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <h2 class="font-sans font-bold text-xs text-ink"><span class="font-serif italic text-amber-700 mr-1.5">Challenge 3</span>Look Up Product Name From Another Tab</h2>
+            <span class="font-mono text-[9px] text-amber-900 bg-amber-50 px-2 py-0.5 rounded">HINT: XLOOKUP</span>
+          </div>
+          <p class="text-[11.5px] text-slate-600 leading-snug">
+            <strong>Goal:</strong> In Column F (F2), pull the Product Name from a second tab called <code class="font-mono text-[10.5px]">PriceList</code> (where Product Code is in <code class="font-mono text-[10.5px]">PriceList!A2:A50</code> and Product Name is in <code class="font-mono text-[10.5px]">PriceList!B2:B50</code>). If a code is missing, display <strong>"Check Code"</strong> instead of <code class="font-mono text-[10.5px] text-rose-700">#N/A</code>.
+          </p>
+          <input type="text" data-persist="mod04_formula_3" placeholder="=XLOOKUP(...)" class="ebook-input font-mono text-xs py-2" />
+          <div class="formula-sol hidden p-2.5 rounded-lg bg-emerald-50/80 border border-emerald-200 font-mono text-[11px] text-emerald-950">
+            <strong class="text-emerald-800">Working Formula:</strong> =XLOOKUP(E2,PriceList!$A$2:$A$50,PriceList!$B$2:$B$50,"Check Code")
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Interactive Reveal / Jump Bar -->
+      <div class="mt-auto pt-2 flex flex-wrap items-center justify-between gap-2.5 p-3.5 rounded-xl bg-indigo-50/70 border border-indigo-200/80">
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" id="toggle-formulas-btn"
+            class="px-4 py-2 rounded-lg bg-indigo-700 hover:bg-indigo-800 text-white font-semibold text-xs shadow-sm transition">
+            Reveal Working Formulas Inline (Web)
+          </button>
+          <button type="button" onclick="navigateToPage(112)"
+            class="px-4 py-2 rounded-lg bg-white hover:bg-indigo-50 border border-indigo-300 text-indigo-900 font-semibold text-xs transition">
+            Check Formulas &amp; Explanations → P.112
+          </button>
+        </div>
+        <a href="page-051.html"
+          class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#0B1220] hover:bg-slate-800 text-white font-semibold text-xs transition">
+          <span>Next: Formula Doctor</span>
+          <span class="font-mono text-emerald-400">→ P.51</span>
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Shared Footer -->
+    <div id="a4-footer"></div>
+  </article>
+
+  <script src="../assets/js/manifest.js"></script>
+  <script src="../assets/js/shell.js"></script>
+  <script>
+    const btn = document.getElementById('toggle-formulas-btn');
+    const sols = document.querySelectorAll('.formula-sol');
+    let shown = false;
+    btn.addEventListener('click', () => {
+      shown = !shown;
+      sols.forEach(s => s.classList.toggle('hidden', !shown));
+      btn.textContent = shown ? 'Hide Working Formulas' : 'Reveal Working Formulas Inline (HTML)';
+    });
+  </script>
+</body>
+</html>

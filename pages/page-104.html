@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page 104 - Task 2: Spreadsheet Rescue · AI at Work</title>
+
+  <!-- Self-Hosted Fonts, Compiled Tailwind & Shared Styles (100% Offline Ready) -->
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/fonts.css" />
+  <link rel="stylesheet" href="../assets/css/tailwind.min.css" />
+  <link rel="stylesheet" href="../assets/css/ebook.css" />
+</head>
+<body data-page="104" data-section="MODULE 10 · TASK 2 SPREADSHEET RESCUE" class="studio-bg min-h-screen flex flex-col selection:bg-amber-500/30 selection:text-amber-900">
+
+  <!-- ==================== A4 PAGE 104: TASK 2 — SPREADSHEET RESCUE ==================== -->
+  <article id="a4-canvas" class="a4-sheet rounded-2xl overflow-hidden flex flex-col page-animate">
+
+    <!-- Shared Top Quick-Nav Bar -->
+    <div id="a4-top-nav"></div>
+
+    <!-- Main Content -->
+    <div class="flex-1 px-7 sm:px-10 py-5 flex flex-col gap-3.5">
+
+      <!-- Editorial Masthead -->
+      <div class="flex flex-wrap items-end justify-between gap-2 border-b border-slate-900/15 pb-2.5">
+        <div>
+          <span class="font-mono text-[9.5px] font-semibold uppercase tracking-[0.2em] text-amber-700">Harbour &amp; Co. Capstone &middot; Mission 2 of 5</span>
+          <h1 class="font-serif text-[25px] sm:text-[29px] font-medium text-ink tracking-[-0.02em] leading-[1.1] mt-0.5">
+            Task 2 - Spreadsheet Rescue
+          </h1>
+          <p class="text-[11px] text-slate-600 mt-0.5 max-w-2xl leading-snug">
+            Open <code class="font-mono text-[10px]">Harbour_Q3_Sales.xlsx</code> from your Capstone Pack (or use the exact table and broken formula below). Complete both parts using AI as your Excel co-pilot - and verify every figure manually.
+          </p>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0 mb-0.5">
+          <span class="px-2 py-0.5 rounded-full text-[8.5px] font-medium bg-amber-50 text-amber-900 border border-amber-200/80">Accounts &amp; Operations</span>
+          <span class="px-2 py-0.5 rounded-full text-[8.5px] font-mono font-semibold bg-[#0B1220] text-amber-300 uppercase">Est. 20 Mins</span>
+        </div>
+      </div>
+
+      <!-- Part A: Fix the Broken Formula -->
+      <section class="editorial-card rounded-xl p-3.5 border-t-2 border-t-amber-600 space-y-2">
+        <div class="flex items-center justify-between">
+          <h2 class="font-sans text-[10.5px] font-bold uppercase tracking-[0.14em] text-ink">Part A &mdash; Fix the Broken Formula (Formula Doctor)</h2>
+          <span class="font-mono text-[9px] text-rose-700 font-semibold">Error: #N/A on Drag-Down</span>
+        </div>
+        <p class="text-[10.5px] text-slate-700 leading-snug">
+          In the <code class="font-mono text-[9.5px]">Invoices</code> tab (Rows 2–80), Col A = Client Code, Col B = Region, Col C = Invoice Total ($). A colleague tried to look up a client's Region from <code class="font-mono text-[9.5px]">ClientList</code> (<code class="font-mono text-[9.5px]">ClientList!A2:A40</code> = Code, <code class="font-mono text-[9.5px]">ClientList!B2:B40</code> = Region) using:
+        </p>
+        <div class="rounded-lg bg-[#0B1220] text-rose-300 font-mono text-[11px] px-3 py-2 border border-white/10">
+          =XLOOKUP(A2, ClientList!A2:A40, ClientList!B2:B40)
+        </div>
+        <p class="text-[10.5px] text-slate-600 leading-snug">
+          <strong class="text-ink">The Problem:</strong> When dragged down to Row 35, cells started showing <code class="font-mono text-[10px] text-rose-700">#N/A</code> even for valid Client Codes - and some codes in Column A have accidental trailing spaces (<code class="font-mono text-[10px]">"HC-104 "</code>). Ask AI to diagnose both issues and write one clean Microsoft 365 formula (showing <code class="font-mono text-[10px]">"Check Code"</code> if genuinely missing).
+        </p>
+        <div class="flex items-center gap-2">
+          <span class="font-mono text-[10px] font-semibold text-slate-500 shrink-0">Your Fixed Formula:</span>
+          <input type="text" data-persist="cap_t2_formula" placeholder="=XLOOKUP(...)" class="ebook-input py-1 text-[11px] font-mono" />
+        </div>
+      </section>
+
+      <!-- Part B: Analyse Harbour & Co. Q3 Regional Sales -->
+      <section class="editorial-card rounded-xl p-3.5 border-t-2 border-t-emerald-600 space-y-2.5">
+        <div class="flex items-center justify-between">
+          <h2 class="font-sans text-[10.5px] font-bold uppercase tracking-[0.14em] text-ink">Part B &mdash; Analyse Harbour &amp; Co. Q3 Regional Sales (USD $)</h2>
+          <span class="font-mono text-[9px] text-emerald-800 font-semibold">100% Fictional Data</span>
+        </div>
+
+        <div class="overflow-x-auto rounded-lg border border-slate-200">
+          <table class="w-full text-left border-collapse text-[10.5px]">
+            <thead>
+              <tr class="bg-[#0B1220] text-slate-200 font-mono text-[8.5px] uppercase tracking-wider">
+                <th class="py-1.5 px-3 font-medium">Region</th>
+                <th class="py-1.5 px-2.5 text-right font-medium">July ($)</th>
+                <th class="py-1.5 px-2.5 text-right font-medium">August ($)</th>
+                <th class="py-1.5 px-2.5 text-right font-medium">September ($)</th>
+                <th class="py-1.5 px-3 text-right font-medium text-emerald-300">Q3 Total ($)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100 font-mono">
+              <tr>
+                <td class="py-1.5 px-3 font-sans font-semibold text-ink">New York</td>
+                <td class="py-1.5 px-2.5 text-right">52,000</td>
+                <td class="py-1.5 px-2.5 text-right">48,000</td>
+                <td class="py-1.5 px-2.5 text-right">58,000</td>
+                <td class="py-1.5 px-3 text-right font-bold text-ink">158,000</td>
+              </tr>
+              <tr>
+                <td class="py-1.5 px-3 font-sans font-semibold text-ink">Dublin</td>
+                <td class="py-1.5 px-2.5 text-right">24,000</td>
+                <td class="py-1.5 px-2.5 text-right">26,000</td>
+                <td class="py-1.5 px-2.5 text-right">30,000</td>
+                <td class="py-1.5 px-3 text-right font-bold text-ink">80,000</td>
+              </tr>
+              <tr>
+                <td class="py-1.5 px-3 font-sans font-semibold text-ink">Singapore</td>
+                <td class="py-1.5 px-2.5 text-right">16,000</td>
+                <td class="py-1.5 px-2.5 text-right">14,000</td>
+                <td class="py-1.5 px-2.5 text-right">19,000</td>
+                <td class="py-1.5 px-3 text-right font-bold text-ink">49,000</td>
+              </tr>
+              <tr>
+                <td class="py-1.5 px-3 font-sans font-semibold text-ink">Sydney</td>
+                <td class="py-1.5 px-2.5 text-right">11,000</td>
+                <td class="py-1.5 px-2.5 text-right">12,000</td>
+                <td class="py-1.5 px-2.5 text-right">15,000</td>
+                <td class="py-1.5 px-3 text-right font-bold text-ink">38,000</td>
+              </tr>
+              <tr class="bg-emerald-50/50 font-bold text-ink">
+                <td class="py-1.5 px-3 font-sans">Monthly Total</td>
+                <td class="py-1.5 px-2.5 text-right">103,000</td>
+                <td class="py-1.5 px-2.5 text-right">100,000</td>
+                <td class="py-1.5 px-2.5 text-right">122,000</td>
+                <td class="py-1.5 px-3 text-right text-emerald-800">325,000</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="text-[10.5px] text-slate-600 leading-snug">
+          <strong class="text-ink">Your Task:</strong> Draft a 1-sentence headline + 3 factual bullet points (<strong>under 95 words</strong>) highlighting: (1) Overall Q3 total ($325,000) &amp; September rebound ($122,000); (2) New York's exact % share of total Q3 sales; (3) Dublin &amp; Sydney's steady month-on-month growth vs. the August dip in New York &amp; Singapore.
+        </p>
+        <textarea rows="3" data-persist="cap_t2_summary" placeholder="Paste your verified 1-sentence headline + 3-bullet sales summary here..." class="ebook-input text-[10.5px] leading-snug resize-none"></textarea>
+      </section>
+
+      <!-- Verification Check + Next CTA -->
+      <div class="mt-auto flex flex-wrap items-center justify-between gap-3 rounded-xl bg-[#0B1220] text-white px-4 py-2.5 border border-white/10">
+        <div class="space-y-1 text-[10px] text-slate-200 max-w-lg">
+          <label class="flex items-start gap-2 cursor-pointer select-none">
+            <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="cap_t2_chk_1" />
+            <span>Formula locks lookup ranges with <code class="font-mono text-amber-300">$</code> signs and trims trailing spaces (<code class="font-mono text-amber-300">TRIM</code>).</span>
+          </label>
+          <label class="flex items-start gap-2 cursor-pointer select-none">
+            <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="cap_t2_chk_2" />
+            <span>Every dollar total and percentage matches the table with zero invented business reasons.</span>
+          </label>
+        </div>
+        <a href="page-105.html"
+          class="inline-flex items-center gap-1.5 rounded-lg bg-amber-400 hover:bg-amber-300 text-[#070B14] px-3.5 py-2 text-[11px] font-bold transition shrink-0">
+          Task 3: Meeting Turnaround &rarr; P.105
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Shared A4 Footer -->
+    <div id="a4-footer"></div>
+
+  </article>
+
+  <script src="../assets/js/manifest.js"></script>
+  <script src="../assets/js/shell.js"></script>
+</body>
+</html>

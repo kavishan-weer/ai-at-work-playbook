@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page 94 - Module 08 Deliverable: 2-Week Productivity Tracker · AI at Work</title>
+
+  <!-- Self-Hosted Fonts, Compiled Tailwind & Shared Styles (100% Offline Ready) -->
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/fonts.css" />
+  <link rel="stylesheet" href="../assets/css/tailwind.min.css" />
+  <link rel="stylesheet" href="../assets/css/ebook.css" />
+</head>
+<body data-page="94" data-section="MODULE 08 · 2-WEEK PRODUCTIVITY TRACKER" class="studio-bg min-h-screen flex flex-col selection:bg-emerald-500/30 selection:text-emerald-900">
+
+  <!-- ==================== A4 PAGE 94: MODULE 08 DELIVERABLE — 2-WEEK PRODUCTIVITY TRACKER ==================== -->
+  <article id="a4-canvas" class="a4-sheet rounded-2xl overflow-hidden flex flex-col page-animate">
+
+    <!-- Shared Top Quick-Nav Bar -->
+    <div id="a4-top-nav"></div>
+
+    <!-- Main Content -->
+    <div class="flex-1 px-7 sm:px-10 py-5 flex flex-col gap-3.5">
+
+      <!-- Editorial Masthead -->
+      <div class="flex flex-wrap items-end justify-between gap-2 border-b border-slate-900/15 pb-3">
+        <div>
+          <span class="font-mono text-[9.5px] font-semibold uppercase tracking-[0.2em] text-emerald-700">Module 08 Deliverable · Action Log</span>
+          <h1 class="font-serif text-[26px] sm:text-[30px] font-medium text-ink tracking-[-0.02em] leading-[1.1] mt-0.5">
+            2-Week Productivity Tracker
+          </h1>
+          <p class="text-[11px] text-slate-600 mt-0.5 max-w-2xl leading-snug">
+            Track 5 real tasks over the next fortnight. Log honest numbers - including verification time - so you know which workflows genuinely earn their keep.
+          </p>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0 mb-0.5">
+          <span class="px-2.5 py-0.5 rounded-full text-[9px] font-medium bg-emerald-50 text-emerald-900 border border-emerald-200/80">All Roles</span>
+          <button type="button" onclick="window.print()"
+            class="no-print font-mono text-[9px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-lg border border-slate-900/20 bg-white hover:bg-slate-900 hover:text-white text-ink transition">
+            Print / Export Tracker
+          </button>
+        </div>
+      </div>
+
+      <!-- Interactive Productivity Table -->
+      <section class="editorial-card rounded-xl overflow-hidden">
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-[10px]">
+            <thead>
+              <tr class="bg-[#0B1220] text-slate-200 font-mono text-[8px] uppercase tracking-wider">
+                <th class="py-2 px-2 w-20 font-medium">Date</th>
+                <th class="py-2 px-2 font-medium">Office Task</th>
+                <th class="py-2 px-2 w-24 font-medium">Tool Used</th>
+                <th class="py-2 px-1.5 w-16 text-center font-medium">Manual (m)</th>
+                <th class="py-2 px-1.5 w-16 text-center font-medium">AI+Verify (m)</th>
+                <th class="py-2 px-1.5 w-16 text-center font-medium text-emerald-300">Net Saved</th>
+                <th class="py-2 px-2 w-24 font-medium">Decision</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+              <!-- Example Row -->
+              <tr class="bg-emerald-50/40 text-slate-600">
+                <td class="py-1.5 px-2 font-mono text-[9.5px] italic">Example</td>
+                <td class="py-1.5 px-2 font-medium text-ink">Weekly ops summary</td>
+                <td class="py-1.5 px-2">Claude</td>
+                <td class="py-1.5 px-1.5 text-center font-mono">30</td>
+                <td class="py-1.5 px-1.5 text-center font-mono">7</td>
+                <td class="py-1.5 px-1.5 text-center font-mono font-bold text-emerald-700">+23</td>
+                <td class="py-1.5 px-2"><span class="font-mono text-[9px] font-bold uppercase px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800">Keep</span></td>
+              </tr>
+              <!-- 5 Editable Rows -->
+              <tr>
+                <td class="p-1"><input type="text" data-persist="pt_dt_1" placeholder="DD/MM" class="ebook-input py-0.5 text-[10px] font-mono" /></td>
+                <td class="p-1"><input type="text" data-persist="pt_task_1" placeholder="Task 1..." class="ebook-input py-0.5 text-[10px]" /></td>
+                <td class="p-1"><input type="text" data-persist="pt_tool_1" placeholder="Tool" class="ebook-input py-0.5 text-[10px]" /></td>
+                <td class="p-1"><input type="number" min="0" data-persist="pt_man_1" data-pt-row="1" data-pt-kind="man" placeholder="0" class="ebook-input py-0.5 text-[10px] font-mono text-center" /></td>
+                <td class="p-1"><input type="number" min="0" data-persist="pt_ai_1" data-pt-row="1" data-pt-kind="ai" placeholder="0" class="ebook-input py-0.5 text-[10px] font-mono text-center" /></td>
+                <td class="p-1 text-center font-mono font-bold text-[10.5px]" id="pt_net_1">&mdash;</td>
+                <td class="p-1">
+                  <select data-persist="pt_dec_1" class="ebook-input py-0.5 text-[10px] bg-white">
+                    <option value="">&mdash;</option>
+                    <option value="Keep">Keep</option>
+                    <option value="Tweak">Tweak</option>
+                    <option value="Drop">Drop</option>
+                  </select>
+                </td>
+              </tr>
+              <tr>
+                <td class="p-1"><input type="text" data-persist="pt_dt_2" placeholder="DD/MM" class="ebook-input py-0.5 text-[10px] font-mono" /></td>
+                <td class="p-1"><input type="text" data-persist="pt_task_2" placeholder="Task 2..." class="ebook-input py-0.5 text-[10px]" /></td>
+                <td class="p-1"><input type="text" data-persist="pt_tool_2" placeholder="Tool" class="ebook-input py-0.5 text-[10px]" /></td>
+                <td class="p-1"><input type="number" min="0" data-persist="pt_man_2" data-pt-row="2" data-pt-kind="man" placeholder="0" class="ebook-input py-0.5 text-[10px] font-mono text-center" /></td>
+                <td class="p-1"><input type="number" min="0" data-persist="pt_ai_2" data-pt-row="2" data-pt-kind="ai" placeholder="0" class="ebook-input py-0.5 text-[10px] font-mono text-center" /></td>
+                <td class="p-1 text-center font-mono font-bold text-[10.5px]" id="pt_net_2">&mdash;</td>
+                <td class="p-1">
+                  <select data-persist="pt_dec_2" class="ebook-input py-0.5 text-[10px] bg-white">
+                    <option value="">&mdash;</option>
+                    <option value="Keep">Keep</option>
+                    <option value="Tweak">Tweak</option>
+                    <option value="Drop">Drop</option>
+                  </select>
+                </td>
+              </tr>
+              <tr>
+                <td class="p-1"><input type="text" data-persist="pt_dt_3" placeholder="DD/MM" class="ebook-input py-0.5 text-[10px] font-mono" /></td>
+                <td class="p-1"><input type="text" data-persist="pt_task_3" placeholder="Task 3..." class="ebook-input py-0.5 text-[10px]" /></td>
+                <td class="p-1"><input type="text" data-persist="pt_tool_3" placeholder="Tool" class="ebook-input py-0.5 text-[10px]" /></td>
+                <td class="p-1"><input type="number" min="0" data-persist="pt_man_3" data-pt-row="3" data-pt-kind="man" placeholder="0" class="ebook-input py-0.5 text-[10px] font-mono text-center" /></td>
+                <td class="p-1"><input type="number" min="0" data-persist="pt_ai_3" data-pt-row="3" data-pt-kind="ai" placeholder="0" class="ebook-input py-0.5 text-[10px] font-mono text-center" /></td>
+                <td class="p-1 text-center font-mono font-bold text-[10.5px]" id="pt_net_3">&mdash;</td>
+                <td class="p-1">
+                  <select data-persist="pt_dec_3" class="ebook-input py-0.5 text-[10px] bg-white">
+                    <option value="">&mdash;</option>
+                    <option value="Keep">Keep</option>
+                    <option value="Tweak">Tweak</option>
+                    <option value="Drop">Drop</option>
+                  </select>
+                </td>
+              </tr>
+              <tr>
+                <td class="p-1"><input type="text" data-persist="pt_dt_4" placeholder="DD/MM" class="ebook-input py-0.5 text-[10px] font-mono" /></td>
+                <td class="p-1"><input type="text" data-persist="pt_task_4" placeholder="Task 4..." class="ebook-input py-0.5 text-[10px]" /></td>
+                <td class="p-1"><input type="text" data-persist="pt_tool_4" placeholder="Tool" class="ebook-input py-0.5 text-[10px]" /></td>
+                <td class="p-1"><input type="number" min="0" data-persist="pt_man_4" data-pt-row="4" data-pt-kind="man" placeholder="0" class="ebook-input py-0.5 text-[10px] font-mono text-center" /></td>
+                <td class="p-1"><input type="number" min="0" data-persist="pt_ai_4" data-pt-row="4" data-pt-kind="ai" placeholder="0" class="ebook-input py-0.5 text-[10px] font-mono text-center" /></td>
+                <td class="p-1 text-center font-mono font-bold text-[10.5px]" id="pt_net_4">&mdash;</td>
+                <td class="p-1">
+                  <select data-persist="pt_dec_4" class="ebook-input py-0.5 text-[10px] bg-white">
+                    <option value="">&mdash;</option>
+                    <option value="Keep">Keep</option>
+                    <option value="Tweak">Tweak</option>
+                    <option value="Drop">Drop</option>
+                  </select>
+                </td>
+              </tr>
+              <tr>
+                <td class="p-1"><input type="text" data-persist="pt_dt_5" placeholder="DD/MM" class="ebook-input py-0.5 text-[10px] font-mono" /></td>
+                <td class="p-1"><input type="text" data-persist="pt_task_5" placeholder="Task 5..." class="ebook-input py-0.5 text-[10px]" /></td>
+                <td class="p-1"><input type="text" data-persist="pt_tool_5" placeholder="Tool" class="ebook-input py-0.5 text-[10px]" /></td>
+                <td class="p-1"><input type="number" min="0" data-persist="pt_man_5" data-pt-row="5" data-pt-kind="man" placeholder="0" class="ebook-input py-0.5 text-[10px] font-mono text-center" /></td>
+                <td class="p-1"><input type="number" min="0" data-persist="pt_ai_5" data-pt-row="5" data-pt-kind="ai" placeholder="0" class="ebook-input py-0.5 text-[10px] font-mono text-center" /></td>
+                <td class="p-1 text-center font-mono font-bold text-[10.5px]" id="pt_net_5">&mdash;</td>
+                <td class="p-1">
+                  <select data-persist="pt_dec_5" class="ebook-input py-0.5 text-[10px] bg-white">
+                    <option value="">&mdash;</option>
+                    <option value="Keep">Keep</option>
+                    <option value="Tweak">Tweak</option>
+                    <option value="Drop">Drop</option>
+                  </select>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Live Auto-Calc Banner -->
+      <section class="rounded-xl bg-[#0B1220] text-white px-5 py-3.5 border border-white/10 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <span class="font-mono text-[9px] font-semibold uppercase tracking-[0.18em] text-emerald-300 block">Live Honest ROI Tally</span>
+          <div class="text-xs text-slate-300 mt-0.5">Total Verified Time Saved Logged across your 5 tracked tasks</div>
+        </div>
+        <div class="flex items-baseline gap-2 bg-emerald-500/15 border border-emerald-400/35 rounded-lg px-4 py-1.5">
+          <span id="pt-total-saved" class="font-serif text-2xl font-semibold text-emerald-300 leading-none">0</span>
+          <span class="font-mono text-[10px] uppercase tracking-wider text-emerald-100">Minutes</span>
+        </div>
+      </section>
+
+      <!-- Module 08 Sign-Off Checklist -->
+      <section class="editorial-card rounded-xl p-4 border-t-2 border-t-emerald-600">
+        <div class="flex items-center justify-between mb-2">
+          <h2 class="font-sans text-[10.5px] font-bold uppercase tracking-[0.14em] text-ink">Module 08 Sign-Off Checklist</h2>
+          <span class="font-mono text-[9px] uppercase tracking-wider text-emerald-700">Day 12 of 14</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-[10.5px] text-slate-700">
+          <label class="flex items-start gap-2 cursor-pointer select-none">
+            <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="mod08_chk_1" />
+            <span>Audited my weekly tasks with Green / Amber / Red (<a href="page-087.html" class="font-semibold text-emerald-800 hover:underline">P.87</a>).</span>
+          </label>
+          <label class="flex items-start gap-2 cursor-pointer select-none">
+            <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="mod08_chk_2" />
+            <span>Built my 10-Minute Morning Routine &amp; Prompt Library (<a href="page-088.html" class="font-semibold text-emerald-800 hover:underline">P.88–90</a>).</span>
+          </label>
+          <label class="flex items-start gap-2 cursor-pointer select-none">
+            <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="mod08_chk_3" />
+            <span>Completed the Busy Friday Sprint &amp; Workflow Card (<a href="page-092.html" class="font-semibold text-emerald-800 hover:underline">P.92–93</a>).</span>
+          </label>
+          <label class="flex items-start gap-2 cursor-pointer select-none">
+            <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="roadmap_day_12" />
+            <span><strong>Day 12 ticked off</strong> on 14-Day Roadmap (<a href="page-004.html" class="font-semibold text-emerald-800 hover:underline">P.4</a> - syncs live).</span>
+          </label>
+        </div>
+      </section>
+
+      <!-- Next CTA -->
+      <div class="mt-auto flex flex-wrap items-center justify-between gap-3 pt-1">
+        <button type="button" onclick="openTeamLicenceModal()"
+          class="no-print font-mono text-[9.5px] font-semibold uppercase tracking-wider text-emerald-800 hover:underline">
+          Saving real time? Share results with your manager &rarr;
+        </button>
+        <a href="page-095.html"
+          class="inline-flex items-center gap-2 rounded-xl bg-[#0B1220] hover:bg-emerald-900 text-white px-4 py-2.5 text-xs font-semibold transition shadow-sm">
+          Continue to Safety Checkpoint &rarr; P.95
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Shared A4 Footer -->
+    <div id="a4-footer"></div>
+
+  </article>
+
+  <script src="../assets/js/manifest.js"></script>
+  <script src="../assets/js/shell.js"></script>
+  <script>
+    function recalcTracker() {
+      let total = 0;
+      for (let i = 1; i <= 5; i++) {
+        const manEl = document.querySelector(`[data-pt-row="${i}"][data-pt-kind="man"]`);
+        const aiEl = document.querySelector(`[data-pt-row="${i}"][data-pt-kind="ai"]`);
+        const netEl = document.getElementById(`pt_net_${i}`);
+        if (!manEl || !aiEl || !netEl) continue;
+
+        const hasMan = manEl.value.trim() !== '';
+        const hasAi = aiEl.value.trim() !== '';
+        if (hasMan && hasAi) {
+          const net = (parseFloat(manEl.value) || 0) - (parseFloat(aiEl.value) || 0);
+          total += net;
+          netEl.textContent = (net >= 0 ? '+' : '') + net;
+          netEl.className = 'p-1 text-center font-mono font-bold text-[10.5px] ' +
+            (net > 0 ? 'text-emerald-700' : net < 0 ? 'text-rose-700' : 'text-slate-500');
+        } else {
+          netEl.textContent = '—';
+          netEl.className = 'p-1 text-center font-mono font-bold text-[10.5px] text-slate-400';
+        }
+      }
+      const totalEl = document.getElementById('pt-total-saved');
+      if (totalEl) {
+        totalEl.textContent = (total > 0 ? '+' : '') + total;
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('[data-pt-row]').forEach(el => {
+        el.addEventListener('input', recalcTracker);
+        el.addEventListener('change', recalcTracker);
+      });
+      // Run after shell.js hydrates persisted values
+      setTimeout(recalcTracker, 30);
+    });
+
+    document.addEventListener('ebook:statechange', () => {
+      if (typeof window.refreshToolbarProgress === 'function') {
+        window.refreshToolbarProgress();
+      }
+    });
+  </script>
+</body>
+</html>

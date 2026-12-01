@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page 105 - Task 3: Meeting Turnaround · AI at Work</title>
+
+  <!-- Self-Hosted Fonts, Compiled Tailwind & Shared Styles (100% Offline Ready) -->
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/fonts.css" />
+  <link rel="stylesheet" href="../assets/css/tailwind.min.css" />
+  <link rel="stylesheet" href="../assets/css/ebook.css" />
+</head>
+<body data-page="105" data-section="MODULE 10 · TASK 3 MEETING TURNAROUND" class="studio-bg min-h-screen flex flex-col selection:bg-amber-500/30 selection:text-amber-900">
+
+  <!-- ==================== A4 PAGE 105: TASK 3 — MEETING TURNAROUND ==================== -->
+  <article id="a4-canvas" class="a4-sheet rounded-2xl overflow-hidden flex flex-col page-animate">
+
+    <!-- Shared Top Quick-Nav Bar -->
+    <div id="a4-top-nav"></div>
+
+    <!-- Main Content -->
+    <div class="flex-1 px-7 sm:px-10 py-5 flex flex-col gap-4">
+
+      <!-- Editorial Masthead -->
+      <div class="flex flex-wrap items-end justify-between gap-2 border-b border-slate-900/15 pb-3">
+        <div>
+          <span class="font-mono text-[9.5px] font-semibold uppercase tracking-[0.2em] text-amber-700">Harbour &amp; Co. Capstone &middot; Mission 3 of 5</span>
+          <h1 class="font-serif text-[26px] sm:text-[30px] font-medium text-ink tracking-[-0.02em] leading-[1.1] mt-0.5">
+            Task 3 - Meeting Turnaround
+          </h1>
+          <p class="text-[11px] text-slate-600 mt-1 max-w-2xl leading-snug">
+            Maeve scribbled these messy notes during Monday's Harbour &amp; Co. Operations Sync and never had time to type them up. Turn them into a clean 3-section summary plus an Action Table - and make sure AI flags what was <strong>not</strong> decided instead of guessing.
+          </p>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0 mb-0.5">
+          <span class="px-2 py-0.5 rounded-full text-[8.5px] font-medium bg-amber-50 text-amber-900 border border-amber-200/80">Operations &amp; Admin</span>
+          <span class="px-2 py-0.5 rounded-full text-[8.5px] font-mono font-semibold bg-[#0B1220] text-amber-300 uppercase">Est. 15 Mins</span>
+        </div>
+      </div>
+
+      <!-- Raw Monday Meeting Notes -->
+      <section class="editorial-card rounded-xl p-4 border-l-[3px] border-l-slate-800 bg-slate-50/80">
+        <div class="flex items-center justify-between gap-2 mb-2">
+          <h2 class="font-mono text-[9.5px] font-semibold uppercase tracking-[0.14em] text-ink">Raw Monday Meeting Notes (Fictional)</h2>
+          <button type="button" onclick="copyMondayNotes()"
+            class="no-print font-mono text-[9px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md border border-slate-300 bg-white hover:bg-slate-900 hover:text-white text-ink transition">
+            Copy Raw Notes
+          </button>
+        </div>
+        <pre id="monday-notes-raw" class="font-mono text-[10.5px] text-slate-700 whitespace-pre-wrap leading-relaxed">Mon ops sync — Maeve, David (Accounts), Priya (Client Services), Ops Coordinator
+- Q3 sales finished strong at $325k — Sep was best month ($122k)
+- Agreed to move monthly client billing run from the 28th to the 25th starting in December — David to update accounting calendar by Wed next week
+- Need to switch office broadband backup before winter storms — IT sent 2 quotes ($180/mo vs $210/mo), Maeve still needs to sign off which one
+- Client workshop at HQ confirmed for Mon 30 Nov (25 attendees) — Priya ordering catering by Fri 20 Nov
+- Someone needs to update the staff holiday rota spreadsheet for Christmas week — not agreed who is doing this yet, need it before Dec 1
+- Next ops sync: Mon 23 Nov 9:30am</pre>
+      </section>
+
+      <!-- Your Deliverable -->
+      <section class="editorial-card rounded-xl p-4 border-t-2 border-t-amber-600 space-y-2.5">
+        <div class="flex items-center justify-between">
+          <h2 class="font-sans text-[10.5px] font-bold uppercase tracking-[0.14em] text-ink">Your Deliverable (Module 05 Action-Extractor Prompt)</h2>
+          <a href="page-062.html" class="font-mono text-[9px] text-amber-800 hover:underline">Ref: Action-Extractor (P.62)</a>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-[10.5px]">
+          <div class="rounded-lg bg-slate-50 border border-slate-200/80 p-2.5">
+            <strong class="text-ink block">1. Confirmed Decisions</strong>
+            <span class="text-slate-600">Strictly what was agreed — zero guesses.</span>
+          </div>
+          <div class="rounded-lg bg-slate-50 border border-slate-200/80 p-2.5">
+            <strong class="text-ink block">2. Action Table</strong>
+            <span class="text-slate-600">Action Item | Confirmed Owner | Deadline.</span>
+          </div>
+          <div class="rounded-lg bg-amber-50/70 border border-amber-200/80 p-2.5">
+            <strong class="text-amber-950 block">3. Unassigned / Pending</strong>
+            <span class="text-amber-900">Flag both broadband sign-off &amp; Christmas rota.</span>
+          </div>
+        </div>
+        <textarea rows="5" data-persist="cap_t3_output" placeholder="Paste or record your verified summary, action table, and flagged gaps here..." class="ebook-input text-[11px] leading-snug resize-none"></textarea>
+      </section>
+
+      <!-- Verification Check + Next CTA -->
+      <section class="mt-auto rounded-xl bg-[#0B1220] text-white p-3.5 border border-white/10 flex flex-wrap items-center justify-between gap-3">
+        <div class="space-y-1 text-[10px] text-slate-200 max-w-lg">
+          <label class="flex items-start gap-2 cursor-pointer select-none">
+            <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="cap_t3_chk_1" />
+            <span>David's deadline (<strong>Wed next week</strong>) and Priya's deadline (<strong>Fri 20 Nov</strong>) are exact.</span>
+          </label>
+          <label class="flex items-start gap-2 cursor-pointer select-none">
+            <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="cap_t3_chk_2" />
+            <span>The Christmas holiday rota is clearly marked <strong>Unassigned</strong> (not guessed).</span>
+          </label>
+          <label class="flex items-start gap-2 cursor-pointer select-none">
+            <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="cap_t3_chk_3" />
+            <span>Broadband quote selection is flagged as <strong>awaiting Maeve's sign-off</strong>.</span>
+          </label>
+        </div>
+        <a href="page-106.html"
+          class="inline-flex items-center gap-1.5 rounded-lg bg-amber-400 hover:bg-amber-300 text-[#070B14] px-3.5 py-2 text-[11px] font-bold transition shrink-0">
+          Task 4: Management Briefing &rarr; P.106
+        </a>
+      </section>
+
+    </div>
+
+    <!-- Shared A4 Footer -->
+    <div id="a4-footer"></div>
+
+  </article>
+
+  <script src="../assets/js/manifest.js"></script>
+  <script src="../assets/js/shell.js"></script>
+  <script>
+    function copyMondayNotes() {
+      window.copyText(document.getElementById('monday-notes-raw').innerText, 'Copied raw Monday sync notes');
+    }
+  </script>
+</body>
+</html>

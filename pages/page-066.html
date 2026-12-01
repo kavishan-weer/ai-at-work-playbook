@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page 66 — Module 05 Deliverable: Weekly Planning Worksheet · AI at Work</title>
+
+  <!-- Self-Hosted Fonts, Compiled Tailwind & Shared Styles (100% Offline Ready) -->
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/fonts.css" />
+  <link rel="stylesheet" href="../assets/css/tailwind.min.css" />
+  <link rel="stylesheet" href="../assets/css/ebook.css" />
+</head>
+<body data-page="66" data-section="MODULE 05 · WEEKLY PLANNING WORKSHEET" class="studio-bg min-h-screen flex flex-col selection:bg-emerald-500/30 selection:text-emerald-900">
+
+  <!-- ==================== A4 PAGE 66: MODULE 05 DELIVERABLE ==================== -->
+  <article id="a4-canvas" class="a4-sheet rounded-2xl overflow-hidden flex flex-col page-animate">
+
+    <!-- Shared Top Quick-Nav Bar -->
+    <div id="a4-top-nav"></div>
+
+    <!-- Main Content -->
+    <div class="flex-1 px-7 sm:px-10 py-5 flex flex-col gap-3.5">
+
+      <!-- Editorial Masthead -->
+      <div class="flex flex-wrap items-end justify-between gap-3 border-b border-slate-900/15 pb-3">
+        <div>
+          <span class="font-mono text-[9.5px] font-semibold uppercase tracking-[0.2em] text-violet-700">Module 05 · Printable Weekly Tool</span>
+          <h1 class="font-serif text-[27px] sm:text-[31px] font-medium text-ink tracking-[-0.02em] leading-[1.1] mt-0.5">
+            My AI-Assisted Weekly Planning Sheet
+          </h1>
+          <p class="text-[11px] text-slate-600 mt-0.5">
+            Use this fillable grid every Monday morning (or Friday afternoon) to lock in your top three priorities before the inbox takes over.
+          </p>
+        </div>
+        <button type="button" onclick="window.print()"
+          class="no-print font-mono text-[10px] font-semibold uppercase tracking-wider px-3 py-1.5 rounded-lg border border-slate-900/20 bg-white hover:bg-slate-900 hover:text-white text-ink transition shrink-0 mb-0.5">
+          Print Weekly Sheet
+        </button>
+      </div>
+
+      <!-- Top 3 Non-Negotiable Outcomes -->
+      <section class="editorial-card rounded-xl p-3.5 border-l-[3px] border-l-violet-600">
+        <div class="font-mono text-[9.5px] font-bold uppercase tracking-[0.16em] text-violet-800 mb-2">This Week's Non-Negotiable Top 3 Outcomes</div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+          <input type="text" data-persist="wk_prio_1" placeholder="Priority 1 + Deadline" class="ebook-input py-1.5 text-xs" />
+          <input type="text" data-persist="wk_prio_2" placeholder="Priority 2 + Deadline" class="ebook-input py-1.5 text-xs" />
+          <input type="text" data-persist="wk_prio_3" placeholder="Priority 3 + Deadline" class="ebook-input py-1.5 text-xs" />
+        </div>
+      </section>
+
+      <!-- Mon-Fri Focus & Buffer Grid -->
+      <section class="editorial-card rounded-xl overflow-hidden">
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-[10.5px]">
+            <thead>
+              <tr class="bg-[#0B1220] text-slate-200 font-mono text-[8.5px] uppercase tracking-[0.14em]">
+                <th class="py-2 px-3 w-24 font-medium">Day</th>
+                <th class="py-2 px-2.5 font-medium text-emerald-300">Morning Deep-Work Block (1 Key Task)</th>
+                <th class="py-2 px-2.5 font-medium">Afternoon Admin / Meetings</th>
+                <th class="py-2 px-3 text-center w-20 font-medium">Buffer?</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+              <tr>
+                <td class="py-1.5 px-3 font-mono font-semibold text-ink">Monday</td>
+                <td class="py-1 px-2"><input type="text" data-persist="wk_mon_am" placeholder="Focus task" class="ebook-input py-1 text-[11px]" /></td>
+                <td class="py-1 px-2"><input type="text" data-persist="wk_mon_pm" placeholder="Admin / calls" class="ebook-input py-1 text-[11px]" /></td>
+                <td class="py-1.5 px-3 text-center"><input type="checkbox" class="ebook-checkbox" data-persist="wk_mon_buf" aria-label="Monday buffer protected" /></td>
+              </tr>
+              <tr>
+                <td class="py-1.5 px-3 font-mono font-semibold text-ink">Tuesday</td>
+                <td class="py-1 px-2"><input type="text" data-persist="wk_tue_am" placeholder="Focus task" class="ebook-input py-1 text-[11px]" /></td>
+                <td class="py-1 px-2"><input type="text" data-persist="wk_tue_pm" placeholder="Admin / calls" class="ebook-input py-1 text-[11px]" /></td>
+                <td class="py-1.5 px-3 text-center"><input type="checkbox" class="ebook-checkbox" data-persist="wk_tue_buf" aria-label="Tuesday buffer protected" /></td>
+              </tr>
+              <tr>
+                <td class="py-1.5 px-3 font-mono font-semibold text-ink">Wednesday</td>
+                <td class="py-1 px-2"><input type="text" data-persist="wk_wed_am" placeholder="Focus task" class="ebook-input py-1 text-[11px]" /></td>
+                <td class="py-1 px-2"><input type="text" data-persist="wk_wed_pm" placeholder="Admin / calls" class="ebook-input py-1 text-[11px]" /></td>
+                <td class="py-1.5 px-3 text-center"><input type="checkbox" class="ebook-checkbox" data-persist="wk_wed_buf" aria-label="Wednesday buffer protected" /></td>
+              </tr>
+              <tr>
+                <td class="py-1.5 px-3 font-mono font-semibold text-ink">Thursday</td>
+                <td class="py-1 px-2"><input type="text" data-persist="wk_thu_am" placeholder="Focus task" class="ebook-input py-1 text-[11px]" /></td>
+                <td class="py-1 px-2"><input type="text" data-persist="wk_thu_pm" placeholder="Admin / calls" class="ebook-input py-1 text-[11px]" /></td>
+                <td class="py-1.5 px-3 text-center"><input type="checkbox" class="ebook-checkbox" data-persist="wk_thu_buf" aria-label="Thursday buffer protected" /></td>
+              </tr>
+              <tr>
+                <td class="py-1.5 px-3 font-mono font-semibold text-ink">Friday</td>
+                <td class="py-1 px-2"><input type="text" data-persist="wk_fri_am" placeholder="Focus task" class="ebook-input py-1 text-[11px]" /></td>
+                <td class="py-1 px-2"><input type="text" data-persist="wk_fri_pm" placeholder="Weekly wrap-up" class="ebook-input py-1 text-[11px]" /></td>
+                <td class="py-1.5 px-3 text-center"><input type="checkbox" class="ebook-checkbox" data-persist="wk_fri_buf" aria-label="Friday buffer protected" /></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Quick-Reference Meeting Prompt Mini-Pack + Sign-Off -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <!-- Mini-Pack (Click to copy each) -->
+        <section class="editorial-card rounded-xl p-3.5 border-t-2 border-t-violet-600 space-y-1.5">
+          <div class="flex items-center justify-between mb-1">
+            <h2 class="font-sans text-[10px] font-bold uppercase tracking-[0.14em] text-ink">Quick-Ref Meeting Prompt Pack</h2>
+            <span class="font-mono text-[8.5px] text-violet-700">CLICK TO COPY</span>
+          </div>
+          <button type="button" onclick="window.copyText('Build a 30-min timed agenda with 2 pre-read questions for [Topic].', 'Before-meeting prompt copied!')"
+            class="w-full text-left p-2 rounded-lg bg-slate-50 hover:bg-violet-50 border border-slate-200/70 text-[10px] font-mono text-slate-700 transition">
+            <strong class="text-violet-800">Before:</strong> "Build a 30-min timed agenda with 2 pre-read questions for [Topic]."
+          </button>
+          <button type="button" onclick="window.copyText('Give me 3 talking points and 2 likely pushbacks for my call with [Role].', 'Prep prompt copied!')"
+            class="w-full text-left p-2 rounded-lg bg-slate-50 hover:bg-violet-50 border border-slate-200/70 text-[10px] font-mono text-slate-700 transition">
+            <strong class="text-violet-800">Prep:</strong> "Give me 3 talking points and 2 likely pushbacks for my call with [Role]."
+          </button>
+          <button type="button" onclick="window.copyText('Extract Confirmed Decisions, an Action Table, and a list of Unassigned/Unclear items—do not guess owners.', 'After-meeting prompt copied!')"
+            class="w-full text-left p-2 rounded-lg bg-slate-50 hover:bg-violet-50 border border-slate-200/70 text-[10px] font-mono text-slate-700 transition">
+            <strong class="text-violet-800">After:</strong> "Extract Confirmed Decisions, an Action Table, and Unassigned items—do not guess owners."
+          </button>
+        </section>
+
+        <!-- Module 05 Sign-Off -->
+        <section class="editorial-card rounded-xl p-3.5 border-t-2 border-t-emerald-600 flex flex-col justify-between">
+          <div>
+            <h2 class="font-sans text-[10px] font-bold uppercase tracking-[0.14em] text-ink mb-2">Module 05 Sign-Off Checklist</h2>
+            <div class="space-y-2 text-[10.5px] text-slate-700">
+              <label class="flex items-start gap-2 cursor-pointer select-none">
+                <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="mod05_chk_1" />
+                <span>Built a timed meeting agenda (<a href="page-059.html" class="font-semibold text-emerald-800 hover:underline">P.59</a>) and summarised messy notes (<a href="page-061.html" class="font-semibold text-emerald-800 hover:underline">P.61</a>).</span>
+              </label>
+              <label class="flex items-start gap-2 cursor-pointer select-none">
+                <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="mod05_chk_2" />
+                <span>Caught both hallucinated errors in the Red-Pen Test (<a href="page-063.html" class="font-semibold text-emerald-800 hover:underline">P.63</a>).</span>
+              </label>
+              <label class="flex items-start gap-2 cursor-pointer select-none">
+                <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="roadmap_day_8" />
+                <span>Filled out Weekly Sheet &amp; ticked off Day 8 on Roadmap (<a href="page-004.html" class="font-semibold text-emerald-800 hover:underline">P.4</a> - syncs automatically).</span>
+              </label>
+            </div>
+          </div>
+          <div class="mt-2 pt-2 border-t border-slate-100 font-mono text-[9px] text-slate-400">Day 8 of 14 complete.</div>
+        </section>
+      </div>
+
+      <!-- Up Next: Module 06 -->
+      <section class="mt-auto rounded-2xl bg-[#0B1220] text-white p-4 border border-white/10">
+        <div class="flex items-center justify-between gap-2 mb-1">
+          <span class="font-mono text-[9.5px] font-semibold uppercase tracking-[0.18em] text-blue-400">Up Next · Days 9–10 of 14</span>
+          <span class="font-mono text-[9.5px] text-slate-400">PAGES 67–77 · 105 MINS</span>
+        </div>
+        <h2 class="font-serif text-[18px] font-medium text-white leading-snug mb-1">
+          Module 06 - Word Documents, Reports &amp; Presentations
+        </h2>
+        <p class="text-[11px] text-slate-300 leading-relaxed mb-3">
+          With your inbox, spreadsheets, and meetings running smoothly, Module 06 shows you how to beat the blank page-drafting crisp business reports, summarising long PDFs with NotebookLM or Claude, and building clean 5-slide PowerPoint outlines.
+        </p>
+
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-2.5 border-t border-white/10">
+          <a href="page-004.html"
+            class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-slate-100 font-medium text-xs transition">
+            Return to 14-Day Roadmap (Page 4)
+          </a>
+          <button type="button" onclick="navigateToPage(67)"
+            class="inline-flex items-center gap-2.5 px-5 py-2 rounded-xl bg-white hover:bg-emerald-50 text-slate-950 font-semibold text-xs transition shadow-md">
+            <span>Start Module 06 (Page 67)</span>
+            <span class="font-mono text-emerald-700">→</span>
+          </button>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Shared Footer -->
+    <div id="a4-footer"></div>
+  </article>
+
+  <script src="../assets/js/manifest.js"></script>
+  <script src="../assets/js/shell.js"></script>
+  <script>
+    document.addEventListener('ebook:statechange', function () {
+      if (window.refreshToolbarProgress) window.refreshToolbarProgress();
+    });
+  </script>
+</body>
+</html>

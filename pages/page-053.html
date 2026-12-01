@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page 53 - 04.6 Analyse Business Numbers Safely · AI at Work</title>
+
+  <!-- Self-Hosted Fonts, Compiled Tailwind & Shared Styles (100% Offline Ready) -->
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/fonts.css" />
+  <link rel="stylesheet" href="../assets/css/tailwind.min.css" />
+  <link rel="stylesheet" href="../assets/css/ebook.css" />
+</head>
+<body data-page="53" data-section="MODULE 04 · 04.6 ANALYSE BUSINESS NUMBERS" class="studio-bg min-h-screen flex flex-col selection:bg-emerald-500/30 selection:text-emerald-900">
+
+  <!-- ==================== A4 PAGE 53: 04.6 — ANALYSE BUSINESS NUMBERS SAFELY ==================== -->
+  <article id="a4-canvas" class="a4-sheet rounded-2xl overflow-hidden flex flex-col page-animate">
+
+    <!-- Shared Top Quick-Nav Bar -->
+    <div id="a4-top-nav"></div>
+
+    <!-- Main Content -->
+    <div class="flex-1 px-7 sm:px-10 py-6 flex flex-col gap-4">
+
+      <!-- Editorial Masthead -->
+      <div class="flex flex-wrap items-end justify-between gap-3 border-b border-slate-900/15 pb-3.5">
+        <div>
+          <span class="font-mono text-[9.5px] font-semibold uppercase tracking-[0.2em] text-amber-700">Module 04 · Lesson 04.6</span>
+          <h1 class="font-serif text-[28px] sm:text-[32px] font-medium text-ink tracking-[-0.02em] leading-[1.1] mt-0.5">
+            04.6 - Analyse Business Numbers Safely
+          </h1>
+          <p class="text-xs text-slate-600 mt-1 max-w-2xl leading-relaxed">
+            Once your data is clean, AI can help you spot patterns like which month dipped, which product line grew fastest, or which region has unusually high returns in seconds.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-1.5 shrink-0 mb-0.5">
+          <span class="px-2.5 py-0.5 rounded-full text-[9.5px] font-medium bg-rose-50 text-rose-900 border border-rose-200/80">Operations &amp; Accounts</span>
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[9.5px] font-mono font-semibold bg-amber-50 text-amber-900 border border-amber-300/80 uppercase">
+            <span class="w-1.5 h-1.5 rounded-full bg-amber-600"></span>Safety Note
+          </span>
+        </div>
+      </div>
+
+      <!-- Before You Upload Any Spreadsheet -->
+      <section>
+        <h2 class="font-sans text-[11px] font-bold uppercase tracking-[0.14em] text-ink mb-2">Before You Upload Any Spreadsheet</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-[11.5px]">
+          <div class="editorial-card rounded-xl p-4 border-t-2 border-t-emerald-600">
+            <div class="font-mono text-[9.5px] font-bold uppercase tracking-wider text-emerald-800 mb-1">Practise Safely</div>
+            <p class="text-slate-600 leading-relaxed">
+              Use <strong>Tab 3 (Regional_Sales_Q3)</strong> in <code class="font-mono text-[10.5px] bg-slate-100 px-1 rounded text-ink">Module04_Global_Sales_Practice.xlsx</code>.
+            </p>
+          </div>
+          <div class="editorial-card rounded-xl p-4 border-t-2 border-t-amber-500">
+            <div class="font-mono text-[9.5px] font-bold uppercase tracking-wider text-amber-900 mb-1">For Real Work</div>
+            <p class="text-slate-600 leading-relaxed">
+              Never upload a live workbook containing customer names, emails, payroll, or bank/IBANs to a free public tool. Either anonymise a summary table (totals by region/month only) or use an employer-approved enterprise tool.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- The 4-Angle Business Analysis Prompt -->
+      <section class="rounded-2xl bg-[#0B1220] text-slate-100 p-4 sm:p-5 border border-white/10 shadow-lg editorial-grain overflow-hidden">
+        <div class="relative z-10 flex flex-wrap items-center justify-between gap-2 mb-3 pb-2 border-b border-white/10">
+          <span class="font-mono text-[9.5px] uppercase tracking-[0.18em] text-emerald-400 font-semibold">The 4-Angle Business Analysis Prompt</span>
+          <button type="button" id="copy-analysis-btn"
+            class="px-3.5 py-1.5 rounded-lg bg-white hover:bg-emerald-50 text-slate-950 font-mono text-[10px] font-semibold transition">
+            Copy Analysis Prompt
+          </button>
+        </div>
+        <div class="relative z-10 font-mono text-[10.5px] leading-[1.68] space-y-1.5 text-slate-200">
+          <p>Analyse the anonymised Q3 regional sales table below (in USD $) for an operations manager.</p>
+          <p class="text-emerald-300 font-semibold pt-0.5">Give me four concise sections:</p>
+          <ol class="list-decimal pl-4 space-y-1 text-slate-200">
+            <li><strong class="text-white">Headline Performance:</strong> Overall total, best month, and weakest month.</li>
+            <li><strong class="text-white">Regional Comparison:</strong> Rank the regions by total sales and show each region's % share of the total.</li>
+            <li><strong class="text-white">Trends &amp; Anomalies:</strong> Flag any sudden drops, spikes, or unusual figures worth investigating.</li>
+            <li><strong class="text-white">3 Follow-Up Questions:</strong> Smart questions my manager might ask in Monday's meeting.</li>
+          </ol>
+          <p class="pt-0.5"><strong class="text-amber-300">Guardrail:</strong> Base every point strictly on the numbers provided—do not invent business causes or assumptions. Show your maths so I can double-check it in Excel.</p>
+          <p class="text-slate-400">Data: <span class="text-emerald-300">[Paste anonymised summary table or upload fictional practice sheet]</span></p>
+        </div>
+      </section>
+
+      <!-- Verification Habit + Next CTA -->
+      <div class="mt-auto space-y-3">
+        <blockquote class="rounded-xl bg-emerald-50/70 border border-emerald-200/80 border-l-[3px] border-l-emerald-700 px-4 py-3.5">
+          <div class="font-mono text-[9px] font-semibold uppercase tracking-[0.18em] text-emerald-900 mb-1">Verification Habit</div>
+          <p class="text-[11.5px] text-ink leading-relaxed">
+            Always check AI's grand total and highest/lowest region against a quick <code class="font-mono text-[10.5px] bg-white px-1 rounded border border-emerald-200">=SUM()</code> in Excel. If the grand total matches, check one percentage calculation by hand before sharing.
+          </p>
+        </blockquote>
+
+        <div class="flex justify-end">
+          <a href="page-054.html"
+            class="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-xl bg-[#0B1220] hover:bg-slate-800 text-white font-semibold text-xs transition shadow-md">
+            <span>Next: Turn Numbers Into Charts</span>
+            <span class="font-mono text-emerald-400">→ P.54</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Shared Footer -->
+    <div id="a4-footer"></div>
+  </article>
+
+  <script src="../assets/js/manifest.js"></script>
+  <script src="../assets/js/shell.js"></script>
+  <script>
+    const ANALYSIS_PROMPT = `Analyse the anonymised Q3 regional sales table below (in USD $) for an operations manager.
+Give me four concise sections:
+1. Headline Performance: Overall total, best month, and weakest month.
+2. Regional Comparison: Rank the regions by total sales and show each region's % share of the total.
+3. Trends & Anomalies: Flag any sudden drops, spikes, or unusual figures worth investigating.
+4. 3 Follow-Up Questions: Smart questions my manager might ask in Monday's meeting.
+Guardrail: Base every point strictly on the numbers provided—do not invent business causes or assumptions. Show your maths so I can double-check it in Excel.
+Data: [Paste anonymised summary table or upload fictional practice sheet]`;
+
+    document.getElementById('copy-analysis-btn').addEventListener('click', () => {
+      window.copyText(ANALYSIS_PROMPT, '4-Angle Business Analysis Prompt copied!');
+    });
+  </script>
+</body>
+</html>

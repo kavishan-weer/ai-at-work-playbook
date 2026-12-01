@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page 9 - 00.2 Discover Your AI Starting Point · AI at Work</title>
+
+  <!-- Self-Hosted Fonts, Compiled Tailwind & Shared Styles (100% Offline Ready) -->
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/fonts.css" />
+  <link rel="stylesheet" href="../assets/css/tailwind.min.css" />
+  <link rel="stylesheet" href="../assets/css/ebook.css" />
+</head>
+<body data-page="9" data-section="MODULE 00 · 00.2 STARTING POINT WORKSHEET" class="studio-bg min-h-screen flex flex-col selection:bg-emerald-500/30 selection:text-emerald-900">
+
+  <!-- ==================== A4 PAGE 9: 00.2 — DISCOVER YOUR AI STARTING POINT ==================== -->
+  <article id="a4-canvas" class="a4-sheet rounded-2xl overflow-hidden flex flex-col page-animate">
+
+    <!-- Shared Top Quick-Nav Bar -->
+    <div id="a4-top-nav"></div>
+
+    <!-- Main Content -->
+    <div class="flex-1 px-7 sm:px-10 py-5 flex flex-col gap-4">
+
+      <!-- Editorial Masthead -->
+      <div class="flex flex-wrap items-end justify-between gap-3 border-b border-slate-900/15 pb-3">
+        <div>
+          <span class="font-mono text-[9.5px] font-semibold uppercase tracking-[0.2em] text-emerald-700">Module 00 · Lesson 00.2</span>
+          <h1 class="font-serif text-[28px] sm:text-[31px] font-medium text-ink tracking-[-0.02em] leading-[1.1] mt-0.5">
+            00.2 - Discover Your AI Starting Point
+          </h1>
+          <p class="text-[11.5px] text-slate-600 mt-1">
+            Take three minutes to record where you are today. You will compare these exact scores on <strong>Day 14 (Page 98)</strong> to see how far you have come.
+          </p>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0 mb-0.5">
+          <span class="px-2.5 py-0.5 rounded-full text-[9.5px] font-medium bg-emerald-50 text-emerald-900 border border-emerald-200/80">All Roles</span>
+          <span class="px-2.5 py-0.5 rounded-full text-[9.5px] font-mono font-semibold bg-indigo-50 text-indigo-800 border border-indigo-200/80 uppercase">Interactive Worksheet</span>
+        </div>
+      </div>
+
+      <!-- STEP 1: Choose Primary Office Role -->
+      <section>
+        <div class="flex items-baseline gap-2 mb-2">
+          <span class="font-serif italic text-base text-emerald-700">Step 1</span>
+          <h2 class="font-sans text-[11px] font-bold uppercase tracking-[0.12em] text-ink">Choose Your Primary Office Role</h2>
+        </div>
+        <p class="text-[11px] text-slate-500 mb-2">Tick the badge(s) that best match your weekly work (you will see these icons on examples throughout Book 1):</p>
+        <div class="editorial-card rounded-xl p-3 space-y-1.5">
+          <label class="flex items-start gap-2.5 text-[11px] text-slate-700 cursor-pointer select-none">
+            <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="role_admin" />
+            <span><strong class="text-ink">Admin &amp; Coordination</strong> (inboxes, scheduling, correspondence, filing)</span>
+          </label>
+          <label class="flex items-start gap-2.5 text-[11px] text-slate-700 cursor-pointer select-none">
+            <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="role_accounts" />
+            <span><strong class="text-ink">Accounts &amp; Finance Admin</strong> (invoices, spreadsheets, supplier queries, reconciliations)</span>
+          </label>
+          <label class="flex items-start gap-2.5 text-[11px] text-slate-700 cursor-pointer select-none">
+            <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="role_client" />
+            <span><strong class="text-ink">Client-Facing &amp; Sales</strong> (proposals, follow-ups, complaints, account updates)</span>
+          </label>
+          <label class="flex items-start gap-2.5 text-[11px] text-slate-700 cursor-pointer select-none">
+            <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="role_ops" />
+            <span><strong class="text-ink">Operations &amp; Projects</strong> (meetings, tracking tasks, reports, supplier comparisons)</span>
+          </label>
+          <label class="flex items-start gap-2.5 text-[11px] text-slate-700 cursor-pointer select-none">
+            <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="role_hr" />
+            <span><strong class="text-ink">HR, Public Sector or General Office</strong> (policies, documentation, stakeholder comms)</span>
+          </label>
+        </div>
+      </section>
+
+      <!-- STEP 2: Rate Starting Confidence (1-5 Interactive Selector) -->
+      <section>
+        <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+          <div class="flex items-baseline gap-2">
+            <span class="font-serif italic text-base text-emerald-700">Step 2</span>
+            <h2 class="font-sans text-[11px] font-bold uppercase tracking-[0.12em] text-ink">Rate Your Starting Confidence</h2>
+          </div>
+          <span class="font-mono text-[9.5px] text-slate-500">1 = No idea yet · 5 = Confident daily user</span>
+        </div>
+
+        <div class="editorial-card rounded-xl overflow-hidden">
+          <div id="confidence-rows" class="divide-y divide-slate-100">
+            <!-- Populated by inline script below -->
+          </div>
+        </div>
+
+        <!-- Auto-Calc Baseline Score Strip -->
+        <div class="mt-2.5 rounded-xl bg-[#0B1220] text-white px-4 py-3 flex flex-wrap items-center justify-between gap-3 border border-white/10">
+          <div class="flex items-center gap-3">
+            <span class="font-mono text-[9.5px] uppercase tracking-[0.16em] text-emerald-400">Your Day 1 Baseline Score</span>
+            <span id="baseline-score-readout" class="font-serif text-xl font-medium text-white">0 <span class="text-slate-400 text-sm">/ 30</span></span>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="w-28 h-1.5 rounded-full bg-white/10 overflow-hidden">
+              <div id="baseline-score-bar" class="h-full bg-emerald-400 rounded-full transition-all duration-300" style="width: 0%;"></div>
+            </div>
+            <span class="font-mono text-[9px] text-slate-400">Saved for Module 09 (P.98)</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 3: Top 3 Weekly Time-Wasters -->
+      <section class="mt-auto">
+        <div class="flex items-baseline gap-2 mb-1.5">
+          <span class="font-serif italic text-base text-emerald-700">Step 3</span>
+          <h2 class="font-sans text-[11px] font-bold uppercase tracking-[0.12em] text-ink">Name Your Top 3 Weekly Time-Wasters</h2>
+        </div>
+        <p class="text-[11px] text-slate-500 mb-2">Write down three repetitive tasks that drain your energy every week. These are your personal targets for the next 14 days.</p>
+
+        <div class="space-y-2">
+          <div class="flex items-center gap-2.5">
+            <span class="font-mono text-[10px] font-semibold text-slate-400 w-4">01</span>
+            <input type="text" data-persist="time_waster_1" placeholder="e.g., Writing up notes after the Monday operations call" class="ebook-input py-1.5 text-xs" />
+          </div>
+          <div class="flex items-center gap-2.5">
+            <span class="font-mono text-[10px] font-semibold text-slate-400 w-4">02</span>
+            <input type="text" data-persist="time_waster_2" placeholder="e.g., Chasing suppliers for late delivery updates" class="ebook-input py-1.5 text-xs" />
+          </div>
+          <div class="flex items-center gap-2.5">
+            <span class="font-mono text-[10px] font-semibold text-slate-400 w-4">03</span>
+            <input type="text" data-persist="time_waster_3" placeholder="e.g., Fixing broken VLOOKUP/XLOOKUP formulas in monthly sheets" class="ebook-input py-1.5 text-xs" />
+          </div>
+        </div>
+
+        <div class="mt-3.5 flex justify-end">
+          <button type="button" onclick="window.showToast('Profile saved automatically!'); setTimeout(() => window.location.href='page-010.html', 280);"
+            class="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-xl bg-[#0B1220] hover:bg-slate-800 text-white font-semibold text-xs transition shadow-md">
+            <span>Save Profile &amp; Continue</span>
+            <span class="font-mono text-emerald-400">→ P.10</span>
+          </button>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Shared Footer -->
+    <div id="a4-footer"></div>
+  </article>
+
+  <script src="../assets/js/manifest.js"></script>
+  <script src="../assets/js/shell.js"></script>
+  <script>
+    // Interactive 1-5 Confidence Rating Matrix + Auto-Calc Baseline Score
+    document.addEventListener('DOMContentLoaded', function () {
+      const skills = [
+        { key: 'day1_skill_1', label: 'Writing clear AI prompts' },
+        { key: 'day1_skill_2', label: 'Drafting & replying to work emails with AI' },
+        { key: 'day1_skill_3', label: 'Using AI for Excel formulas & data cleaning' },
+        { key: 'day1_skill_4', label: 'Turning meeting notes into summaries & action lists' },
+        { key: 'day1_skill_5', label: 'Drafting reports, slides & verified research' },
+        { key: 'day1_skill_6', label: 'Spotting AI errors & protecting confidential data' },
+      ];
+
+      const container = document.getElementById('confidence-rows');
+      const readout = document.getElementById('baseline-score-readout');
+      const bar = document.getElementById('baseline-score-bar');
+
+      function renderRows() {
+        let total = 0;
+        container.innerHTML = skills.map(s => {
+          const val = Number(window.EbookStore.get(s.key, 0)) || 0;
+          total += val;
+          return `
+            <div class="px-3.5 py-2 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <span class="text-[11.5px] text-ink font-medium">${s.label}</span>
+              <div class="flex items-center gap-1 shrink-0" role="radiogroup" aria-label="${s.label}">
+                ${[1, 2, 3, 4, 5].map(n => `
+                  <button type="button" data-skill="${s.key}" data-val="${n}"
+                    class="w-7 h-7 rounded-md font-mono text-[11px] font-semibold transition border ${
+                      val === n
+                        ? 'bg-[#0B1220] text-emerald-300 border-[#0B1220] shadow-sm'
+                        : 'bg-slate-50 text-slate-600 border-slate-200 hover:border-emerald-500 hover:text-ink'
+                    }">
+                    ${n}
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        readout.innerHTML = `${total} <span class="text-slate-400 text-sm">/ 30</span>`;
+        bar.style.width = `${Math.round((total / 30) * 100)}%`;
+        window.EbookStore.set('day1_baseline_total', total);
+
+        container.querySelectorAll('button[data-skill]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            window.EbookStore.set(btn.dataset.skill, Number(btn.dataset.val));
+            renderRows();
+          });
+        });
+      }
+
+      renderRows();
+    });
+  </script>
+</body>
+</html>

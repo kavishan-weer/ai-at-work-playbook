@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page 4 — Your 14-Day Visual Roadmap · AI at Work</title>
+
+  <!-- Self-Hosted Fonts, Compiled Tailwind & Shared Styles (100% Offline Ready) -->
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/fonts.css" />
+  <link rel="stylesheet" href="../assets/css/tailwind.min.css" />
+  <link rel="stylesheet" href="../assets/css/ebook.css" />
+</head>
+<body data-page="4" data-section="YOUR 14-DAY VISUAL ROADMAP" class="studio-bg min-h-screen flex flex-col selection:bg-emerald-500/30 selection:text-emerald-900">
+
+  <!-- ==================== A4 PAGE 4: YOUR 14-DAY VISUAL ROADMAP ==================== -->
+  <article id="a4-canvas" class="a4-sheet rounded-2xl overflow-hidden flex flex-col page-animate">
+
+    <!-- Shared Top Quick-Nav Bar -->
+    <div id="a4-top-nav"></div>
+
+    <!-- Main Page Content -->
+    <div class="flex-1 px-7 sm:px-10 py-5 flex flex-col gap-3.5">
+
+      <!-- Editorial Masthead -->
+      <div class="border-b border-slate-900/15 pb-3">
+        <span class="font-mono text-[9.5px] font-semibold uppercase tracking-[0.2em] text-emerald-700">Front Matter · Study Tracker</span>
+        <h1 class="font-serif text-[30px] sm:text-[34px] font-medium text-ink tracking-[-0.02em] leading-[1.1] mt-0.5">
+          Your 14-Day Visual Roadmap
+        </h1>
+        <p class="text-xs text-slate-600 mt-1">
+          Tick off each day as you finish. Aim for 35–60 minutes per session—or move at your own pace over three to four weeks.
+        </p>
+      </div>
+
+      <!-- Luxury Mastery Progress Dashboard Strip -->
+      <div class="rounded-2xl bg-[#0B1220] text-white p-4 border border-white/10 shadow-md flex items-center gap-4 editorial-grain overflow-hidden">
+        <!-- Circular SVG Progress Ring -->
+        <div class="relative z-10 w-12 h-12 flex items-center justify-center shrink-0">
+          <svg class="w-12 h-12" viewBox="0 0 48 48">
+            <circle cx="24" cy="24" r="19" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="3"/>
+            <circle id="page-progress-ring" class="progress-ring-circle" cx="24" cy="24" r="19" fill="none"
+              stroke="#34D399" stroke-width="3" stroke-linecap="round"
+              stroke-dasharray="119.38" stroke-dashoffset="119.38"/>
+          </svg>
+          <span id="page-progress-pct" class="absolute font-mono text-[10px] font-semibold text-white">0%</span>
+        </div>
+
+        <!-- Linear Progress & Reset Control -->
+        <div class="relative z-10 flex-1 min-w-0">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <span id="roadmap-progress-label" class="font-mono text-[11px] font-medium text-slate-100 tracking-wide">
+              Progress: 0 / 14 Days Completed (0%)
+            </span>
+            <button id="reset-roadmap-btn" type="button"
+              class="no-print font-mono text-[9.5px] uppercase tracking-wider px-2.5 py-1 rounded-md bg-white/[0.06] hover:bg-rose-500/20 hover:text-rose-200 border border-white/10 text-slate-300 transition">
+              Reset Progress
+            </button>
+          </div>
+          <div class="w-full h-1.5 rounded-full bg-white/10 overflow-hidden">
+            <div id="roadmap-progress-bar" class="h-full rounded-full bg-gradient-to-r from-emerald-400 to-teal-300 transition-all duration-300" style="width: 0%;"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- WEEK 1 TABLE -->
+      <section>
+        <div class="flex items-baseline justify-between mb-1.5">
+          <div class="flex items-baseline gap-2">
+            <span class="font-serif italic text-base text-emerald-700">Week 1</span>
+            <h2 class="font-sans text-[11px] font-bold uppercase tracking-[0.12em] text-ink">Foundations, Prompting, Emails &amp; Excel</h2>
+          </div>
+          <span class="font-mono text-[9px] uppercase tracking-widest text-slate-400">Days 01–07</span>
+        </div>
+        <div class="editorial-card rounded-xl overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse text-[10.5px]">
+              <thead>
+                <tr class="bg-[#0B1220] text-slate-200 font-mono text-[8.5px] uppercase tracking-[0.15em]">
+                  <th class="py-1.5 px-2.5 text-center w-10 font-medium">Done</th>
+                  <th class="py-1.5 px-2 w-14 font-medium">Day</th>
+                  <th class="py-1.5 px-2 font-medium">Focus Module</th>
+                  <th class="py-1.5 px-2 w-16 font-medium">Est. Time</th>
+                  <th class="py-1.5 px-2 font-medium">What You Will Walk Away With</th>
+                  <th class="py-1.5 px-2.5 text-right w-14 font-medium">Jump</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100">
+                <tr data-day-row="1" class="transition-colors">
+                  <td class="py-1.5 px-2.5 text-center"><input type="checkbox" class="ebook-checkbox" data-persist="roadmap_day_1" aria-label="Mark Day 1 complete" /></td>
+                  <td class="py-1.5 px-2 font-mono font-semibold text-ink">Day 1</td>
+                  <td class="py-1.5 px-2 font-semibold text-ink">Module 00: Getting Started</td>
+                  <td class="py-1.5 px-2 font-mono text-[10px] text-slate-500">35 mins</td>
+                  <td class="py-1.5 px-2 text-slate-600">First 5-minute AI win + 5 Golden Rules checked</td>
+                  <td class="py-1.5 px-2.5 text-right"><button type="button" onclick="navigateToPage(7)" class="font-mono text-[9.5px] font-semibold text-emerald-800 hover:underline">P.7</button></td>
+                </tr>
+                <tr data-day-row="2" class="transition-colors">
+                  <td class="py-1.5 px-2.5 text-center"><input type="checkbox" class="ebook-checkbox" data-persist="roadmap_day_2" aria-label="Mark Day 2 complete" /></td>
+                  <td class="py-1.5 px-2 font-mono font-semibold text-ink">Day 2</td>
+                  <td class="py-1.5 px-2 font-semibold text-ink">Module 01: Understanding AI &amp; 7 Tools</td>
+                  <td class="py-1.5 px-2 font-mono text-[10px] text-slate-500">70 mins</td>
+                  <td class="py-1.5 px-2 text-slate-600">Tool Cheat Sheet + Free vs. Paid decision</td>
+                  <td class="py-1.5 px-2.5 text-right"><button type="button" onclick="navigateToPage(14)" class="font-mono text-[9.5px] font-semibold text-emerald-800 hover:underline">P.14</button></td>
+                </tr>
+                <tr data-day-row="3" class="transition-colors">
+                  <td class="py-1.5 px-2.5 text-center"><input type="checkbox" class="ebook-checkbox" data-persist="roadmap_day_3" aria-label="Mark Day 3 complete" /></td>
+                  <td class="py-1.5 px-2 font-mono font-semibold text-ink">Day 3</td>
+                  <td class="py-1.5 px-2 font-semibold text-ink">Module 02: Prompting Clearly</td>
+                  <td class="py-1.5 px-2 font-mono text-[10px] text-slate-500">90 mins</td>
+                  <td class="py-1.5 px-2 text-slate-600">Custom Instructions set + 5 reusable prompt templates</td>
+                  <td class="py-1.5 px-2.5 text-right"><button type="button" onclick="navigateToPage(26)" class="font-mono text-[9.5px] font-semibold text-emerald-800 hover:underline">P.26</button></td>
+                </tr>
+                <tr data-day-row="4" class="transition-colors">
+                  <td class="py-1.5 px-2.5 text-center"><input type="checkbox" class="ebook-checkbox" data-persist="roadmap_day_4" aria-label="Mark Day 4 complete" /></td>
+                  <td class="py-1.5 px-2 font-mono font-semibold text-ink">Day 4</td>
+                  <td class="py-1.5 px-2 font-semibold text-ink">Module 03 (Pt 1): Emails &amp; Tone</td>
+                  <td class="py-1.5 px-2 font-mono text-[10px] text-slate-500">45 mins</td>
+                  <td class="py-1.5 px-2 text-slate-600">Polished drafts from rough notes + difficult reply</td>
+                  <td class="py-1.5 px-2.5 text-right"><button type="button" onclick="navigateToPage(36)" class="font-mono text-[9.5px] font-semibold text-emerald-800 hover:underline">P.36</button></td>
+                </tr>
+                <tr data-day-row="5" class="transition-colors">
+                  <td class="py-1.5 px-2.5 text-center"><input type="checkbox" class="ebook-checkbox" data-persist="roadmap_day_5" aria-label="Mark Day 5 complete" /></td>
+                  <td class="py-1.5 px-2 font-mono font-semibold text-ink">Day 5</td>
+                  <td class="py-1.5 px-2 font-semibold text-ink">Module 03 (Pt 2): Inbox Management</td>
+                  <td class="py-1.5 px-2 font-mono text-[10px] text-slate-500">45 mins</td>
+                  <td class="py-1.5 px-2 text-slate-600">Completed Office Inbox Challenge</td>
+                  <td class="py-1.5 px-2.5 text-right"><button type="button" onclick="navigateToPage(40)" class="font-mono text-[9.5px] font-semibold text-emerald-800 hover:underline">P.40</button></td>
+                </tr>
+                <tr data-day-row="6" class="transition-colors">
+                  <td class="py-1.5 px-2.5 text-center"><input type="checkbox" class="ebook-checkbox" data-persist="roadmap_day_6" aria-label="Mark Day 6 complete" /></td>
+                  <td class="py-1.5 px-2 font-mono font-semibold text-ink">Day 6</td>
+                  <td class="py-1.5 px-2 font-semibold text-ink">Module 04 (Pt 1): Excel Formulas</td>
+                  <td class="py-1.5 px-2 font-mono text-[10px] text-slate-500">60 mins</td>
+                  <td class="py-1.5 px-2 text-slate-600">Working, verified formulas + error fixes</td>
+                  <td class="py-1.5 px-2.5 text-right"><button type="button" onclick="navigateToPage(46)" class="font-mono text-[9.5px] font-semibold text-emerald-800 hover:underline">P.46</button></td>
+                </tr>
+                <tr data-day-row="7" class="transition-colors">
+                  <td class="py-1.5 px-2.5 text-center"><input type="checkbox" class="ebook-checkbox" data-persist="roadmap_day_7" aria-label="Mark Day 7 complete" /></td>
+                  <td class="py-1.5 px-2 font-mono font-semibold text-ink">Day 7</td>
+                  <td class="py-1.5 px-2 font-semibold text-ink">Module 04 (Pt 2): Cleaning &amp; Analysis</td>
+                  <td class="py-1.5 px-2 font-mono text-[10px] text-slate-500">60 mins</td>
+                  <td class="py-1.5 px-2 text-slate-600">Cleaned dataset + plain-English sales summary</td>
+                  <td class="py-1.5 px-2.5 text-right"><button type="button" onclick="navigateToPage(52)" class="font-mono text-[9.5px] font-semibold text-emerald-800 hover:underline">P.52</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- WEEK 2 TABLE -->
+      <section>
+        <div class="flex items-baseline justify-between mb-1.5">
+          <div class="flex items-baseline gap-2">
+            <span class="font-serif italic text-base text-indigo-700">Week 2</span>
+            <h2 class="font-sans text-[11px] font-bold uppercase tracking-[0.12em] text-ink">Meetings, Documents, Workflows &amp; Capstone</h2>
+          </div>
+          <span class="font-mono text-[9px] uppercase tracking-widest text-slate-400">Days 08–14</span>
+        </div>
+        <div class="editorial-card rounded-xl overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse text-[10.5px]">
+              <thead>
+                <tr class="bg-[#0B1220] text-slate-200 font-mono text-[8.5px] uppercase tracking-[0.15em]">
+                  <th class="py-1.5 px-2.5 text-center w-10 font-medium">Done</th>
+                  <th class="py-1.5 px-2 w-14 font-medium">Day</th>
+                  <th class="py-1.5 px-2 font-medium">Focus Module</th>
+                  <th class="py-1.5 px-2 w-16 font-medium">Est. Time</th>
+                  <th class="py-1.5 px-2 font-medium">What You Will Walk Away With</th>
+                  <th class="py-1.5 px-2.5 text-right w-14 font-medium">Jump</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100">
+                <tr data-day-row="8" class="transition-colors">
+                  <td class="py-1.5 px-2.5 text-center"><input type="checkbox" class="ebook-checkbox" data-persist="roadmap_day_8" aria-label="Mark Day 8 complete" /></td>
+                  <td class="py-1.5 px-2 font-mono font-semibold text-ink">Day 8</td>
+                  <td class="py-1.5 px-2 font-semibold text-ink">Module 05: Meetings &amp; Planning</td>
+                  <td class="py-1.5 px-2 font-mono text-[10px] text-slate-500">75 mins</td>
+                  <td class="py-1.5 px-2 text-slate-600">Agenda, action list, and weekly work plan</td>
+                  <td class="py-1.5 px-2.5 text-right"><button type="button" onclick="navigateToPage(58)" class="font-mono text-[9.5px] font-semibold text-indigo-800 hover:underline">P.58</button></td>
+                </tr>
+                <tr data-day-row="9" class="transition-colors">
+                  <td class="py-1.5 px-2.5 text-center"><input type="checkbox" class="ebook-checkbox" data-persist="roadmap_day_9" aria-label="Mark Day 9 complete" /></td>
+                  <td class="py-1.5 px-2 font-mono font-semibold text-ink">Day 9</td>
+                  <td class="py-1.5 px-2 font-semibold text-ink">Module 06 (Pt 1): Word &amp; Reports</td>
+                  <td class="py-1.5 px-2 font-mono text-[10px] text-slate-500">55 mins</td>
+                  <td class="py-1.5 px-2 text-slate-600">Structured 1-page business report</td>
+                  <td class="py-1.5 px-2.5 text-right"><button type="button" onclick="navigateToPage(67)" class="font-mono text-[9.5px] font-semibold text-indigo-800 hover:underline">P.67</button></td>
+                </tr>
+                <tr data-day-row="10" class="transition-colors">
+                  <td class="py-1.5 px-2.5 text-center"><input type="checkbox" class="ebook-checkbox" data-persist="roadmap_day_10" aria-label="Mark Day 10 complete" /></td>
+                  <td class="py-1.5 px-2 font-mono font-semibold text-ink">Day 10</td>
+                  <td class="py-1.5 px-2 font-semibold text-ink">Module 06 (Pt 2): Presentations</td>
+                  <td class="py-1.5 px-2 font-mono text-[10px] text-slate-500">50 mins</td>
+                  <td class="py-1.5 px-2 text-slate-600">5-slide presentation outline + speaker notes</td>
+                  <td class="py-1.5 px-2.5 text-right"><button type="button" onclick="navigateToPage(72)" class="font-mono text-[9.5px] font-semibold text-indigo-800 hover:underline">P.72</button></td>
+                </tr>
+                <tr data-day-row="11" class="transition-colors">
+                  <td class="py-1.5 px-2.5 text-center"><input type="checkbox" class="ebook-checkbox" data-persist="roadmap_day_11" aria-label="Mark Day 11 complete" /></td>
+                  <td class="py-1.5 px-2 font-mono font-semibold text-ink">Day 11</td>
+                  <td class="py-1.5 px-2 font-semibold text-ink">Module 07: Research &amp; Fact-Checking</td>
+                  <td class="py-1.5 px-2 font-mono text-[10px] text-slate-500">60 mins</td>
+                  <td class="py-1.5 px-2 text-slate-600">Verified supplier comparison matrix</td>
+                  <td class="py-1.5 px-2.5 text-right"><button type="button" onclick="navigateToPage(78)" class="font-mono text-[9.5px] font-semibold text-indigo-800 hover:underline">P.78</button></td>
+                </tr>
+                <tr data-day-row="12" class="transition-colors">
+                  <td class="py-1.5 px-2.5 text-center"><input type="checkbox" class="ebook-checkbox" data-persist="roadmap_day_12" aria-label="Mark Day 12 complete" /></td>
+                  <td class="py-1.5 px-2 font-mono font-semibold text-ink">Day 12</td>
+                  <td class="py-1.5 px-2 font-semibold text-ink">Module 08: AI-Powered Workday</td>
+                  <td class="py-1.5 px-2 font-mono text-[10px] text-slate-500">75 mins</td>
+                  <td class="py-1.5 px-2 text-slate-600">Personal 3-step workflow + prompt library</td>
+                  <td class="py-1.5 px-2.5 text-right"><button type="button" onclick="navigateToPage(86)" class="font-mono text-[9.5px] font-semibold text-indigo-800 hover:underline">P.86</button></td>
+                </tr>
+                <tr data-day-row="13" class="transition-colors">
+                  <td class="py-1.5 px-2.5 text-center"><input type="checkbox" class="ebook-checkbox" data-persist="roadmap_day_13" aria-label="Mark Day 13 complete" /></td>
+                  <td class="py-1.5 px-2 font-mono font-semibold text-ink">Day 13</td>
+                  <td class="py-1.5 px-2 font-semibold text-ink">Bridge + Module 09: Career Plan</td>
+                  <td class="py-1.5 px-2 font-mono text-[10px] text-slate-500">45 mins</td>
+                  <td class="py-1.5 px-2 text-slate-600">Workplace safety checkpoint + 30-Day Plan</td>
+                  <td class="py-1.5 px-2.5 text-right"><button type="button" onclick="navigateToPage(95)" class="font-mono text-[9.5px] font-semibold text-indigo-800 hover:underline">P.95</button></td>
+                </tr>
+                <tr data-day-row="14" class="transition-colors">
+                  <td class="py-1.5 px-2.5 text-center"><input type="checkbox" class="ebook-checkbox" data-persist="roadmap_day_14" aria-label="Mark Day 14 complete" /></td>
+                  <td class="py-1.5 px-2 font-mono font-semibold text-ink">Day 14</td>
+                  <td class="py-1.5 px-2 font-semibold text-ink">Module 10: Final Challenge</td>
+                  <td class="py-1.5 px-2 font-mono text-[10px] text-slate-500">90 mins</td>
+                  <td class="py-1.5 px-2 text-slate-600">Completed Harbour &amp; Co. Portfolio + Certificate</td>
+                  <td class="py-1.5 px-2.5 text-right"><button type="button" onclick="navigateToPage(102)" class="font-mono text-[9.5px] font-semibold text-rose-700 hover:underline">P.102</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Study Commitment Box -->
+      <section class="mt-auto editorial-card rounded-xl p-4 border-l-2 border-l-indigo-600">
+        <div class="flex items-center justify-between gap-2 mb-2.5">
+          <span class="font-mono text-[9.5px] font-semibold uppercase tracking-[0.18em] text-indigo-800">
+            Commitment Box · Personal Study Pledge
+          </span>
+          <span class="font-mono text-[9px] text-slate-400">Auto-saves locally</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div>
+            <label for="commit-start" class="block font-mono text-[9px] uppercase tracking-wider text-slate-500 mb-1">My Start Date</label>
+            <input id="commit-start" type="text" data-persist="commitment_start_date" placeholder="DD/MM/YYYY" class="ebook-input font-mono text-xs py-1.5" />
+          </div>
+          <div>
+            <label for="commit-finish" class="block font-mono text-[9px] uppercase tracking-wider text-slate-500 mb-1">My Target Finish Date</label>
+            <input id="commit-finish" type="text" data-persist="commitment_finish_date" placeholder="DD/MM/YYYY" class="ebook-input font-mono text-xs py-1.5" />
+          </div>
+          <div>
+            <label for="commit-slot" class="block font-mono text-[9px] uppercase tracking-wider text-slate-500 mb-1">My Regular Study Slot</label>
+            <input id="commit-slot" type="text" data-persist="commitment_study_slot" placeholder="e.g., Tue/Thu 8:00 AM or Lunchtime" class="ebook-input text-xs py-1.5" />
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Shared Footer -->
+    <div id="a4-footer"></div>
+  </article>
+
+  <script src="../assets/js/manifest.js"></script>
+  <script src="../assets/js/shell.js"></script>
+  <script>
+    // Sync Roadmap Progress Ring, Linear Bar, Row Highlighting & Toolbar
+    document.addEventListener('DOMContentLoaded', function () {
+      const labelEl = document.getElementById('roadmap-progress-label');
+      const barEl = document.getElementById('roadmap-progress-bar');
+      const ringEl = document.getElementById('page-progress-ring');
+      const pctEl = document.getElementById('page-progress-pct');
+      const resetBtn = document.getElementById('reset-roadmap-btn');
+      const circ = 2 * Math.PI * 19;
+
+      function updateRoadmapUI() {
+        let done = 0;
+        for (let d = 1; d <= 14; d++) {
+          const cb = document.querySelector(`[data-persist="roadmap_day_${d}"]`);
+          const row = document.querySelector(`[data-day-row="${d}"]`);
+          const checked = cb ? cb.checked : false;
+          if (checked) done++;
+          if (row) row.classList.toggle('bg-emerald-50/60', checked);
+        }
+        const pct = Math.round((done / 14) * 100);
+        labelEl.textContent = `Progress: ${done} / 14 Days Completed (${pct}%)`;
+        barEl.style.width = `${pct}%`;
+        pctEl.textContent = `${pct}%`;
+        ringEl.setAttribute('stroke-dashoffset', (circ * (1 - done / 14)).toFixed(2));
+        if (window.refreshToolbarProgress) window.refreshToolbarProgress();
+      }
+
+      document.addEventListener('ebook:statechange', updateRoadmapUI);
+
+      resetBtn.addEventListener('click', function () {
+        for (let d = 1; d <= 14; d++) {
+          window.EbookStore.set('roadmap_day_' + d, false);
+          const cb = document.querySelector(`[data-persist="roadmap_day_${d}"]`);
+          if (cb) cb.checked = false;
+        }
+        updateRoadmapUI();
+        window.showToast('14-Day Roadmap progress reset.');
+      });
+
+      setTimeout(updateRoadmapUI, 0);
+    });
+  </script>
+</body>
+</html>

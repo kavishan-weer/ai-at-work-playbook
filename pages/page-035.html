@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page 35 - Module 02 Deliverable: Prompt Builder &amp; Checklist · AI at Work</title>
+
+  <!-- Self-Hosted Fonts, Compiled Tailwind & Shared Styles (100% Offline Ready) -->
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/fonts.css" />
+  <link rel="stylesheet" href="../assets/css/tailwind.min.css" />
+  <link rel="stylesheet" href="../assets/css/ebook.css" />
+</head>
+<body data-page="35" data-section="MODULE 02 · DELIVERABLE & SIGN-OFF" class="studio-bg min-h-screen flex flex-col selection:bg-emerald-500/30 selection:text-emerald-900">
+
+  <!-- ==================== A4 PAGE 35: MODULE 02 DELIVERABLE ==================== -->
+  <article id="a4-canvas" class="a4-sheet rounded-2xl overflow-hidden flex flex-col page-animate">
+
+    <!-- Shared Top Quick-Nav Bar -->
+    <div id="a4-top-nav"></div>
+
+    <!-- Main Content -->
+    <div class="flex-1 px-7 sm:px-10 py-5 flex flex-col gap-3.5">
+
+      <!-- Editorial Masthead -->
+      <div class="flex flex-wrap items-end justify-between gap-3 border-b border-slate-900/15 pb-3">
+        <div>
+          <span class="font-mono text-[9.5px] font-semibold uppercase tracking-[0.2em] text-emerald-700">Module 02 · Action Worksheet</span>
+          <h1 class="font-serif text-[27px] sm:text-[31px] font-medium text-ink tracking-[-0.02em] leading-[1.1] mt-0.5">
+            Your Personal Prompt Builder &amp; Checklist
+          </h1>
+          <p class="text-[11.5px] text-slate-600 mt-1">
+            Build one reusable template right now for a real weekly task from your <a href="page-009.html" class="font-semibold text-emerald-800 hover:underline">Page 9 Time-Wasters</a> list.
+          </p>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0 mb-0.5">
+          <span class="px-2.5 py-0.5 rounded-full text-[9.5px] font-medium bg-emerald-50 text-emerald-900 border border-emerald-200/80">All Roles</span>
+          <span class="px-2.5 py-0.5 rounded-full text-[9.5px] font-mono font-semibold bg-[#0B1220] text-emerald-300 uppercase">Module 02 Deliverable</span>
+        </div>
+      </div>
+
+      <!-- Fillable 4-Part Prompt Builder -->
+      <section class="editorial-card rounded-2xl p-4 border-t-[3px] border-t-indigo-600 space-y-2.5">
+        <div class="flex items-center justify-between gap-2 pb-1.5 border-b border-slate-100">
+          <span class="font-mono text-[9.5px] font-bold uppercase tracking-[0.16em] text-indigo-800">Fillable 4-Part Prompt Builder</span>
+          <span class="font-mono text-[9px] text-slate-400">Auto-saves locally</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+          <div>
+            <label for="pb-name" class="block font-mono text-[9.5px] font-semibold text-slate-600 mb-1">Template Name</label>
+            <input id="pb-name" type="text" data-persist="pb_name" placeholder="e.g., Monday Supplier Chaser"
+              style="padding: 0.42rem 0.65rem; font-size: 0.72rem; height: 2.15rem;" class="ebook-input text-xs" />
+          </div>
+          <div>
+            <label for="pb-holders" class="block font-mono text-[9.5px] font-semibold text-slate-600 mb-1">My [Placeholders] to fill each week</label>
+            <input id="pb-holders" type="text" data-persist="pb_placeholders" placeholder="e.g., [Supplier Name], [Order #], [Original Date]"
+              style="padding: 0.42rem 0.6rem; font-size: 0.64rem; height: 2.15rem;" class="ebook-input text-xs font-mono" />
+          </div>
+          <div>
+            <label for="pb-task" class="block font-mono text-[9.5px] font-semibold text-emerald-800 mb-1">1. TASK (Action verb)</label>
+            <textarea id="pb-task" rows="2" data-persist="pb_task" placeholder="e.g., Draft a polite follow-up email..."
+              style="padding: 0.4rem 0.65rem; font-size: 0.72rem; line-height: 1.38;" class="ebook-input resize-none"></textarea>
+          </div>
+          <div>
+            <label for="pb-context" class="block font-mono text-[9.5px] font-semibold text-indigo-800 mb-1">2. CONTEXT (Who &amp; why)</label>
+            <textarea id="pb-context" rows="2" data-persist="pb_context" placeholder="e.g., For a regular supplier whose delivery is 2 days overdue..."
+              style="padding: 0.4rem 0.65rem; font-size: 0.72rem; line-height: 1.38;" class="ebook-input resize-none"></textarea>
+          </div>
+          <div>
+            <label for="pb-req" class="block font-mono text-[9.5px] font-semibold text-amber-900 mb-1">3. REQUIREMENTS (Tone, length, guardrails)</label>
+            <textarea id="pb-req" rows="2" data-persist="pb_req" placeholder="e.g., Clear workplace English, under 100 words, firm but friendly..."
+              style="padding: 0.4rem 0.65rem; font-size: 0.72rem; line-height: 1.38;" class="ebook-input resize-none"></textarea>
+          </div>
+          <div>
+            <label for="pb-format" class="block font-mono text-[9.5px] font-semibold text-ink mb-1">4. FORMAT (Layout)</label>
+            <textarea id="pb-format" rows="2" data-persist="pb_format" placeholder="e.g., Subject line + 2 short paragraphs + clear call to action"
+              style="padding: 0.4rem 0.65rem; font-size: 0.72rem; line-height: 1.38;" class="ebook-input resize-none"></textarea>
+          </div>
+        </div>
+
+        <div class="pt-1 flex justify-end">
+          <button type="button" id="combine-copy-btn"
+            class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#0B1220] hover:bg-slate-800 text-white font-mono text-[10.5px] font-semibold transition shadow-sm">
+            <span>Combine &amp; Copy My New Template (Web)</span>
+            <span class="text-emerald-400">↗</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 5-Point Prompt Quality Checklist + Module 02 Sign-Off -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <!-- 5-Point Checklist -->
+        <section class="editorial-card rounded-xl p-3.5 border-t-2 border-t-emerald-600">
+          <h2 class="font-sans text-[10.5px] font-bold uppercase tracking-[0.14em] text-ink mb-2">The 5-Point Prompt Quality Checklist</h2>
+          <div class="space-y-1.5 text-[10.5px] text-slate-700">
+            <label class="flex items-start gap-2 cursor-pointer select-none">
+              <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="mod02_qchk_1" />
+              <span><strong class="text-ink">Anonymised:</strong> Stripped real client names, National IDs (SSNs/PPSNs), bank/IBANs, and confidential figures?</span>
+            </label>
+            <label class="flex items-start gap-2 cursor-pointer select-none">
+              <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="mod02_qchk_2" />
+              <span><strong class="text-ink">Clear Task &amp; Audience:</strong> Does AI know what to produce and who will read it?</span>
+            </label>
+            <label class="flex items-start gap-2 cursor-pointer select-none">
+              <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="mod02_qchk_3" />
+              <span><strong class="text-ink">Regional English &amp; Tone:</strong> Local spelling and tone rules set?</span>
+            </label>
+            <label class="flex items-start gap-2 cursor-pointer select-none">
+              <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="mod02_qchk_4" />
+              <span><strong class="text-ink">Format Specified:</strong> Bullets, table, word cap, or specific headings?</span>
+            </label>
+            <label class="flex items-start gap-2 cursor-pointer select-none">
+              <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="mod02_qchk_5" />
+              <span><strong class="text-ink">Guardrail Included:</strong> Told AI not to invent missing facts or commitments?</span>
+            </label>
+          </div>
+        </section>
+
+        <!-- Module 02 Sign-Off -->
+        <section class="editorial-card rounded-xl p-3.5 border-t-2 border-t-slate-900 flex flex-col justify-between">
+          <div>
+            <h2 class="font-sans text-[10.5px] font-bold uppercase tracking-[0.14em] text-ink mb-2">Module 02 Sign-Off</h2>
+            <div class="space-y-2 text-[11px] text-slate-700">
+              <label class="flex items-start gap-2 cursor-pointer select-none">
+                <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="mod02_chk_1" />
+                <span>Custom Instructions set up in my main AI tool (<a href="page-030.html" class="font-semibold text-emerald-800 hover:underline">Page 30</a>).</span>
+              </label>
+              <label class="flex items-start gap-2 cursor-pointer select-none">
+                <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="mod02_chk_2" />
+                <span>Completed Fix 5 Weak Prompts (<a href="page-032.html" class="font-semibold text-emerald-800 hover:underline">Page 32</a>) and built my reusable template above.</span>
+              </label>
+              <label class="flex items-start gap-2 cursor-pointer select-none">
+                <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="roadmap_day_3" />
+                <span>Day 3 ticked off on the 14-Day Visual Roadmap (<a href="page-004.html" class="font-semibold text-emerald-800 hover:underline">Page 4</a> - syncs automatically).</span>
+              </label>
+            </div>
+          </div>
+          <div class="mt-3 pt-2 border-t border-slate-100 font-mono text-[9px] text-slate-400">
+            Prompting mastery unlocked - ready for live inbox workflows.
+          </div>
+        </section>
+      </div>
+
+      <!-- Up Next: Module 03 -->
+      <section class="mt-auto rounded-2xl bg-[#0B1220] text-white p-4 border border-white/10">
+        <div class="flex items-center justify-between gap-2 mb-1">
+          <span class="font-mono text-[9.5px] font-semibold uppercase tracking-[0.18em] text-sky-400">Up Next · Days 4-5 of 14</span>
+          <span class="font-mono text-[9.5px] text-slate-400">PAGES 36-45 · 90 MINS</span>
+        </div>
+        <h2 class="font-serif text-[18px] font-medium text-white leading-snug mb-1">
+          Module 03 - Emails &amp; Everyday Communication
+        </h2>
+        <p class="text-[11px] text-slate-300 leading-relaxed mb-3">
+          Put your new prompting formula to work on the #1 office time-drain: clearing your inbox, handling tricky client replies, and summarising endless email threads in minutes.
+        </p>
+
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-2.5 border-t border-white/10">
+          <a href="page-004.html"
+            class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-slate-100 font-medium text-xs transition">
+            Return to 14-Day Roadmap (Page 4)
+          </a>
+          <button type="button" onclick="navigateToPage(36)"
+            class="inline-flex items-center gap-2.5 px-5 py-2 rounded-xl bg-white hover:bg-emerald-50 text-slate-950 font-semibold text-xs transition shadow-md">
+            <span>Start Module 03 (Page 36)</span>
+            <span class="font-mono text-emerald-700">→</span>
+          </button>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Shared Footer -->
+    <div id="a4-footer"></div>
+  </article>
+
+  <script src="../assets/js/manifest.js"></script>
+  <script src="../assets/js/shell.js"></script>
+  <script>
+    document.getElementById('combine-copy-btn').addEventListener('click', function () {
+      const name = document.getElementById('pb-name').value.trim();
+      const task = document.getElementById('pb-task').value.trim();
+      const ctx = document.getElementById('pb-context').value.trim();
+      const req = document.getElementById('pb-req').value.trim();
+      const fmt = document.getElementById('pb-format').value.trim();
+      const holders = document.getElementById('pb-holders').value.trim();
+
+      if (!task && !ctx && !req && !fmt) {
+        window.showToast('Fill in at least one part of your template first.');
+        return;
+      }
+
+      const lines = [];
+      if (name) lines.push(`# ${name}`);
+      if (task) lines.push(`[TASK] ${task}`);
+      if (ctx) lines.push(`[CONTEXT] ${ctx}`);
+      if (req) lines.push(`[REQUIREMENTS] ${req}`);
+      if (fmt) lines.push(`[FORMAT] ${fmt}`);
+      if (holders) lines.push(`Placeholders: ${holders}`);
+
+      window.copyText(lines.join('\n'), 'Your custom prompt template has been copied!');
+    });
+
+    document.addEventListener('ebook:statechange', function () {
+      if (window.refreshToolbarProgress) window.refreshToolbarProgress();
+    });
+  </script>
+</body>
+</html>

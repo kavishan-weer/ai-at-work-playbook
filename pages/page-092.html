@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page 92 - Interactive: The Busy Friday Office Sprint · AI at Work</title>
+
+  <!-- Self-Hosted Fonts, Compiled Tailwind & Shared Styles (100% Offline Ready) -->
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/fonts.css" />
+  <link rel="stylesheet" href="../assets/css/tailwind.min.css" />
+  <link rel="stylesheet" href="../assets/css/ebook.css" />
+</head>
+<body data-page="92" data-section="MODULE 08 · BUSY FRIDAY SPRINT" class="studio-bg min-h-screen flex flex-col selection:bg-emerald-500/30 selection:text-emerald-900">
+
+  <!-- ==================== A4 PAGE 92: INTERACTIVE — THE BUSY FRIDAY OFFICE SPRINT ==================== -->
+  <article id="a4-canvas" class="a4-sheet rounded-2xl overflow-hidden flex flex-col page-animate">
+
+    <!-- Shared Top Quick-Nav Bar -->
+    <div id="a4-top-nav"></div>
+
+    <!-- Main Content -->
+    <div class="flex-1 px-7 sm:px-10 py-5 flex flex-col gap-3.5">
+
+      <!-- Editorial Masthead -->
+      <div class="flex flex-wrap items-end justify-between gap-2 border-b border-slate-900/15 pb-3">
+        <div>
+          <span class="font-mono text-[9.5px] font-semibold uppercase tracking-[0.2em] text-emerald-700">Module 08 · Practical Simulation</span>
+          <h1 class="font-serif text-[26px] sm:text-[30px] font-medium text-ink tracking-[-0.02em] leading-[1.1] mt-0.5">
+            Interactive: The Busy Friday Office Sprint
+          </h1>
+          <p class="text-[11.5px] text-slate-600 mt-1 max-w-2xl leading-snug">
+            It is <strong>3:30 PM on Friday</strong>. You want to finish on time at 5:00 PM. Produce <strong>3 deliverables in under 15 minutes</strong> inside one chained AI chat - with a human check between every stage.
+          </p>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0 mb-0.5">
+          <span class="px-2.5 py-0.5 rounded-full text-[9px] font-medium bg-emerald-50 text-emerald-900 border border-emerald-200/80">All Roles</span>
+          <span class="px-2.5 py-0.5 rounded-full text-[9px] font-mono font-semibold bg-[#0B1220] text-emerald-300 uppercase tracking-wider">Timed Chained Simulation</span>
+        </div>
+      </div>
+
+      <!-- Raw Friday Input -->
+      <section class="editorial-card rounded-xl p-3.5 border-l-[3px] border-l-slate-800 bg-slate-50/70">
+        <div class="flex items-center justify-between gap-2 mb-1.5">
+          <span class="font-mono text-[9.5px] font-semibold uppercase tracking-[0.14em] text-ink">Your Raw Friday Input (Fictional Office Fit-Out)</span>
+          <button type="button" onclick="copyRawNotes()"
+            class="no-print font-mono text-[9px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md border border-slate-300 bg-white hover:bg-slate-900 hover:text-white text-ink transition">
+            Copy Raw Notes
+          </button>
+        </div>
+        <ul id="friday-raw-notes" class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-1 text-[10.5px] text-slate-700 leading-snug list-disc pl-4">
+          <li>Quick check-in with <code class="font-mono text-[9.5px]">[Facilities Lead]</code> and <code class="font-mono text-[9.5px]">[IT Support]</code> about new 2nd-floor meeting rooms.</li>
+          <li>Paint &amp; carpet finished on schedule - looks great.</li>
+          <li>AV screens delayed by supplier until <strong>Wednesday 25 Nov</strong> (originally Mon 23 Nov).</li>
+          <li>IT needs 2 hours on <strong>Thu 26 Nov morning</strong> to test Teams video bars before rooms open to staff on <strong>Fri 27 Nov</strong>.</li>
+          <li>Need <code class="font-mono text-[9.5px]">[Admin]</code> to block Room 2A &amp; 2B in Outlook calendar until <strong>Fri 27 Nov 12pm</strong>.</li>
+          <li>Still waiting on final invoice from <code class="font-mono text-[9.5px]">[AV Supplier]</code> - <code class="font-mono text-[9.5px]">[Accounts]</code> to chase Monday.</li>
+          <li class="sm:col-span-2">Cost still inside <strong>$8,500</strong> approved budget.</li>
+        </ul>
+      </section>
+
+      <!-- 3 Chained Stages -->
+      <section class="space-y-2.5">
+
+        <!-- Stage 1 -->
+        <div class="editorial-card rounded-xl p-3 border-t-2 border-t-emerald-600">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+            <div class="flex items-center gap-2">
+              <span class="font-mono text-[9px] font-bold uppercase px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-800 border border-emerald-200">Stage 1</span>
+              <h2 class="font-sans text-[11.5px] font-bold text-ink">Clean Summary &amp; Action Table</h2>
+            </div>
+            <button type="button" onclick="copyStagePrompt(1)"
+              class="no-print font-mono text-[9px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md bg-[#0B1220] hover:bg-emerald-800 text-white transition">
+              Copy Stage 1 Prompt
+            </button>
+          </div>
+          <p class="font-mono text-[10px] text-slate-600 bg-slate-50 border border-slate-200/80 rounded-lg px-2.5 py-1.5 leading-snug mb-2">
+            "Act as an office operations coordinator. Turn the notes below into: (1) a 3-bullet status summary, and (2) an Action Table (Owner | Action | Deadline). Use clear workplace English and consistent dates. Do not invent any names or deadlines."
+          </p>
+          <label class="flex items-start gap-2 cursor-pointer select-none text-[10.5px] text-slate-700">
+            <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="friday_chk_1" />
+            <span><strong class="text-emerald-800">Human Checkpoint 1:</strong> Verified that no rooms open to staff before <strong>Fri 27 Nov 12:00 PM</strong> and every owner matches the raw notes.</span>
+          </label>
+        </div>
+
+        <!-- Stage 2 -->
+        <div class="editorial-card rounded-xl p-3 border-t-2 border-t-teal-600">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+            <div class="flex items-center gap-2">
+              <span class="font-mono text-[9px] font-bold uppercase px-1.5 py-0.5 rounded bg-teal-50 text-teal-800 border border-teal-200">Stage 2</span>
+              <h2 class="font-sans text-[11.5px] font-bold text-ink">80-Word Update Email to Manager</h2>
+            </div>
+            <button type="button" onclick="copyStagePrompt(2)"
+              class="no-print font-mono text-[9px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md bg-[#0B1220] hover:bg-emerald-800 text-white transition">
+              Copy Stage 2 Prompt
+            </button>
+          </div>
+          <p class="font-mono text-[10px] text-slate-600 bg-slate-50 border border-slate-200/80 rounded-lg px-2.5 py-1.5 leading-snug mb-2">
+            "Using the exact facts above, draft a calm, concise 80-word update email to my manager confirming we are inside the $8,500 approved budget, noting the 2-day AV screen delay to 25/11, and confirming rooms open Friday 27/11 at 12:00 PM. Clear workplace English, no fluff."
+          </p>
+          <label class="flex items-start gap-2 cursor-pointer select-none text-[10.5px] text-slate-700">
+            <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="friday_chk_2" />
+            <span><strong class="text-teal-800">Human Checkpoint 2:</strong> Checked tone, clear workplace English, exact $8,500 figure, and accurate dates.</span>
+          </label>
+        </div>
+
+        <!-- Stage 3 -->
+        <div class="editorial-card rounded-xl p-3 border-t-2 border-t-indigo-600">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+            <div class="flex items-center gap-2">
+              <span class="font-mono text-[9px] font-bold uppercase px-1.5 py-0.5 rounded bg-indigo-50 text-indigo-800 border border-indigo-200">Stage 3</span>
+              <h2 class="font-sans text-[11.5px] font-bold text-ink">Monday 9:00 AM Mini-Checklist</h2>
+            </div>
+            <button type="button" onclick="copyStagePrompt(3)"
+              class="no-print font-mono text-[9px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md bg-[#0B1220] hover:bg-emerald-800 text-white transition">
+              Copy Stage 3 Prompt
+            </button>
+          </div>
+          <p class="font-mono text-[10px] text-slate-600 bg-slate-50 border border-slate-200/80 rounded-lg px-2.5 py-1.5 leading-snug mb-2">
+            "Now turn the pending items into a crisp Monday 9:00 AM Mini-Checklist with exactly 3 bulleted follow-up actions (Outlook room block, Accounts chasing final AV invoice, confirming Wed 25/11 delivery slot). Do not add extra tasks."
+          </p>
+          <label class="flex items-start gap-2 cursor-pointer select-none text-[10.5px] text-slate-700">
+            <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="friday_chk_3" />
+            <span><strong class="text-indigo-800">Human Checkpoint 3:</strong> Confirmed all 3 actions match the raw notes with zero invented tasks.</span>
+          </label>
+        </div>
+
+      </section>
+
+      <!-- Record Your Sprint Time + Next CTA -->
+      <section class="mt-auto rounded-xl bg-[#0B1220] text-white p-3.5 border border-white/10 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-3">
+          <span class="font-mono text-[9px] font-semibold uppercase tracking-[0.16em] text-emerald-300">Record Your Sprint Time</span>
+          <label class="flex items-center gap-1.5 text-[10.5px] text-slate-300">
+            <span>Total Time Taken:</span>
+            <input type="text" data-persist="friday_time_taken" placeholder="e.g., 11 mins"
+              class="w-24 rounded-md bg-white/10 border border-white/20 px-2 py-1 text-[11px] font-mono text-white placeholder:text-slate-400 focus:outline-none focus:border-emerald-400" />
+          </label>
+          <label class="flex items-center gap-1.5 text-[10.5px] text-slate-300">
+            <span>Est. Time Saved:</span>
+            <input type="text" data-persist="friday_time_saved" placeholder="e.g., 25 mins"
+              class="w-24 rounded-md bg-white/10 border border-white/20 px-2 py-1 text-[11px] font-mono text-white placeholder:text-slate-400 focus:outline-none focus:border-emerald-400" />
+          </label>
+        </div>
+        <a href="page-093.html"
+          class="inline-flex items-center gap-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-[#070B14] px-3.5 py-2 text-[11px] font-bold transition shrink-0">
+          Build Your Workflow Card &rarr; P.93
+        </a>
+      </section>
+
+    </div>
+
+    <!-- Shared A4 Footer -->
+    <div id="a4-footer"></div>
+
+  </article>
+
+  <script src="../assets/js/manifest.js"></script>
+  <script src="../assets/js/shell.js"></script>
+  <script>
+    const FRIDAY_RAW = `Office Fit-Out — Raw Friday Notes:
+- Quick check-in with [Facilities Lead] and [IT Support] about new 2nd-floor meeting rooms.
+- Paint & carpet finished on schedule — looks great.
+- AV screens delayed by supplier until Wednesday 25 Nov (originally Mon 23 Nov).
+- IT needs 2 hours on Thu 26 Nov morning to test Teams video bars before rooms open to staff on Fri 27 Nov.
+- Need [Admin] to block Room 2A & 2B in Outlook calendar until Fri 27 Nov 12pm.
+- Still waiting on final invoice from [AV Supplier] — [Accounts] to chase Monday.
+- Cost still inside $8,500 approved budget.`;
+
+    const STAGE_PROMPTS = {
+      1: `Act as an office operations coordinator. Turn the raw notes below into: (1) a 3-bullet status summary, and (2) an Action Table with columns Owner | Action | Deadline. Use clear workplace English and consistent dates. Do not invent any names, dates, or tasks.\n\n${FRIDAY_RAW}`,
+      2: `Using the exact verified facts above, draft a calm, concise 80-word update email to my manager confirming we are inside the $8,500 approved budget, noting the 2-day AV screen delay to 25/11, and confirming rooms open to staff on Friday 27/11 at 12:00 PM. Use clear workplace English and no filler.`,
+      3: `Now turn the pending items into a crisp Monday 9:00 AM Mini-Checklist with exactly 3 bulleted follow-up actions based strictly on the notes above. Do not invent any additional tasks.`
+    };
+
+    function copyRawNotes() {
+      window.copyText(FRIDAY_RAW, 'Copied raw Friday fit-out notes');
+    }
+    function copyStagePrompt(stage) {
+      window.copyText(STAGE_PROMPTS[stage], `Copied Stage ${stage} prompt`);
+    }
+  </script>
+</body>
+</html>

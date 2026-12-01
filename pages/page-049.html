@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page 49 - 04.3 Ask AI to Write Working Formulas · AI at Work</title>
+
+  <!-- Self-Hosted Fonts, Compiled Tailwind & Shared Styles (100% Offline Ready) -->
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/fonts.css" />
+  <link rel="stylesheet" href="../assets/css/tailwind.min.css" />
+  <link rel="stylesheet" href="../assets/css/ebook.css" />
+</head>
+<body data-page="49" data-section="MODULE 04 · 04.3 WRITE WORKING FORMULAS" class="studio-bg min-h-screen flex flex-col selection:bg-emerald-500/30 selection:text-emerald-900">
+
+  <!-- ==================== A4 PAGE 49: 04.3 — ASK AI TO WRITE WORKING FORMULAS ==================== -->
+  <article id="a4-canvas" class="a4-sheet rounded-2xl overflow-hidden flex flex-col page-animate">
+
+    <!-- Shared Top Quick-Nav Bar -->
+    <div id="a4-top-nav"></div>
+
+    <!-- Main Content -->
+    <div class="flex-1 px-7 sm:px-10 py-5 flex flex-col gap-4">
+
+      <!-- Editorial Masthead -->
+      <div class="flex flex-wrap items-end justify-between gap-3 border-b border-slate-900/15 pb-3">
+        <div>
+          <span class="font-mono text-[9.5px] font-semibold uppercase tracking-[0.2em] text-amber-700">Module 04 · Lesson 04.3</span>
+          <h1 class="font-serif text-[27px] sm:text-[31px] font-medium text-ink tracking-[-0.02em] leading-[1.1] mt-0.5">
+            04.3 - Ask AI to Write Working Formulas
+          </h1>
+          <p class="text-[11.5px] text-slate-600 mt-1">
+            If you ask AI <em>"Give me an Excel formula to calculate Sales Tax or VAT,"</em> it has to guess where your numbers live. Give it three exact facts every time and the formula will work on the first paste.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-1.5 shrink-0 mb-0.5">
+          <span class="px-2.5 py-0.5 rounded-full text-[9.5px] font-medium bg-amber-50 text-amber-900 border border-amber-200/80">Accounts &amp; Operations</span>
+        </div>
+      </div>
+
+      <!-- The 3 Details AI Always Needs -->
+      <section>
+        <h2 class="font-sans text-[10.5px] font-bold uppercase tracking-[0.14em] text-ink mb-2">The 3 Details AI Always Needs</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-[11px]">
+          <div class="editorial-card rounded-xl p-3.5 border-t-2 border-t-emerald-600">
+            <span class="font-serif italic text-base text-emerald-700 block mb-0.5">01</span>
+            <div class="font-sans font-bold text-ink mb-0.5">Exact Column Letters &amp; Headers</div>
+            <p class="text-slate-600 leading-snug">e.g., Column B is Net Amount ($), Column C is Tax/VAT Rate.</p>
+          </div>
+          <div class="editorial-card rounded-xl p-3.5 border-t-2 border-t-indigo-600">
+            <span class="font-serif italic text-base text-indigo-700 block mb-0.5">02</span>
+            <div class="font-sans font-bold text-ink mb-0.5">Exact Row Range</div>
+            <p class="text-slate-600 leading-snug">e.g., Data runs from Row 2 to Row 150, with Row 1 as headers.</p>
+          </div>
+          <div class="editorial-card rounded-xl p-3.5 border-t-2 border-t-amber-500">
+            <span class="font-serif italic text-base text-amber-700 block mb-0.5">03</span>
+            <div class="font-sans font-bold text-ink mb-0.5">Exact Outcome &amp; Excel Version</div>
+            <p class="text-slate-600 leading-snug">e.g., "In Column D, calculate gross total with 20% VAT/Tax, rounded to 2 decimals, for M365 Excel."</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Worked Example: Tax/VAT & Overdue Flag -->
+      <section class="rounded-2xl bg-[#0B1220] text-slate-100 p-4 sm:p-5 border border-white/10 shadow-lg editorial-grain overflow-hidden">
+        <div class="relative z-10 flex flex-wrap items-center justify-between gap-2 mb-2.5 pb-2 border-b border-white/10">
+          <span class="font-mono text-[9.5px] uppercase tracking-[0.18em] text-emerald-400 font-semibold">Worked Example · Sales Tax / VAT &amp; Overdue Flag</span>
+          <button type="button" id="copy-vat-btn"
+            class="px-3.5 py-1 rounded-lg bg-white hover:bg-emerald-50 text-slate-950 font-mono text-[10px] font-semibold transition">
+            Copy Worked Tax/VAT Prompt
+          </button>
+        </div>
+        <div class="relative z-10 font-mono text-[10px] sm:text-[10.5px] leading-[1.6] space-y-1.5 text-slate-200">
+          <p>Write two Excel formulas for Microsoft 365 (comma separators, USD $ — adjust currency/rates to your region). Sheet layout (Rows 2 to 200, Row 1 has headers):</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 text-slate-300 bg-white/[0.04] rounded-lg p-2.5 border border-white/10">
+            <div>Col A: Invoice Number</div>
+            <div>Col D: Gross Total ($) <span class="text-emerald-300">(Formula 1)</span></div>
+            <div>Col B: Net Amount ($)</div>
+            <div>Col E: Days Overdue</div>
+            <div>Col C: Tax/VAT Category ("Standard"=20%, "Reduced"=10%, "Zero"=0%)</div>
+            <div>Col F: Action Flag <span class="text-emerald-300">(Formula 2)</span></div>
+          </div>
+          <p><strong class="text-emerald-300">Cell D2:</strong> Calculate the Gross Total by adding the right Tax/VAT rate based on Column C, rounded to 2 decimal places.</p>
+          <p><strong class="text-amber-300">Cell F2:</strong> Show "Escalate" if Days Overdue (E2) is over 30, "Reminder" if between 1 and 30, or "Current" if 0 or blank.</p>
+          <p class="text-slate-400">Give me the exact copy-ready formulas for Row 2 and a 1-line explanation of each.</p>
+        </div>
+      </section>
+
+      <!-- What Good Output Looks Like -->
+      <section class="mt-auto space-y-3">
+        <div class="editorial-card rounded-xl p-4 border-l-[3px] border-l-emerald-600 space-y-2">
+          <div class="font-mono text-[9.5px] font-bold uppercase tracking-[0.16em] text-emerald-900">What Good Output Looks Like (Click to Copy)</div>
+          <div class="space-y-1.5">
+            <button type="button" onclick="window.copyText('=ROUND(B2*(1+IF(C2=&quot;Standard&quot;,0.20,IF(C2=&quot;Reduced&quot;,0.10,0))),2)', 'Cell D2 VAT formula copied!')"
+              class="w-full text-left p-2 rounded-lg bg-emerald-50/70 hover:bg-emerald-100/70 border border-emerald-200/80 font-mono text-[10.5px] text-emerald-950 transition">
+              <strong class="text-emerald-800 mr-1.5">Cell D2:</strong> =ROUND(B2*(1+IF(C2="Standard",0.20,IF(C2="Reduced",0.10,0))),2)
+            </button>
+            <button type="button" onclick="window.copyText('=IF(E2>30,&quot;Escalate&quot;,IF(E2>=1,&quot;Reminder&quot;,&quot;Current&quot;))', 'Cell F2 Action Flag formula copied!')"
+              class="w-full text-left p-2 rounded-lg bg-emerald-50/70 hover:bg-emerald-100/70 border border-emerald-200/80 font-mono text-[10.5px] text-emerald-950 transition">
+              <strong class="text-emerald-800 mr-1.5">Cell F2:</strong> =IF(E2&gt;30,"Escalate",IF(E2&gt;=1,"Reminder","Current"))
+            </button>
+          </div>
+        </div>
+
+        <div class="flex justify-end">
+          <a href="page-050.html"
+            class="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-xl bg-[#0B1220] hover:bg-slate-800 text-white font-semibold text-xs transition shadow-md">
+            <span>Try the Formula-Building Challenge</span>
+            <span class="font-mono text-emerald-400">→ P.50</span>
+          </a>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Shared Footer -->
+    <div id="a4-footer"></div>
+  </article>
+
+  <script src="../assets/js/manifest.js"></script>
+  <script src="../assets/js/shell.js"></script>
+  <script>
+    const VAT_PROMPT = `Write two Excel formulas for Microsoft 365 (comma separators, USD $ — adjust currency/rates to your region).
+Sheet layout (Rows 2 to 200, Row 1 has headers):
+- Column A: Invoice Number
+- Column B: Net Amount ($)
+- Column C: Tax/VAT Category ("Standard" = 20%, "Reduced" = 10%, "Zero" = 0%)
+- Column D: Gross Total ($) (needs Formula 1)
+- Column E: Days Overdue
+- Column F: Action Flag (needs Formula 2)
+What I need:
+1. Cell D2: Calculate the Gross Total by adding the right Tax/VAT rate based on Column C, rounded to 2 decimal places.
+2. Cell F2: Show "Escalate" if Days Overdue (E2) is over 30, "Reminder" if between 1 and 30, or "Current" if 0 or blank.
+Give me the exact copy-ready formulas for Row 2 and a 1-line explanation of each.`;
+
+    document.getElementById('copy-vat-btn').addEventListener('click', () => {
+      window.copyText(VAT_PROMPT, 'Worked Tax/VAT Prompt copied!');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page 57 - Module 04 Deliverable: Formula Verification Checklist · AI at Work</title>
+
+  <!-- Self-Hosted Fonts, Compiled Tailwind & Shared Styles (100% Offline Ready) -->
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/fonts.css" />
+  <link rel="stylesheet" href="../assets/css/tailwind.min.css" />
+  <link rel="stylesheet" href="../assets/css/ebook.css" />
+</head>
+<body data-page="57" data-section="MODULE 04 · FORMULA VERIFICATION CHECKLIST" class="studio-bg min-h-screen flex flex-col selection:bg-emerald-500/30 selection:text-emerald-900">
+
+  <!-- ==================== A4 PAGE 57: MODULE 04 DELIVERABLE ==================== -->
+  <article id="a4-canvas" class="a4-sheet rounded-2xl overflow-hidden flex flex-col page-animate">
+
+    <!-- Shared Top Quick-Nav Bar -->
+    <div id="a4-top-nav"></div>
+
+    <!-- Main Content -->
+    <div class="flex-1 px-7 sm:px-10 py-5 flex flex-col gap-4">
+
+      <!-- Double-Rule Poster Header -->
+      <div class="border-b-2 border-slate-900 pb-3.5">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+          <span class="inline-flex items-center gap-2 font-mono text-[9.5px] font-semibold uppercase tracking-[0.2em] text-amber-800">
+            <span class="w-2 h-2 rounded-full bg-amber-600"></span>
+            PRINTABLE DESK CHECKLIST · ALL ROLES
+          </span>
+          <button type="button" onclick="window.print()"
+            class="no-print font-mono text-[10px] font-semibold uppercase tracking-wider px-3 py-1 rounded-md border border-slate-900/20 bg-white hover:bg-slate-900 hover:text-white text-ink transition">
+            Print This 1-Page Checklist
+          </button>
+        </div>
+        <h1 class="font-serif text-[30px] sm:text-[34px] font-medium text-ink tracking-[-0.025em] leading-[1.08]">
+          The 60-Second Formula Verification Checklist
+        </h1>
+        <p class="text-xs text-slate-600 mt-1">
+          Never drag an AI-written formula down 500 rows and assume it is right. Run these six checks on 3 sample rows first.
+        </p>
+      </div>
+
+      <!-- 6-Point Formula Verification Card -->
+      <section class="editorial-card rounded-2xl p-4 sm:p-5 space-y-2.5 border-t-[3px] border-t-amber-600">
+        <div class="font-sans text-[10.5px] font-bold uppercase tracking-[0.14em] text-ink pb-1.5 border-b border-slate-100">
+          Before You Trust Any AI Spreadsheet Output
+        </div>
+
+        <label class="flex items-start gap-3 text-[11.5px] text-slate-700 cursor-pointer select-none leading-relaxed">
+          <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="verify_formula_1" />
+          <span><strong class="text-ink">1. Test 3 Sample Rows by Hand:</strong> Pick one normal row, one edge-case row (e.g., 0 or blank), and one high-value row-verify the answer on a calculator.</span>
+        </label>
+
+        <label class="flex items-start gap-3 text-[11.5px] text-slate-700 cursor-pointer select-none leading-relaxed">
+          <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="verify_formula_2" />
+          <span><strong class="text-ink">2. Check Cell Locks (<code class="font-mono text-[10.5px] bg-slate-100 px-1 rounded">$A$2:$A$100</code>):</strong> When you drag the formula down, did the lookup range stay locked with <code class="font-mono text-[10.5px]">$</code> signs instead of sliding downward?</span>
+        </label>
+
+        <label class="flex items-start gap-3 text-[11.5px] text-slate-700 cursor-pointer select-none leading-relaxed">
+          <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="verify_formula_3" />
+          <span><strong class="text-ink">3. Confirm Exact Ranges:</strong> Does the formula cover all rows (e.g., Row 2 to Row 250), not stopping early at Row 100?</span>
+        </label>
+
+        <label class="flex items-start gap-3 text-[11.5px] text-slate-700 cursor-pointer select-none leading-relaxed">
+          <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="verify_formula_4" />
+          <span><strong class="text-ink">4. Check Regional Formatting:</strong> Are dates consistent with your office standard (<code class="font-mono text-[10.5px]">DD/MM/YYYY</code>, <code class="font-mono text-[10.5px]">MM/DD/YYYY</code>, or ISO) and currencies formatted consistently?</span>
+        </label>
+
+        <label class="flex items-start gap-3 text-[11.5px] text-slate-700 cursor-pointer select-none leading-relaxed">
+          <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="verify_formula_5" />
+          <span><strong class="text-ink">5. Don't Hide Errors Blindly:</strong> If you used <code class="font-mono text-[10.5px]">IFERROR</code>, confirm you aren't masking a broken reference or typo.</span>
+        </label>
+
+        <label class="flex items-start gap-3 text-[11.5px] text-slate-700 cursor-pointer select-none leading-relaxed">
+          <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="verify_formula_6" />
+          <span><strong class="text-ink">6. Verify AI Summaries Against Excel Totals:</strong> Every total, % change, and trend in an email summary must match a live cell in Excel with zero invented business explanations.</span>
+        </label>
+      </section>
+
+      <!-- Module 04 Sign-Off Checklist -->
+      <section class="editorial-card rounded-xl p-4 border-t-2 border-t-emerald-600">
+        <div class="flex items-center justify-between mb-2 pb-1.5 border-b border-slate-100">
+          <h2 class="font-sans text-[10.5px] font-bold uppercase tracking-[0.14em] text-ink">Module 04 Sign-Off Checklist</h2>
+          <span class="font-mono text-[9px] text-slate-400">Auto-saves locally</span>
+        </div>
+        <div class="space-y-1.5 text-[11px] text-slate-700">
+          <label class="flex items-start gap-2.5 cursor-pointer select-none">
+            <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="mod04_chk_1" />
+            <span>Decoded an unfamiliar formula using the Formula-Decoder Prompt (<a href="page-048.html" class="font-semibold text-emerald-800 hover:underline">Page 48</a>).</span>
+          </label>
+          <label class="flex items-start gap-2.5 cursor-pointer select-none">
+            <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="mod04_chk_2" />
+            <span>Completed the Formula-Building Challenge (<a href="page-050.html" class="font-semibold text-emerald-800 hover:underline">Page 50</a>) and saved the Formula Doctor Guide (<a href="page-051.html" class="font-semibold text-emerald-800 hover:underline">Page 51</a>).</span>
+          </label>
+          <label class="flex items-start gap-2.5 cursor-pointer select-none">
+            <input type="checkbox" class="ebook-checkbox mt-0.5" data-persist="mod04_chk_3" />
+            <span>Caught all 3 hidden errors in the Red-Pen Sales Summary (<a href="page-056.html" class="font-semibold text-emerald-800 hover:underline">Page 56</a>).</span>
+          </label>
+          <label class="flex items-start gap-2.5 cursor-pointer select-none">
+            <input type="checkbox" id="sync-days-67" class="ebook-checkbox mt-0.5" />
+            <span>Days 6 &amp; 7 ticked off on the 14-Day Visual Roadmap (<a href="page-004.html" class="font-semibold text-emerald-800 hover:underline">Page 4</a> - syncs both days automatically).</span>
+          </label>
+        </div>
+      </section>
+
+      <!-- Up Next: Module 05 -->
+      <section class="mt-auto rounded-2xl bg-[#0B1220] text-white p-4 border border-white/10">
+        <div class="flex items-center justify-between gap-2 mb-1">
+          <span class="font-mono text-[9.5px] font-semibold uppercase tracking-[0.18em] text-violet-400">Up Next · Day 8 of 14</span>
+          <span class="font-mono text-[9.5px] text-slate-400">PAGES 58–66 · 75 MINS</span>
+        </div>
+        <h2 class="font-serif text-[18px] font-medium text-white leading-snug mb-1">
+          Module 05 - Meetings, Notes &amp; Workweek Planning
+        </h2>
+        <p class="text-[11px] text-slate-300 leading-relaxed mb-3">
+          Now that your emails and spreadsheets are faster, Module 05 tackles the next huge weekly time-sink: turning chaotic meetings into crisp agendas, reliable action lists, and calm Monday–Friday schedules.
+        </p>
+
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-2.5 border-t border-white/10">
+          <a href="page-004.html"
+            class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-slate-100 font-medium text-xs transition">
+            Return to 14-Day Roadmap (Page 4)
+          </a>
+          <button type="button" onclick="navigateToPage(58)"
+            class="inline-flex items-center gap-2.5 px-5 py-2 rounded-xl bg-white hover:bg-emerald-50 text-slate-950 font-semibold text-xs transition shadow-md">
+            <span>Start Module 05 (Page 58)</span>
+            <span class="font-mono text-emerald-700">→</span>
+          </button>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Shared Footer -->
+    <div id="a4-footer"></div>
+  </article>
+
+  <script src="../assets/js/manifest.js"></script>
+  <script src="../assets/js/shell.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const syncBox = document.getElementById('sync-days-67');
+      syncBox.checked = Boolean(window.EbookStore.get('roadmap_day_6', false) && window.EbookStore.get('roadmap_day_7', false));
+      syncBox.addEventListener('change', () => {
+        window.EbookStore.set('roadmap_day_6', syncBox.checked);
+        window.EbookStore.set('roadmap_day_7', syncBox.checked);
+        if (window.refreshToolbarProgress) window.refreshToolbarProgress();
+      });
+    });
+  </script>
+</body>
+</html>

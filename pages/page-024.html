@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page 24 - 01.7 Five AI Myths That Trip Up Beginners · AI at Work</title>
+
+  <!-- Self-Hosted Fonts, Compiled Tailwind & Shared Styles (100% Offline Ready) -->
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/fonts.css" />
+  <link rel="stylesheet" href="../assets/css/tailwind.min.css" />
+  <link rel="stylesheet" href="../assets/css/ebook.css" />
+</head>
+<body data-page="24" data-section="MODULE 01 · 01.7 FIVE AI MYTHS QUIZ" class="studio-bg min-h-screen flex flex-col selection:bg-emerald-500/30 selection:text-emerald-900">
+
+  <!-- ==================== A4 PAGE 24: 01.7 — MYTH OR FACT? QUICK WORKPLACE QUIZ ==================== -->
+  <article id="a4-canvas" class="a4-sheet rounded-2xl overflow-hidden flex flex-col page-animate">
+
+    <!-- Shared Top Quick-Nav Bar -->
+    <div id="a4-top-nav"></div>
+
+    <!-- Main Content -->
+    <div class="flex-1 px-7 sm:px-10 py-6 flex flex-col gap-4">
+
+      <!-- Editorial Masthead -->
+      <div class="flex flex-wrap items-end justify-between gap-3 border-b border-slate-900/15 pb-3.5">
+        <div>
+          <span class="font-mono text-[9.5px] font-semibold uppercase tracking-[0.2em] text-rose-700">Module 01 · Lesson 01.7</span>
+          <h1 class="font-serif text-[28px] sm:text-[32px] font-medium text-ink tracking-[-0.02em] leading-[1.1] mt-0.5">
+            01.7 - Myth or Fact? Quick Workplace Quiz
+          </h1>
+          <p class="text-xs text-slate-600 mt-1">
+            Before moving to prompting, test your instincts on five common office assumptions. Tick <strong>Myth</strong> or <strong>Fact</strong> for each, then check the annotated answers.
+          </p>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0 mb-0.5">
+          <span class="px-2.5 py-0.5 rounded-full text-[9.5px] font-medium bg-emerald-50 text-emerald-900 border border-emerald-200/80">All Roles</span>
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[9.5px] font-mono font-semibold bg-rose-50 text-rose-800 border border-rose-200/80 uppercase">
+            <span class="w-1.5 h-1.5 rounded-full bg-rose-600"></span>Red-Pen Quiz
+          </span>
+        </div>
+      </div>
+
+      <!-- 5 Quiz Statements -->
+      <div id="myth-quiz-list" class="space-y-2.5">
+        <!-- Rendered & hydrated by JS -->
+      </div>
+
+      <!-- Instant Score Banner (Revealed on Click) -->
+      <div id="quiz-score-banner" class="hidden rounded-xl bg-[#0B1220] text-white px-5 py-3.5 border border-emerald-500/30 flex items-center justify-between gap-3">
+        <div>
+          <div class="font-mono text-[9.5px] uppercase tracking-[0.18em] text-emerald-400">Instant Quiz Result</div>
+          <div id="quiz-score-text" class="font-serif text-lg font-medium text-white mt-0.5">You scored 0 / 5</div>
+        </div>
+        <button type="button" onclick="navigateToPage(111)"
+          class="font-mono text-[10px] font-semibold px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/15 border border-white/15 text-emerald-300 transition shrink-0">
+          Full Explanations · P.111 →
+        </button>
+      </div>
+
+      <!-- Interactive Reveal / Jump Bar + Next CTA -->
+      <div class="mt-auto pt-2 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2.5 p-3.5 rounded-xl bg-rose-50/70 border border-rose-200/80">
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" id="reveal-score-btn"
+              class="px-4 py-2 rounded-lg bg-rose-700 hover:bg-rose-800 text-white font-semibold text-xs shadow-sm transition">
+              Reveal Instant Score (Web)
+            </button>
+            <button type="button" onclick="navigateToPage(111)"
+              class="px-4 py-2 rounded-lg bg-white hover:bg-rose-50 border border-rose-300 text-rose-900 font-semibold text-xs transition">
+              Check Annotated Answers → P.111
+            </button>
+          </div>
+          <button type="button" id="reset-quiz-btn" class="font-mono text-[10px] text-rose-700 hover:underline">Reset</button>
+        </div>
+
+        <div class="flex justify-end">
+          <a href="page-025.html"
+            class="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-xl bg-[#0B1220] hover:bg-slate-800 text-white font-semibold text-xs transition shadow-md">
+            <span>Complete Module 01 Deliverable</span>
+            <span class="font-mono text-emerald-400">→ P.25</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Shared Footer -->
+    <div id="a4-footer"></div>
+  </article>
+
+  <script src="../assets/js/manifest.js"></script>
+  <script src="../assets/js/shell.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const questions = [
+        {
+          id: 1,
+          text: '"If an AI tool gives me a confident answer with a specific statistic and a website link, the information is guaranteed to be accurate."',
+          answer: 'Myth',
+          note: 'Myth — AI can confidently hallucinate plausible statistics and broken or fabricated URLs. Always click and verify.'
+        },
+        {
+          id: 2,
+          text: '"If I pay $20/month for a personal ChatGPT Plus or Claude Pro account, it is automatically safe and approved for pasting confidential client spreadsheets."',
+          answer: 'Myth',
+          note: 'Myth — Personal paid plans are not corporate-approved accounts. Always check your employer’s IT & AI policy.'
+        },
+        {
+          id: 3,
+          text: '"You need to know how to code or understand technical prompts to get great results from AI for emails and Excel."',
+          answer: 'Myth',
+          note: 'Myth — Plain, clear English instructions outperform technical jargon every time.'
+        },
+        {
+          id: 4,
+          text: '"Using a specialist tool like NotebookLM (with your own uploaded files) or Perplexity (with web citations) reduces guesswork compared to asking a general chatbot from memory."',
+          answer: 'Fact',
+          note: 'Fact — Grounding AI in your uploaded sources or live cited search sharply reduces hallucinations.'
+        },
+        {
+          id: 5,
+          text: '"If an AI-written email goes out to a client with the wrong price or delivery date, the responsibility still sits with the human who hit Send."',
+          answer: 'Fact',
+          note: 'Fact — Golden Rule #5: AI is your drafting assistant, never the author. Your name is on the output.'
+        }
+      ];
+
+      const listEl = document.getElementById('myth-quiz-list');
+      const bannerEl = document.getElementById('quiz-score-banner');
+      const scoreTextEl = document.getElementById('quiz-score-text');
+      const revealBtn = document.getElementById('reveal-score-btn');
+      const resetBtn = document.getElementById('reset-quiz-btn');
+
+      let revealed = false;
+
+      function renderQuiz() {
+        listEl.innerHTML = questions.map(q => {
+          const choice = window.EbookStore.get('mod01_myth_' + q.id, '');
+          const isCorrect = revealed && choice === q.answer;
+          const isWrong = revealed && choice && choice !== q.answer;
+          return `
+            <div class="editorial-card rounded-xl p-3.5 transition-all ${
+              isCorrect ? 'border-l-[3px] border-l-emerald-600 bg-emerald-50/30' :
+              isWrong   ? 'border-l-[3px] border-l-rose-600 bg-rose-50/30' : ''
+            }">
+              <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
+                <div class="flex items-start gap-2.5">
+                  <span class="font-serif italic text-base text-slate-400 leading-none mt-0.5">0${q.id}</span>
+                  <p class="text-[11.5px] text-ink leading-relaxed">${q.text}</p>
+                </div>
+                <div class="flex items-center gap-1.5 shrink-0">
+                  ${['Myth', 'Fact'].map(opt => `
+                    <button type="button" data-q="${q.id}" data-opt="${opt}"
+                      class="px-3 py-1 rounded-lg font-mono text-[10.5px] font-semibold border transition ${
+                        choice === opt
+                          ? 'bg-[#0B1220] text-emerald-300 border-[#0B1220]'
+                          : 'bg-slate-50 text-slate-600 border-slate-200 hover:border-slate-400 hover:text-ink'
+                      }">
+                      ${opt}
+                    </button>
+                  `).join('')}
+                </div>
+              </div>
+              ${revealed ? `
+                <div class="mt-2 pt-2 border-t border-slate-200/70 text-[10.5px] ${isCorrect ? 'text-emerald-900' : 'text-rose-900'}">
+                  <strong>${isCorrect ? '✓ Correct — ' : choice ? '✕ Check — ' : 'Answer — '}</strong>${q.note}
+                </div>
+              ` : ''}
+            </div>
+          `;
+        }).join('');
+
+        listEl.querySelectorAll('button[data-q]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            window.EbookStore.set('mod01_myth_' + btn.dataset.q, btn.dataset.opt);
+            renderQuiz();
+            if (revealed) updateScoreBanner();
+          });
+        });
+      }
+
+      function updateScoreBanner() {
+        let score = 0;
+        questions.forEach(q => {
+          if (window.EbookStore.get('mod01_myth_' + q.id, '') === q.answer) score++;
+        });
+        scoreTextEl.textContent = `You scored ${score} / 5 ${score === 5 ? '— Sharp instincts!' : score >= 3 ? '— Strong start!' : '— Review the notes above.'}`;
+        bannerEl.classList.remove('hidden');
+      }
+
+      revealBtn.addEventListener('click', () => {
+        revealed = true;
+        renderQuiz();
+        updateScoreBanner();
+      });
+
+      resetBtn.addEventListener('click', () => {
+        revealed = false;
+        questions.forEach(q => window.EbookStore.remove('mod01_myth_' + q.id));
+        bannerEl.classList.add('hidden');
+        renderQuiz();
+      });
+
+      renderQuiz();
+    });
+  </script>
+</body>
+</html>

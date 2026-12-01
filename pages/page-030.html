@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page 30 - 02.4 Personalise Your AI Once (Custom Instructions) · AI at Work</title>
+
+  <!-- Self-Hosted Fonts, Compiled Tailwind & Shared Styles (100% Offline Ready) -->
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/fonts.css" />
+  <link rel="stylesheet" href="../assets/css/tailwind.min.css" />
+  <link rel="stylesheet" href="../assets/css/ebook.css" />
+</head>
+<body data-page="30" data-section="MODULE 02 · 02.4 CUSTOM INSTRUCTIONS" class="studio-bg min-h-screen flex flex-col selection:bg-emerald-500/30 selection:text-emerald-900">
+
+  <!-- ==================== A4 PAGE 30: 02.4 — PERSONALISE YOUR AI ONCE ==================== -->
+  <article id="a4-canvas" class="a4-sheet rounded-2xl overflow-hidden flex flex-col page-animate">
+
+    <!-- Shared Top Quick-Nav Bar -->
+    <div id="a4-top-nav"></div>
+
+    <!-- Main Content -->
+    <div class="flex-1 px-7 sm:px-10 py-5 flex flex-col gap-3.5">
+
+      <!-- Editorial Masthead -->
+      <div class="flex flex-wrap items-end justify-between gap-3 border-b border-slate-900/15 pb-3">
+        <div>
+          <span class="font-mono text-[9.5px] font-semibold uppercase tracking-[0.2em] text-emerald-700">Module 02 · Lesson 02.4</span>
+          <h1 class="font-serif text-[27px] sm:text-[31px] font-medium text-ink tracking-[-0.02em] leading-[1.1] mt-0.5">
+            02.4 - Personalise Your AI Once (Custom Instructions)
+          </h1>
+          <p class="text-[11.5px] text-slate-600 mt-1">
+            Typing "Use my local spelling, date format, currency, and keep emails concise" ten times a day wastes time. Every major AI tool lets you save those standing rules once so they apply automatically to every new chat.
+          </p>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0 mb-0.5">
+          <span class="px-2.5 py-0.5 rounded-full text-[9.5px] font-medium bg-emerald-50 text-emerald-900 border border-emerald-200/80">All Roles</span>
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[9.5px] font-mono font-semibold bg-indigo-50 text-indigo-900 border border-indigo-200/80 uppercase">
+            <span class="w-1.5 h-1.5 rounded-full bg-indigo-600"></span>Try It
+          </span>
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[9.5px] font-mono font-semibold bg-emerald-50 text-emerald-900 border border-emerald-200/80 uppercase">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>Save
+          </span>
+        </div>
+      </div>
+
+      <!-- Where to Find Your Settings -->
+      <section>
+        <h2 class="font-sans text-[10.5px] font-bold uppercase tracking-[0.14em] text-ink mb-2">Where to Find Your Settings</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-[10.5px]">
+          <div class="editorial-card rounded-xl p-3 border-t-2 border-t-emerald-600">
+            <div class="font-sans font-bold text-ink mb-1">ChatGPT</div>
+            <p class="text-slate-600 leading-snug">Click your profile icon → <strong>Settings → Personalization → Custom instructions</strong> (note: Memory is managed separately under Personalization).</p>
+          </div>
+          <div class="editorial-card rounded-xl p-3 border-t-2 border-t-amber-600">
+            <div class="font-sans font-bold text-ink mb-1">Claude</div>
+            <p class="text-slate-600 leading-snug">Click your initials (bottom left) → <strong>Settings → Your Claude → Instructions</strong> (or "Instructions for Claude").</p>
+          </div>
+          <div class="editorial-card rounded-xl p-3 border-t-2 border-t-sky-600">
+            <div class="font-sans font-bold text-ink mb-1">Microsoft Copilot</div>
+            <p class="text-slate-600 leading-snug">Open <strong>Settings → Personalization → Custom instructions</strong> (if on a corporate M365 account, your IT admin controls whether this option is enabled).</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ready-to-Paste Starter Profile -->
+      <section>
+        <div class="rounded-2xl bg-[#0B1220] text-slate-100 p-4 border border-white/10 shadow-lg editorial-grain overflow-hidden">
+          <div class="relative z-10 flex flex-wrap items-center justify-between gap-2 mb-2.5 pb-2 border-b border-white/10">
+            <span class="font-mono text-[9.5px] uppercase tracking-[0.18em] text-emerald-400 font-semibold">Ready-to-Paste Global Office Starter Profile</span>
+            <button type="button" id="copy-profile-btn"
+              class="px-3.5 py-1 rounded-lg bg-white hover:bg-emerald-50 text-slate-950 font-mono text-[10px] font-semibold transition">
+              Copy Starter Profile
+            </button>
+          </div>
+          <div class="relative z-10 font-mono text-[10.5px] leading-[1.6] space-y-2 text-slate-200">
+            <p><span class="text-emerald-300 font-semibold">About Me:</span> I work as a <span class="px-1 rounded bg-indigo-500/25 text-indigo-200">[Job Title, e.g., Operations Coordinator]</span> at a <span class="px-1 rounded bg-indigo-500/25 text-indigo-200">[Industry, e.g., logistics / professional services]</span> business in [Country / Region]. I use Microsoft 365 / Google Workspace daily.</p>
+            <div>
+              <span class="text-amber-300 font-semibold block mb-1">How to Respond:</span>
+              <ul class="space-y-1 pl-3 list-disc text-slate-300">
+                <li>Always use [US / UK / Irish / International] English spelling, [USD $ / EUR € / GBP £], and [DD/MM/YYYY or MM/DD/YYYY] dates.</li>
+                <li>Lead with the main point. Keep paragraphs short (2–3 sentences max) and use bullet points or tables where helpful.</li>
+                <li>Write in a natural, practical tone—no American corporate clichés, no filler openings ("I hope this finds you well"), and minimal exclamation marks.</li>
+                <li>Never invent facts, dates, figures, or links. If information is missing, flag it clearly as "TBC" or ask me up to 3 clarifying questions first.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Draft Your Own Version (Fillable) -->
+      <section class="editorial-card rounded-xl p-3.5 border-l-2 border-l-indigo-600">
+        <div class="flex items-center justify-between mb-2">
+          <span class="font-mono text-[9.5px] font-bold uppercase tracking-[0.16em] text-indigo-800">Draft Your Own Version (Fillable)</span>
+          <span class="font-mono text-[9px] text-slate-400">Auto-saves locally</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+          <div>
+            <label for="ci-role" class="block text-[10.5px] font-medium text-slate-600 mb-1">My Role &amp; Industry:</label>
+            <input id="ci-role" type="text" data-persist="ci_role_industry" placeholder="e.g., Accounts Administrator in a manufacturing firm" class="ebook-input py-1.5 text-xs" />
+          </div>
+          <div>
+            <label for="ci-habit" class="block text-[10.5px] font-medium text-slate-600 mb-1">One AI Habit I Want Stopped:</label>
+            <input id="ci-habit" type="text" data-persist="ci_habit_stop" placeholder="e.g., Stop writing 4-paragraph emails when 4 lines will do" class="ebook-input py-1.5 text-xs" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Safety Note + Next CTA -->
+      <div class="mt-auto space-y-2.5">
+        <div class="rounded-xl bg-amber-50/80 border border-amber-300/80 border-l-[3px] border-l-amber-600 px-3.5 py-2.5 text-[10.5px] text-amber-950">
+          <strong class="font-mono text-[9px] uppercase tracking-wider text-amber-900 mr-1.5">Safety Note:</strong>
+          Keep Custom Instructions general (role, tone, formatting). Never type confidential company names, client lists, or internal passwords into your global profile settings.
+        </div>
+
+        <div class="flex justify-end">
+          <a href="page-031.html"
+            class="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-xl bg-[#0B1220] hover:bg-slate-800 text-white font-semibold text-xs transition shadow-md">
+            <span>Next: Weak vs. Great Prompt Examples</span>
+            <span class="font-mono text-emerald-400">→ P.31</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Shared Footer -->
+    <div id="a4-footer"></div>
+  </article>
+
+  <script src="../assets/js/manifest.js"></script>
+  <script src="../assets/js/shell.js"></script>
+  <script>
+    const STARTER_PROFILE = `About Me: I work as a [Job Title, e.g., Operations Coordinator] at a [Industry, e.g., logistics / professional services] business in [Country / Region]. I use Microsoft 365 / Google Workspace daily.
+
+How to Respond:
+- Always use [US / UK / Irish / International] English spelling, [USD $ / EUR € / GBP £], and [DD/MM/YYYY or MM/DD/YYYY] dates.
+- Lead with the main point. Keep paragraphs short (2–3 sentences max) and use bullet points or tables where helpful.
+- Write in a natural, practical tone—no American corporate clichés, no filler openings ("I hope this finds you well"), and minimal exclamation marks.
+- Never invent facts, dates, figures, or links. If information is missing, flag it clearly as "TBC" or ask me up to 3 clarifying questions first.`;
+
+    document.getElementById('copy-profile-btn').addEventListener('click', () => {
+      window.copyText(STARTER_PROFILE, 'Global Office Starter Profile copied!');
+    });
+  </script>
+</body>
+</html>

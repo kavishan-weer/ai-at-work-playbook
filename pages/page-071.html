@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page 71 - 06.4 Summarise Long PDFs &amp; Policy Documents · AI at Work</title>
+
+  <!-- Self-Hosted Fonts, Compiled Tailwind & Shared Styles (100% Offline Ready) -->
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/fonts.css" />
+  <link rel="stylesheet" href="../assets/css/tailwind.min.css" />
+  <link rel="stylesheet" href="../assets/css/ebook.css" />
+</head>
+<body data-page="71" data-section="MODULE 06 · 06.4 SUMMARISE LONG PDFS" class="studio-bg min-h-screen flex flex-col selection:bg-emerald-500/30 selection:text-emerald-900">
+
+  <!-- ==================== A4 PAGE 71: 06.4 — SUMMARISE LONG PDFS & POLICY DOCUMENTS ==================== -->
+  <article id="a4-canvas" class="a4-sheet rounded-2xl overflow-hidden flex flex-col page-animate">
+
+    <!-- Shared Top Quick-Nav Bar -->
+    <div id="a4-top-nav"></div>
+
+    <!-- Main Content -->
+    <div class="flex-1 px-7 sm:px-10 py-6 flex flex-col gap-5">
+
+      <!-- Editorial Masthead -->
+      <div class="flex flex-wrap items-end justify-between gap-3 border-b border-slate-900/15 pb-3.5">
+        <div>
+          <span class="font-mono text-[9.5px] font-semibold uppercase tracking-[0.2em] text-blue-700">Module 06 · Lesson 06.4</span>
+          <h1 class="font-serif text-[27px] sm:text-[31px] font-medium text-ink tracking-[-0.02em] leading-[1.1] mt-0.5">
+            06.4 - Summarise Long PDFs &amp; Policy Documents
+          </h1>
+          <p class="text-xs text-slate-600 mt-1 max-w-2xl leading-relaxed">
+            When someone drops a 30-page tender, handbook, or supplier contract into your inbox at 4:00 PM, AI can extract the core rules in under a minute-if you pick the right tool and ask for citations.
+          </p>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0 mb-0.5">
+          <span class="px-2.5 py-0.5 rounded-full text-[9.5px] font-medium bg-emerald-50 text-emerald-900 border border-emerald-200/80">All Roles</span>
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[9.5px] font-mono font-semibold bg-amber-50 text-amber-900 border border-amber-300/80 uppercase">
+            <span class="w-1.5 h-1.5 rounded-full bg-amber-600"></span>Safety Note
+          </span>
+        </div>
+      </div>
+
+      <!-- Which Tool Fits Long PDFs Best? -->
+      <section>
+        <h2 class="font-sans text-[11px] font-bold uppercase tracking-[0.14em] text-ink mb-2">Which Tool Fits Long PDFs Best?</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-[11px]">
+          <div class="editorial-card rounded-xl p-4 border-t-[3px] border-t-teal-600">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="font-sans font-bold text-ink">NotebookLM</span>
+              <span class="font-mono text-[8.5px] font-bold px-1.5 py-0.5 rounded bg-teal-50 text-teal-900 border border-teal-200">TOP PICK</span>
+            </div>
+            <p class="text-slate-600 leading-relaxed">Upload up to 50 non-confidential/fictional PDFs. Every answer includes clickable numbered citations that jump straight to the exact paragraph in the source file-virtually eliminating outside guesswork.</p>
+          </div>
+          <div class="editorial-card rounded-xl p-4 border-t-[3px] border-t-amber-600">
+            <div class="font-sans font-bold text-ink mb-1.5">Claude</div>
+            <p class="text-slate-600 leading-relaxed">Brilliant at reading long documents and producing clean, structured executive summaries in natural English.</p>
+          </div>
+          <div class="editorial-card rounded-xl p-4 border-t-[3px] border-t-sky-600">
+            <div class="font-sans font-bold text-ink mb-1.5">ChatGPT / M365 Copilot</div>
+            <p class="text-slate-600 leading-relaxed">Great for quick summaries and pulling key dates or clauses into a table (use paid M365 Copilot if the document is confidential company material).</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- The Cited PDF Summary Prompt -->
+      <section class="rounded-2xl bg-[#0B1220] text-slate-100 p-5 border border-white/10 shadow-lg editorial-grain overflow-hidden">
+        <div class="relative z-10 flex flex-wrap items-center justify-between gap-2 mb-3 pb-2 border-b border-white/10">
+          <span class="font-mono text-[9.5px] uppercase tracking-[0.18em] text-emerald-400 font-semibold">The Cited PDF Summary Prompt</span>
+          <button type="button" id="copy-pdf-btn"
+            class="px-3.5 py-1.5 rounded-lg bg-white hover:bg-emerald-50 text-slate-950 font-mono text-[10px] font-semibold transition">
+            Copy Cited PDF Summary Prompt
+          </button>
+        </div>
+        <div class="relative z-10 font-mono text-[10.5px] leading-[1.7] space-y-1.5 text-slate-200">
+          <p>Summarise the attached/pasted document in clear workplace English for a <span class="px-1 rounded bg-white/10">[Job Role, e.g., Office Manager]</span> who needs to understand the practical rules quickly.</p>
+          <p class="text-emerald-300 font-semibold">Format:</p>
+          <ul class="list-disc pl-4 space-y-1 text-slate-200">
+            <li><strong class="text-white">3-Sentence Overview:</strong> What this document covers.</li>
+            <li><strong class="text-white">5 Key Rules / Findings:</strong> Bullet points with the exact page number or section heading in brackets beside each point.</li>
+            <li><strong class="text-white">Deadlines, Costs &amp; Risks:</strong> A short table listing any dates, currency limits, or penalties mentioned.</li>
+            <li><strong class="text-white">Exceptions / Fine Print:</strong> Anything easy to miss on a quick skim.</li>
+          </ul>
+          <p><strong class="text-amber-300">Guardrail:</strong> Base your answer strictly on the uploaded document. Do not fill gaps from outside knowledge.</p>
+        </div>
+      </section>
+
+      <!-- Safety Note + Next CTA -->
+      <div class="mt-auto space-y-3">
+        <div class="rounded-xl bg-amber-50/85 border border-amber-300/80 border-l-[3px] border-l-amber-600 px-4 py-3 text-[11.5px] text-amber-950">
+          <strong class="font-mono text-[9.5px] uppercase tracking-wider text-amber-900 mr-1.5">Safety Note — Check Before Uploading:</strong>
+          Never upload confidential client contracts, staff HR files, or unreleased financial PDFs to a free public AI tool. Practise with the fictional <code class="font-mono text-[10.5px] bg-white px-1 rounded">Office_Policy_Practice.pdf</code> in your Module 06 download pack first.
+        </div>
+
+        <div class="flex justify-end">
+          <a href="page-072.html"
+            class="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-xl bg-[#0B1220] hover:bg-slate-800 text-white font-semibold text-xs transition shadow-md">
+            <span>Next: Plan Clear PowerPoint Decks</span>
+            <span class="font-mono text-emerald-400">→ P.72</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Shared Footer -->
+    <div id="a4-footer"></div>
+  </article>
+
+  <script src="../assets/js/manifest.js"></script>
+  <script src="../assets/js/shell.js"></script>
+  <script>
+    const PDF_PROMPT = `Summarise the attached/pasted document in clear workplace English for a [Job Role, e.g., Office Manager] who needs to understand the practical rules quickly.
+Format:
+- 3-Sentence Overview: What this document covers.
+- 5 Key Rules / Findings: Bullet points with the exact page number or section heading in brackets beside each point.
+- Deadlines, Costs & Risks: A short table listing any dates, currency limits, or penalties mentioned.
+- Exceptions / Fine Print: Anything easy to miss on a quick skim.
+Guardrail: Base your answer strictly on the uploaded document. Do not fill gaps from outside knowledge.`;
+
+    document.getElementById('copy-pdf-btn').addEventListener('click', () => {
+      window.copyText(PDF_PROMPT, 'Cited PDF Summary Prompt copied!');
+    });
+  </script>
+</body>
+</html>

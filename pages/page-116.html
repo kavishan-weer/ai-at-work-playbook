@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page 116 — Quick-Copy Prompt Bank: Excel &amp; Data (16–30) · AI at Work</title>
+
+  <!-- Self-Hosted Fonts, Compiled Tailwind & Shared Styles (100% Offline Ready) -->
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/fonts.css" />
+  <link rel="stylesheet" href="../assets/css/tailwind.min.css" />
+  <link rel="stylesheet" href="../assets/css/ebook.css" />
+</head>
+<body data-page="116" data-section="PROMPT BANK · EXCEL &amp; DATA (16–30)" class="studio-bg min-h-screen flex flex-col selection:bg-emerald-500/30 selection:text-emerald-900">
+
+  <!-- ==================== A4 PAGE 116: QUICK-COPY PROMPT BANK 2 OF 5 ==================== -->
+  <article id="a4-canvas" class="a4-sheet rounded-2xl overflow-hidden flex flex-col page-animate">
+
+    <!-- Shared Top Quick-Nav Bar -->
+    <div id="a4-top-nav"></div>
+
+    <!-- Main Content -->
+    <div class="flex-1 px-7 sm:px-10 py-5 flex flex-col gap-3">
+
+      <!-- Editorial Masthead -->
+      <div class="flex flex-wrap items-end justify-between gap-2 border-b border-slate-900/15 pb-2.5">
+        <div>
+          <span class="font-mono text-[9.5px] font-semibold uppercase tracking-[0.2em] text-teal-700">Quick-Copy Prompt Bank &middot; 2 of 5</span>
+          <h1 class="font-serif text-[24px] sm:text-[27px] font-medium text-ink tracking-[-0.02em] leading-[1.1] mt-0.5">
+            15 Copy-Ready Prompts: Excel &amp; Spreadsheets
+          </h1>
+          <p class="text-[10.5px] text-slate-600 mt-0.5">Always specify your Excel version &amp; regional settings (comma/semicolon, date format) and test on 3 sample rows.</p>
+        </div>
+        <div class="flex items-center gap-1 font-mono text-[9px]">
+          <a href="page-115.html" class="px-2 py-0.5 rounded bg-slate-100 hover:bg-slate-200 text-slate-600 transition">1–15</a>
+          <span class="px-2 py-0.5 rounded bg-[#0B1220] text-emerald-300 font-semibold">16–30</span>
+          <a href="page-117.html" class="px-2 py-0.5 rounded bg-slate-100 hover:bg-slate-200 text-slate-600 transition">31–45</a>
+          <a href="page-118.html" class="px-2 py-0.5 rounded bg-slate-100 hover:bg-slate-200 text-slate-600 transition">46–60</a>
+          <a href="page-119.html" class="px-2 py-0.5 rounded bg-slate-100 hover:bg-slate-200 text-slate-600 transition">61–75</a>
+        </div>
+      </div>
+
+      <!-- Live Filter Input -->
+      <div class="no-print flex items-center gap-2">
+        <input id="prompt-filter" type="text" placeholder="Filter Excel prompts (e.g., XLOOKUP, VAT, dates, chart, duplicates)..."
+          class="ebook-input py-1.5 text-[11px]" />
+        <span id="prompt-count" class="font-mono text-[9.5px] text-slate-400 shrink-0">15 of 15</span>
+      </div>
+
+      <!-- Prompt List -->
+      <div id="prompt-list" class="space-y-1.5 flex-1"></div>
+
+      <!-- Next Bank -->
+      <div class="mt-auto flex items-center justify-between pt-1">
+        <a href="page-115.html" class="font-mono text-[10px] text-slate-500 hover:text-ink">&larr; Emails &amp; Comms (P.115)</a>
+        <a href="page-117.html" class="inline-flex items-center gap-1.5 rounded-xl bg-[#0B1220] hover:bg-emerald-900 text-white px-4 py-2 text-xs font-semibold transition">
+          Next: Meetings &amp; Planning (31–45) &rarr; P.117
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Shared A4 Footer -->
+    <div id="a4-footer"></div>
+
+  </article>
+
+  <script src="../assets/js/manifest.js"></script>
+  <script src="../assets/js/shell.js"></script>
+  <script>
+    const PROMPTS = [
+      { n: 16, title: 'Decode Mystery Formula', text: 'Explain this Excel formula in plain English: 1-sentence summary, step-by-step breakdown, and 1 way it could break: [Formula].' },
+      { n: 17, title: 'Build XLOOKUP', text: 'Write an M365 XLOOKUP for Cell [F2] matching [A2] against [Tab2!$A$2:$A$100] and returning [Tab2!$C$2:$C$100]. Show \'Check Code\' if missing.' },
+      { n: 18, title: 'Multi-Condition Count (COUNTIFS)', text: 'Write a COUNTIFS formula counting rows (2:200) where Column [B] is \'[Value 1]\' AND Column [D] is \'[Value 2]\'.' },
+      { n: 19, title: 'Multi-Condition Total (SUMIFS)', text: 'Write a SUMIFS formula summing values in [C2:C200] only where [B2:B200] equals \'[Region]\' and [D2:D200] equals \'[Status]\'.' },
+      { n: 20, title: 'Sales Tax / VAT Calculator', text: 'Write an Excel formula in [D2] adding Sales Tax/VAT to Net Amount [B2] based on [C2] (Standard=20%, Reduced=10%, Zero=0% — adjust rates to your region), rounded to 2 decimals.' },
+      { n: 21, title: 'Overdue Status Flag (IF)', text: 'Write an IF formula in [F2] showing \'Escalate\' if Days Overdue [E2] > 30, \'Reminder\' if 1–30, and \'Current\' if 0 or blank.' },
+      { n: 22, title: 'Formula Doctor (#N/A / #VALUE!)', text: 'My formula [Formula] returns [Error Code] on sample data [A2=\'...\', B2=\'...\']. Give me the top 2 causes and a clean fixed formula.' },
+      { n: 23, title: 'Fix Extra Spaces & Caps', text: 'Give me a helper-column formula to remove extra spaces and fix ALL CAPS names in [A2:A300], plus how to paste as values afterward.' },
+      { n: 24, title: 'Fix Mixed Regional Dates', text: 'Column [B] has mixed US text dates (MM/DD/YYYY) and EU/international dates (DD/MM/YYYY). Give me safe helper-column steps to standardise all rows to [Target Format].' },
+      { n: 25, title: 'Split Full Names', text: 'Give me Microsoft 365 formulas (TEXTBEFORE/TEXTAFTER) to split full names in [A2] into First Name (B2) and Surname (C2).' },
+      { n: 26, title: 'Highlight Duplicates', text: 'Give me exact clicks in Excel Conditional Formatting (or a COUNTIF helper formula) to flag duplicate invoice numbers in [A2:A500] without deleting anything yet.' },
+      { n: 27, title: 'Spot Trends & Anomalies', text: 'Analyse this anonymised sales table: Headline total, best/weakest month, regional % shares, anomalies, and 3 manager questions. Show your maths; invent no causes: [Table].' },
+      { n: 28, title: 'Pick the Best Chart', text: 'I have [Describe columns & rows] for a management update. Recommend the single best Excel chart type, why, and exact clicks to build it with an insight-led title.' },
+      { n: 29, title: 'Plain-English Data Summary', text: 'Write a 1-sentence headline + 3 factual bullets (under 95 words, plain workplace English) summarising these verified figures. No hype words or invented reasons: [Table].' },
+      { n: 30, title: 'Formula Audit Check', text: 'Review my Excel formula [Formula] before I drag it down 400 rows. Check for missing $ locks, range mismatches, or edge cases with blank cells.' },
+    ];
+
+    function renderPrompts(query = '') {
+      const q = query.trim().toLowerCase();
+      const filtered = q ? PROMPTS.filter(p => p.title.toLowerCase().includes(q) || p.text.toLowerCase().includes(q)) : PROMPTS;
+      document.getElementById('prompt-count').textContent = `${filtered.length} of 15`;
+      const list = document.getElementById('prompt-list');
+      list.innerHTML = filtered.map(p => `
+        <div class="editorial-card rounded-lg px-3 py-1.5 flex items-start justify-between gap-2.5 text-[10px] leading-snug">
+          <div>
+            <span class="font-mono text-[9px] font-bold text-teal-700 mr-1">${p.n}</span>
+            <strong class="text-ink">${p.title}:</strong>
+            <span class="text-slate-600">"${p.text}"</span>
+          </div>
+          <button type="button" data-copy-idx="${p.n}"
+            class="no-print shrink-0 font-mono text-[8.5px] font-semibold uppercase tracking-wider px-2 py-1 rounded border border-slate-200 bg-slate-50 hover:bg-[#0B1220] hover:text-white text-ink transition">
+            Copy
+          </button>
+        </div>
+      `).join('');
+
+      list.querySelectorAll('button[data-copy-idx]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const item = PROMPTS.find(x => x.n === Number(btn.dataset.copyIdx));
+          if (item) window.copyText(item.text, `Copied #${item.n}: ${item.title}`);
+        });
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      renderPrompts();
+      document.getElementById('prompt-filter').addEventListener('input', e => renderPrompts(e.target.value));
+    });
+  </script>
+</body>
+</html>

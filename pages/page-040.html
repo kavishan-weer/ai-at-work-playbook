@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page 40 - 03.4 Summarise Long Email Chains · AI at Work</title>
+
+  <!-- Self-Hosted Fonts, Compiled Tailwind & Shared Styles (100% Offline Ready) -->
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/fonts.css" />
+  <link rel="stylesheet" href="../assets/css/tailwind.min.css" />
+  <link rel="stylesheet" href="../assets/css/ebook.css" />
+</head>
+<body data-page="40" data-section="MODULE 03 · 03.4 SUMMARISE LONG EMAIL CHAINS" class="studio-bg min-h-screen flex flex-col selection:bg-emerald-500/30 selection:text-emerald-900">
+
+  <!-- ==================== A4 PAGE 40: 03.4 — SUMMARISE LONG EMAIL CHAINS ==================== -->
+  <article id="a4-canvas" class="a4-sheet rounded-2xl overflow-hidden flex flex-col page-animate">
+
+    <!-- Shared Top Quick-Nav Bar -->
+    <div id="a4-top-nav"></div>
+
+    <!-- Main Content -->
+    <div class="flex-1 px-7 sm:px-10 py-6 flex flex-col gap-4">
+
+      <!-- Editorial Masthead -->
+      <div class="flex flex-wrap items-end justify-between gap-3 border-b border-slate-900/15 pb-3.5">
+        <div>
+          <span class="font-mono text-[9.5px] font-semibold uppercase tracking-[0.2em] text-sky-700">Module 03 · Lesson 03.4</span>
+          <h1 class="font-serif text-[28px] sm:text-[32px] font-medium text-ink tracking-[-0.02em] leading-[1.1] mt-0.5">
+            03.4 - Summarise Long Email Chains
+          </h1>
+          <p class="text-xs text-slate-600 mt-1 max-w-2xl leading-relaxed">
+            Returning from annual leave or getting CC'd into a 14-message reply-all thread is one of the fastest ways to lose half an hour. AI can distil a messy chain into what was decided, what is still unclear, and what you actually need to do.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-1.5 shrink-0 mb-0.5">
+          <span class="px-2.5 py-0.5 rounded-full text-[9.5px] font-medium bg-emerald-50 text-emerald-900 border border-emerald-200/80">All Roles</span>
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[9.5px] font-mono font-semibold bg-amber-50 text-amber-900 border border-amber-300/80 uppercase">
+            <span class="w-1.5 h-1.5 rounded-full bg-amber-600"></span>Safety Note
+          </span>
+        </div>
+      </div>
+
+      <!-- Step 1: Check Confidentiality First -->
+      <section>
+        <div class="flex items-baseline gap-2 mb-2">
+          <span class="font-serif italic text-base text-amber-700">Step 1</span>
+          <h2 class="font-sans text-[11px] font-bold uppercase tracking-[0.14em] text-ink">Check Confidentiality First</h2>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-[11.5px]">
+          <div class="editorial-card rounded-xl p-4 border-t-2 border-t-sky-600">
+            <div class="font-mono text-[9.5px] font-bold uppercase tracking-wider text-sky-800 mb-1.5">On Paid Microsoft 365 Copilot (in Outlook)</div>
+            <p class="text-slate-600 leading-relaxed">
+              Click <strong class="text-ink">Summary by Copilot</strong> (or <em>Summarize</em>) at the top of the email thread, Copilot scans the chain securely inside your company boundary and includes numbered citations linking back to each message.
+            </p>
+          </div>
+          <div class="editorial-card rounded-xl p-4 border-t-2 border-t-amber-500">
+            <div class="font-mono text-[9.5px] font-bold uppercase tracking-wider text-amber-900 mb-1.5">On Free Web Tools (ChatGPT, Claude, Free Copilot)</div>
+            <p class="text-slate-600 leading-relaxed">
+              Strip out client names, email signatures, phone numbers, and confidential figures before pasting or practise using our fictional threads first.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Step 2: Thread-Decoder Prompt -->
+      <section>
+        <div class="flex items-baseline gap-2 mb-2">
+          <span class="font-serif italic text-base text-emerald-700">Step 2</span>
+          <h2 class="font-sans text-[11px] font-bold uppercase tracking-[0.14em] text-ink">Run the Thread-Decoder Prompt</h2>
+        </div>
+
+        <div class="rounded-2xl bg-[#0B1220] text-slate-100 p-4 sm:p-5 border border-white/10 shadow-lg editorial-grain overflow-hidden">
+          <div class="relative z-10 flex flex-wrap items-center justify-between gap-2 mb-3 pb-2 border-b border-white/10">
+            <span class="font-mono text-[9.5px] uppercase tracking-[0.18em] text-emerald-400 font-semibold">Thread-Decoder Prompt · Click to Copy</span>
+            <button type="button" id="copy-thread-btn"
+              class="px-3.5 py-1.5 rounded-lg bg-white hover:bg-emerald-50 text-slate-950 font-mono text-[10px] font-semibold transition">
+              Copy Thread-Decoder Prompt
+            </button>
+          </div>
+          <div class="relative z-10 font-mono text-[10.5px] leading-[1.68] space-y-1.5 text-slate-200">
+            <p>Summarise the anonymised email thread below in clear workplace English. I have just been CC'd in and need to get up to speed in 30 seconds.</p>
+            <p class="text-emerald-300 font-semibold pt-0.5">Format the output into four exact sections:</p>
+            <ol class="list-decimal pl-4 space-y-1 text-slate-200">
+              <li><strong class="text-white">One-Sentence Summary:</strong> What this thread is actually about.</li>
+              <li><strong class="text-white">Confirmed Decisions:</strong> Only points everyone clearly agreed on.</li>
+              <li><strong class="text-white">Action Items:</strong> Table with columns Action | Owner | Deadline (write TBC if missing).</li>
+              <li><strong class="text-amber-300">Open Questions / Missing Context:</strong> Anything unresolved or contradicting earlier emails.</li>
+            </ol>
+            <p class="pt-0.5"><strong class="text-rose-300">Guardrail:</strong> Do not guess owners or deadlines that are not explicitly stated.</p>
+            <p class="text-slate-400">Email Thread: <span class="text-emerald-300">[Paste anonymised thread here]</span></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Section 4 Matters + Next CTA -->
+      <div class="mt-auto space-y-3">
+        <blockquote class="rounded-xl bg-emerald-50/70 border border-emerald-200/80 border-l-[3px] border-l-emerald-700 px-4 py-3.5">
+          <div class="font-mono text-[9px] font-semibold uppercase tracking-[0.18em] text-emerald-900 mb-1">Why Section 4 ("Open Questions") Matters</div>
+          <p class="text-[11.5px] text-ink leading-relaxed">
+            Most people only ask AI for a summary. Asking it to flag missing context and contradictions catches the exact trap where Person A thought the meeting was Tuesday and Person B booked Thursday.
+          </p>
+        </blockquote>
+
+        <div class="flex justify-end">
+          <a href="page-041.html"
+            class="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-xl bg-[#0B1220] hover:bg-slate-800 text-white font-semibold text-xs transition shadow-md">
+            <span>Next: Follow-Ups &amp; Polite Chasers</span>
+            <span class="font-mono text-emerald-400">→ P.41</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Shared Footer -->
+    <div id="a4-footer"></div>
+  </article>
+
+  <script src="../assets/js/manifest.js"></script>
+  <script src="../assets/js/shell.js"></script>
+  <script>
+    const THREAD_PROMPT = `Summarise the anonymised email thread below in clear workplace English. I have just been CC'd in and need to get up to speed in 30 seconds.
+Format the output into four exact sections:
+1. One-Sentence Summary: What this thread is actually about.
+2. Confirmed Decisions: Only points everyone clearly agreed on.
+3. Action Items: Table with columns Action | Owner | Deadline (write TBC if missing).
+4. Open Questions / Missing Context: Anything unresolved or contradicting earlier emails.
+Guardrail: Do not guess owners or deadlines that are not explicitly stated.
+Email Thread: [Paste anonymised thread here]`;
+
+    document.getElementById('copy-thread-btn').addEventListener('click', () => {
+      window.copyText(THREAD_PROMPT, 'Thread-Decoder Prompt copied!');
+    });
+  </script>
+</body>
+</html>

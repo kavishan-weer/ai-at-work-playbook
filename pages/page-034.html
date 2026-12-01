@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page 34 - 02.7 Build Reusable Prompt Templates · AI at Work</title>
+
+  <!-- Self-Hosted Fonts, Compiled Tailwind & Shared Styles (100% Offline Ready) -->
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/fonts.css" />
+  <link rel="stylesheet" href="../assets/css/tailwind.min.css" />
+  <link rel="stylesheet" href="../assets/css/ebook.css" />
+</head>
+<body data-page="34" data-section="MODULE 02 · 02.7 REUSABLE PROMPT TEMPLATES" class="studio-bg min-h-screen flex flex-col selection:bg-emerald-500/30 selection:text-emerald-900">
+
+  <!-- ==================== A4 PAGE 34: 02.7 — BUILD REUSABLE PROMPT TEMPLATES ==================== -->
+  <article id="a4-canvas" class="a4-sheet rounded-2xl overflow-hidden flex flex-col page-animate">
+
+    <!-- Shared Top Quick-Nav Bar -->
+    <div id="a4-top-nav"></div>
+
+    <!-- Main Content -->
+    <div class="flex-1 px-7 sm:px-10 py-6 flex flex-col gap-4">
+
+      <!-- Editorial Masthead -->
+      <div class="flex flex-wrap items-end justify-between gap-3 border-b border-slate-900/15 pb-3.5">
+        <div>
+          <span class="font-mono text-[9.5px] font-semibold uppercase tracking-[0.2em] text-emerald-700">Module 02 · Lesson 02.7</span>
+          <h1 class="font-serif text-[27px] sm:text-[31px] font-medium text-ink tracking-[-0.02em] leading-[1.1] mt-0.5">
+            02.7 - Build Reusable Prompt Templates
+          </h1>
+          <p class="text-xs text-slate-600 mt-1 max-w-2xl leading-relaxed">
+            If you write the same kind of email, summary, or status update every week, stop re-inventing the prompt from scratch. Turn your best prompts into reusable templates using <code class="font-mono text-[11px] bg-slate-100 px-1 rounded text-ink">[SQUARE BRACKETS]</code> for the parts that change.
+          </p>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0 mb-0.5">
+          <span class="px-2.5 py-0.5 rounded-full text-[9.5px] font-medium bg-emerald-50 text-emerald-900 border border-emerald-200/80">All Roles</span>
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[9.5px] font-mono font-semibold bg-emerald-50 text-emerald-900 border border-emerald-200/80 uppercase">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>Save
+          </span>
+        </div>
+      </div>
+
+      <!-- How [Bracket] Templates Work -->
+      <section>
+        <h2 class="font-sans text-[10.5px] font-bold uppercase tracking-[0.14em] text-ink mb-2">How [Bracket] Templates Work</h2>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-[10.5px]">
+          <div class="editorial-card rounded-xl p-3 border-t-2 border-t-slate-900">
+            <span class="font-serif italic text-base text-emerald-700 block mb-0.5">01</span>
+            <p class="text-slate-600 leading-snug">Write a great 4-Part Prompt once.</p>
+          </div>
+          <div class="editorial-card rounded-xl p-3 border-t-2 border-t-indigo-600">
+            <span class="font-serif italic text-base text-indigo-700 block mb-0.5">02</span>
+            <p class="text-slate-600 leading-snug">Replace specific names, dates, and raw notes with <code class="font-mono text-[9.5px] text-ink">[PLACEHOLDERS]</code>.</p>
+          </div>
+          <div class="editorial-card rounded-xl p-3 border-t-2 border-t-amber-500">
+            <span class="font-serif italic text-base text-amber-700 block mb-0.5">03</span>
+            <p class="text-slate-600 leading-snug">Save in Word, OneNote, Sticky Note, or the Companion Site Library.</p>
+          </div>
+          <div class="editorial-card rounded-xl p-3 border-t-2 border-t-emerald-600">
+            <span class="font-serif italic text-base text-emerald-700 block mb-0.5">04</span>
+            <p class="text-slate-600 leading-snug">Next week: copy, paste, fill in the brackets in 15 seconds, and hit Enter.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Template 1 -->
+      <section class="rounded-2xl bg-[#0B1220] text-slate-100 p-4 sm:p-5 border border-white/10 shadow-lg editorial-grain overflow-hidden">
+        <div class="relative z-10 flex flex-wrap items-center justify-between gap-2 mb-3 pb-2 border-b border-white/10">
+          <div>
+            <span class="font-mono text-[9.5px] uppercase tracking-[0.18em] text-emerald-400 font-semibold block">Template 1 · Operations / Admin</span>
+            <h3 class="font-serif text-[16.5px] font-medium text-white">Weekly Status Update Email</h3>
+          </div>
+          <button type="button" id="copy-t1-btn"
+            class="px-3.5 py-1.5 rounded-lg bg-white hover:bg-emerald-50 text-slate-950 font-mono text-[10px] font-semibold transition">
+            Copy Template 1
+          </button>
+        </div>
+        <div class="relative z-10 font-mono text-[10.5px] leading-[1.68] space-y-1.5 text-slate-200">
+          <p>Draft a concise Friday status update email in clear workplace English for <span class="px-1 rounded bg-emerald-500/20 text-emerald-300">[Manager / Team Name]</span>.</p>
+          <p><strong class="text-white">Completed this week:</strong> <span class="px-1 rounded bg-indigo-500/25 text-indigo-200">[Paste 3–4 rough bullets]</span></p>
+          <p><strong class="text-white">In progress / Blockers:</strong> <span class="px-1 rounded bg-indigo-500/25 text-indigo-200">[Paste 1–2 bullets]</span></p>
+          <p><strong class="text-white">Priorities for Monday:</strong> <span class="px-1 rounded bg-indigo-500/25 text-indigo-200">[Paste 2–3 bullets]</span></p>
+          <p><strong class="text-amber-300">Format:</strong> 3 short headed sections with bullet points. Keep under 160 words, practical tone, and do not invent progress or deadlines.</p>
+        </div>
+      </section>
+
+      <!-- Template 2 -->
+      <section class="rounded-2xl bg-[#0B1220] text-slate-100 p-4 sm:p-5 border border-white/10 shadow-lg editorial-grain overflow-hidden">
+        <div class="relative z-10 flex flex-wrap items-center justify-between gap-2 mb-3 pb-2 border-b border-white/10">
+          <div>
+            <span class="font-mono text-[9.5px] uppercase tracking-[0.18em] text-indigo-300 font-semibold block">Template 2 · All Roles</span>
+            <h3 class="font-serif text-[16.5px] font-medium text-white">Plain-English Document Rewriter</h3>
+          </div>
+          <button type="button" id="copy-t2-btn"
+            class="px-3.5 py-1.5 rounded-lg bg-white hover:bg-emerald-50 text-slate-950 font-mono text-[10px] font-semibold transition">
+            Copy Template 2
+          </button>
+        </div>
+        <div class="relative z-10 font-mono text-[10.5px] leading-[1.68] space-y-1.5 text-slate-200">
+          <p>Rewrite the anonymised text below into clear, plain workplace English for <span class="px-1 rounded bg-emerald-500/20 text-emerald-300">[Target Audience, e.g., new staff / external clients]</span>.</p>
+          <p><strong class="text-amber-300">Requirements:</strong> Keep every factual detail, financial figure, and date unchanged. Remove jargon and cut unnecessary words by at least 25%.</p>
+          <p><strong class="text-white">Format:</strong> Short paragraphs (max 3 sentences) with clear subheadings.</p>
+          <p>Text: <span class="px-1 rounded bg-indigo-500/25 text-indigo-200">[Paste anonymised text here]</span></p>
+        </div>
+      </section>
+
+      <!-- Bottom CTA -->
+      <div class="mt-auto flex justify-end pt-1">
+        <a href="page-035.html"
+          class="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-xl bg-[#0B1220] hover:bg-slate-800 text-white font-semibold text-xs transition shadow-md">
+          <span>Build Your Own Templates</span>
+          <span class="font-mono text-emerald-400">→ P.35</span>
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Shared Footer -->
+    <div id="a4-footer"></div>
+  </article>
+
+  <script src="../assets/js/manifest.js"></script>
+  <script src="../assets/js/shell.js"></script>
+  <script>
+    const T1 = `Draft a concise Friday status update email in clear workplace English for [Manager / Team Name].
+Completed this week: [Paste 3–4 rough bullets]
+In progress / Blockers: [Paste 1–2 bullets]
+Priorities for Monday: [Paste 2–3 bullets]
+Format: 3 short headed sections with bullet points. Keep under 160 words, practical tone, and do not invent progress or deadlines.`;
+
+    const T2 = `Rewrite the anonymised text below into clear, plain workplace English for [Target Audience, e.g., new staff / external clients].
+Requirements: Keep every factual detail, financial figure, and date unchanged. Remove jargon and cut unnecessary words by at least 25%.
+Format: Short paragraphs (max 3 sentences) with clear subheadings.
+Text: [Paste anonymised text here]`;
+
+    document.getElementById('copy-t1-btn').addEventListener('click', () => window.copyText(T1, 'Template 1 copied to clipboard!'));
+    document.getElementById('copy-t2-btn').addEventListener('click', () => window.copyText(T2, 'Template 2 copied to clipboard!'));
+  </script>
+</body>
+</html>

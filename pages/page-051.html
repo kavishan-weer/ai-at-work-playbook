@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page 51 - 04.4 The "Formula Doctor" Error Guide · AI at Work</title>
+
+  <!-- Self-Hosted Fonts, Compiled Tailwind & Shared Styles (100% Offline Ready) -->
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/fonts.css" />
+  <link rel="stylesheet" href="../assets/css/tailwind.min.css" />
+  <link rel="stylesheet" href="../assets/css/ebook.css" />
+</head>
+<body data-page="51" data-section="MODULE 04 · 04.4 THE FORMULA DOCTOR" class="studio-bg min-h-screen flex flex-col selection:bg-emerald-500/30 selection:text-emerald-900">
+
+  <!-- ==================== A4 PAGE 51: 04.4 — THE FORMULA DOCTOR ERROR GUIDE ==================== -->
+  <article id="a4-canvas" class="a4-sheet rounded-2xl overflow-hidden flex flex-col page-animate">
+
+    <!-- Shared Top Quick-Nav Bar -->
+    <div id="a4-top-nav"></div>
+
+    <!-- Main Content -->
+    <div class="flex-1 px-7 sm:px-10 py-6 flex flex-col gap-4">
+
+      <!-- Editorial Masthead -->
+      <div class="flex flex-wrap items-end justify-between gap-3 border-b border-slate-900/15 pb-3.5">
+        <div>
+          <span class="font-mono text-[9.5px] font-semibold uppercase tracking-[0.2em] text-rose-700">Module 04 · Lesson 04.4 · Diagnostic Reference</span>
+          <h1 class="font-serif text-[28px] sm:text-[32px] font-medium text-ink tracking-[-0.02em] leading-[1.1] mt-0.5">
+            04.4 - The "Formula Doctor" Error Guide
+          </h1>
+          <p class="text-xs text-slate-600 mt-1 max-w-2xl leading-relaxed">
+            When Excel throws a <code class="font-mono text-[11px] text-rose-700 font-bold">#</code> error, do not panic. Match the code below, then paste either the broken formula or a tightly cropped screenshot of the error into AI.
+          </p>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0 mb-0.5">
+          <span class="px-2.5 py-0.5 rounded-full text-[9.5px] font-medium bg-emerald-50 text-emerald-900 border border-emerald-200/80">All Roles</span>
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[9.5px] font-mono font-semibold bg-emerald-50 text-emerald-900 border border-emerald-200/80 uppercase">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>Save · Desk Ref
+          </span>
+        </div>
+      </div>
+
+      <!-- The 5 Most Common Excel Errors Decoded -->
+      <section>
+        <h2 class="font-sans text-[11px] font-bold uppercase tracking-[0.14em] text-ink mb-2">The 5 Most Common Excel Errors Decoded</h2>
+        <div class="editorial-card rounded-xl overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse text-[11px]">
+              <thead>
+                <tr class="bg-[#0B1220] text-slate-200 font-mono text-[8.5px] uppercase tracking-[0.15em]">
+                  <th class="py-2.5 px-3.5 w-24 font-medium text-rose-300">Error Code</th>
+                  <th class="py-2.5 px-3 w-[34%] font-medium">What It Actually Means</th>
+                  <th class="py-2.5 px-3.5 font-medium">Most Common Office Cause</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100 leading-snug">
+                <tr>
+                  <td class="py-2.5 px-3.5 align-top"><span class="font-mono text-[10.5px] font-bold px-2 py-0.5 rounded bg-rose-100 text-rose-800">#N/A</span></td>
+                  <td class="py-2.5 px-3 font-medium text-ink align-top">"I looked for this value and couldn't find it."</td>
+                  <td class="py-2.5 px-3.5 text-slate-600 align-top">Extra trailing space ("London " vs "London"), typo, or number stored as text in XLOOKUP/VLOOKUP.</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 px-3.5 align-top"><span class="font-mono text-[10.5px] font-bold px-2 py-0.5 rounded bg-rose-100 text-rose-800">#VALUE!</span></td>
+                  <td class="py-2.5 px-3 font-medium text-ink align-top">"You asked me to do maths on text."</td>
+                  <td class="py-2.5 px-3.5 text-slate-600 align-top">Trying to add or multiply a cell containing "TBC", "$ 120" or "€ 120" typed as text, or a stray space.</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 px-3.5 align-top"><span class="font-mono text-[10.5px] font-bold px-2 py-0.5 rounded bg-rose-100 text-rose-800">#REF!</span></td>
+                  <td class="py-2.5 px-3 font-medium text-ink align-top">"A cell or column I relied on was deleted."</td>
+                  <td class="py-2.5 px-3.5 text-slate-600 align-top">Someone deleted a row, column, or tab that the formula was pointing to.</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 px-3.5 align-top"><span class="font-mono text-[10.5px] font-bold px-2 py-0.5 rounded bg-rose-100 text-rose-800">#DIV/0!</span></td>
+                  <td class="py-2.5 px-3 font-medium text-ink align-top">"You tried to divide by zero (or a blank cell)."</td>
+                  <td class="py-2.5 px-3.5 text-slate-600 align-top">Calculating margin or % change when last month's sales cell is 0 or empty.</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 px-3.5 align-top"><span class="font-mono text-[10.5px] font-bold px-2 py-0.5 rounded bg-rose-100 text-rose-800">#NAME?</span></td>
+                  <td class="py-2.5 px-3 font-medium text-ink align-top">"I don't recognise that function or word."</td>
+                  <td class="py-2.5 px-3.5 text-slate-600 align-top">Misspelled function (<code class="font-mono text-[10px]">=VLOOKP</code>), missing quotation marks around text, or using XLOOKUP in an older Excel version.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- The Formula Doctor Fix Prompt -->
+      <section class="rounded-2xl bg-[#0B1220] text-slate-100 p-4 sm:p-5 border border-white/10 shadow-lg editorial-grain overflow-hidden">
+        <div class="relative z-10 flex flex-wrap items-center justify-between gap-2 mb-2.5 pb-2 border-b border-white/10">
+          <span class="font-mono text-[9.5px] uppercase tracking-[0.18em] text-emerald-400 font-semibold">The "Formula Doctor" Fix Prompt</span>
+          <button type="button" id="copy-doctor-btn"
+            class="px-3.5 py-1 rounded-lg bg-white hover:bg-emerald-50 text-slate-950 font-mono text-[10px] font-semibold transition">
+            Copy Formula Doctor Prompt
+          </button>
+        </div>
+        <div class="relative z-10 font-mono text-[10.5px] leading-[1.65] space-y-1 text-slate-200">
+          <p>My Excel formula is returning <span class="px-1 rounded bg-rose-500/25 text-rose-200">[#N/A / #VALUE! / #REF! / #DIV/0! / #NAME?]</span>.</p>
+          <p><strong class="text-white">My formula:</strong> <span class="px-1 rounded bg-white/10">[Paste broken formula here]</span></p>
+          <p><strong class="text-white">What I am trying to calculate:</strong> <span class="px-1 rounded bg-white/10">[One-sentence goal]</span></p>
+          <p><strong class="text-white">Sample data in the referenced cells:</strong> <span class="px-1 rounded bg-white/10">[e.g., A2 is "GL-104", B2 is "$450"]</span></p>
+          <p class="text-emerald-300">Tell me the top 2 likely causes in plain English and give me a corrected formula (wrapped in IFERROR only if appropriate—don't hide real mistakes).</p>
+        </div>
+      </section>
+
+      <!-- Shortcuts & Copilot Tip + Next CTA -->
+      <div class="mt-auto space-y-2.5">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-[10.5px]">
+          <div class="editorial-card rounded-xl p-3 border-l-2 border-l-indigo-600 text-slate-600 leading-snug">
+            <strong class="text-ink block mb-0.5">Fast Screenshot Shortcut</strong>
+            Windows <kbd class="font-mono text-[9.5px] bg-slate-100 border border-slate-200 px-1 rounded">Win + Shift + S</kbd> · Mac <kbd class="font-mono text-[9.5px] bg-slate-100 border border-slate-200 px-1 rounded">Cmd + Shift + 4</kbd>. Crop just the formula bar and 3–4 anonymised rows, then paste with <em>"Why is this returning #N/A?"</em>
+          </div>
+          <div class="editorial-card rounded-xl p-3 border-l-2 border-l-sky-600 text-slate-600 leading-snug">
+            <strong class="text-ink block mb-0.5">M365 Copilot Tip</strong>
+            On newer Excel for Windows builds, descriptive error cards also offer a built-in <strong>Fix this error</strong> button to diagnose and repair supported formula errors directly.
+          </div>
+        </div>
+
+        <div class="flex justify-end">
+          <a href="page-052.html"
+            class="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-xl bg-[#0B1220] hover:bg-slate-800 text-white font-semibold text-xs transition shadow-md">
+            <span>Next: Clean Messy Data</span>
+            <span class="font-mono text-emerald-400">→ P.52</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Shared Footer -->
+    <div id="a4-footer"></div>
+  </article>
+
+  <script src="../assets/js/manifest.js"></script>
+  <script src="../assets/js/shell.js"></script>
+  <script>
+    const DOCTOR_PROMPT = `My Excel formula is returning [#N/A / #VALUE! / #REF! / #DIV/0! / #NAME?].
+My formula: [Paste broken formula here]
+What I am trying to calculate: [One-sentence goal]
+Sample data in the referenced cells: [e.g., A2 is "GL-104", B2 is "$450"]
+Tell me the top 2 likely causes in plain English and give me a corrected formula (wrapped in IFERROR only if appropriate—don't hide real mistakes).`;
+
+    document.getElementById('copy-doctor-btn').addEventListener('click', () => {
+      window.copyText(DOCTOR_PROMPT, 'Formula Doctor Prompt copied!');
+    });
+  </script>
+</body>
+</html>

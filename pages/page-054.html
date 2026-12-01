@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page 54 - 04.7 Turn Numbers Into Charts · AI at Work</title>
+
+  <!-- Self-Hosted Fonts, Compiled Tailwind & Shared Styles (100% Offline Ready) -->
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/fonts.css" />
+  <link rel="stylesheet" href="../assets/css/tailwind.min.css" />
+  <link rel="stylesheet" href="../assets/css/ebook.css" />
+</head>
+<body data-page="54" data-section="MODULE 04 · 04.7 TURN NUMBERS INTO CHARTS" class="studio-bg min-h-screen flex flex-col selection:bg-emerald-500/30 selection:text-emerald-900">
+
+  <!-- ==================== A4 PAGE 54: 04.7 — TURN NUMBERS INTO CHARTS ==================== -->
+  <article id="a4-canvas" class="a4-sheet rounded-2xl overflow-hidden flex flex-col page-animate">
+
+    <!-- Shared Top Quick-Nav Bar -->
+    <div id="a4-top-nav"></div>
+
+    <!-- Main Content -->
+    <div class="flex-1 px-7 sm:px-10 py-6 flex flex-col gap-5">
+
+      <!-- Editorial Masthead -->
+      <div class="flex flex-wrap items-end justify-between gap-3 border-b border-slate-900/15 pb-3.5">
+        <div>
+          <span class="font-mono text-[9.5px] font-semibold uppercase tracking-[0.2em] text-amber-700">Module 04 · Lesson 04.7 · Part 1</span>
+          <h1 class="font-serif text-[27px] sm:text-[31px] font-medium text-ink tracking-[-0.02em] leading-[1.1] mt-0.5">
+            04.7 - Turn Numbers Into Charts
+          </h1>
+          <p class="text-xs text-slate-600 mt-1 max-w-2xl leading-relaxed">
+            A wall of 60 spreadsheet cells makes managers glaze over. The right chart tells the story in three seconds and the wrong chart (like a 12-slice 3D pie chart) confuses everyone.
+          </p>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0 mb-0.5">
+          <span class="px-2.5 py-0.5 rounded-full text-[9.5px] font-medium bg-sky-50 text-sky-900 border border-sky-200/80">Operations &amp; Client-Facing</span>
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[9.5px] font-mono font-semibold bg-emerald-50 text-emerald-900 border border-emerald-200/80 uppercase">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>Save · Desk Ref
+          </span>
+        </div>
+      </div>
+
+      <!-- The 5-Second Chart Picker -->
+      <section>
+        <h2 class="font-sans text-[11px] font-bold uppercase tracking-[0.14em] text-ink mb-2">The 5-Second Chart Picker</h2>
+        <div class="editorial-card rounded-xl overflow-hidden">
+          <table class="w-full text-left border-collapse text-[11px]">
+            <thead>
+              <tr class="bg-[#0B1220] text-slate-200 font-mono text-[8.5px] uppercase tracking-[0.15em]">
+                <th class="py-2.5 px-3.5 w-[40%] font-medium">What Your Data Shows</th>
+                <th class="py-2.5 px-3 w-[34%] font-medium text-emerald-300">Best Excel Chart</th>
+                <th class="py-2.5 px-3.5 font-medium text-rose-300">Avoid</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100 leading-snug">
+              <tr>
+                <td class="py-3 px-3.5 font-medium text-ink">Change over time (Jan–Dec monthly sales)</td>
+                <td class="py-3 px-3 font-semibold text-emerald-900 bg-emerald-50/25">Line Chart (or Column Chart)</td>
+                <td class="py-3 px-3.5 text-rose-800/90">Pie chart</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-3.5 font-medium text-ink">Comparing categories (New York vs. Dublin vs. Singapore)</td>
+                <td class="py-3 px-3 font-semibold text-emerald-900 bg-emerald-50/25">Clustered Bar / Column Chart</td>
+                <td class="py-3 px-3.5 text-rose-800/90">Scatter plot</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-3.5 font-medium text-ink">Share of a whole (3–5 clear segments adding to 100%)</td>
+                <td class="py-3 px-3 font-semibold text-emerald-900 bg-emerald-50/25">Pie / Donut Chart (or 100% Stacked Bar)</td>
+                <td class="py-3 px-3.5 text-rose-800/90">Pie charts with 7+ tiny slices</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-3.5 font-medium text-ink">Breakdown over time (Monthly sales split by region)</td>
+                <td class="py-3 px-3 font-semibold text-emerald-900 bg-emerald-50/25">Stacked Column Chart</td>
+                <td class="py-3 px-3.5 text-rose-800/90">Unlabelled cluttered lines</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- The Chart-Builder Prompt -->
+      <section class="rounded-2xl bg-[#0B1220] text-slate-100 p-4 sm:p-5 border border-white/10 shadow-lg editorial-grain overflow-hidden">
+        <div class="relative z-10 flex flex-wrap items-center justify-between gap-2 mb-3 pb-2 border-b border-white/10">
+          <span class="font-mono text-[9.5px] uppercase tracking-[0.18em] text-emerald-400 font-semibold">The Chart-Builder Prompt</span>
+          <button type="button" id="copy-chart-btn"
+            class="px-3.5 py-1.5 rounded-lg bg-white hover:bg-emerald-50 text-slate-950 font-mono text-[10px] font-semibold transition">
+            Copy Chart-Builder Prompt
+          </button>
+        </div>
+        <div class="relative z-10 font-mono text-[10.5px] leading-[1.68] space-y-1.5 text-slate-200">
+          <p>I want to visualise the Excel table below for a 1-page management update.</p>
+          <p><strong class="text-emerald-300">Columns:</strong> <span class="px-1 rounded bg-white/10">[e.g., Month (Jul–Sep) across Columns B–D, Regions (New York, Dublin, Singapore) in Rows 2–4]</span></p>
+          <p><strong class="text-sky-300">Audience:</strong> Senior leadership who want to see regional performance at a glance.</p>
+          <ol class="list-decimal pl-4 space-y-1 text-slate-200">
+            <li>Recommend the single best Excel chart type and explain why in one sentence.</li>
+            <li>Give me exact step-by-step clicks to insert and tidy it in Microsoft 365 Excel (including a clear, insight-led chart title).</li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Pro Tip for Better Titles + Next CTA -->
+      <div class="mt-auto space-y-3">
+        <blockquote class="rounded-xl bg-amber-50/75 border border-amber-200/80 border-l-[3px] border-l-amber-600 px-4 py-3.5">
+          <div class="font-mono text-[9px] font-semibold uppercase tracking-[0.18em] text-amber-900 mb-1">Pro Tip for Better Chart Titles</div>
+          <p class="text-[12px] text-ink leading-relaxed">
+            Replace lazy titles like <em>"Q3 Sales Chart"</em> with an insight title such as: <strong class="font-serif italic text-[14px]">"September Rebound Lifts Q3 Sales to $227k - New York Leads at 56%."</strong>
+          </p>
+        </blockquote>
+
+        <div class="flex justify-end">
+          <a href="page-055.html"
+            class="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-xl bg-[#0B1220] hover:bg-slate-800 text-white font-semibold text-xs transition shadow-md">
+            <span>Next: Write Plain-English Data Summaries</span>
+            <span class="font-mono text-emerald-400">→ P.55</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Shared Footer -->
+    <div id="a4-footer"></div>
+  </article>
+
+  <script src="../assets/js/manifest.js"></script>
+  <script src="../assets/js/shell.js"></script>
+  <script>
+    const CHART_PROMPT = `I want to visualise the Excel table below for a 1-page management update.
+Columns: [e.g., Month (Jul–Sep) across Columns B–D, Regions (New York, Dublin, Singapore) in Rows 2–4]
+Audience: Senior leadership who want to see regional performance at a glance.
+1. Recommend the single best Excel chart type and explain why in one sentence.
+2. Give me exact step-by-step clicks to insert and tidy it in Microsoft 365 Excel (including a clear, insight-led chart title).`;
+
+    document.getElementById('copy-chart-btn').addEventListener('click', () => {
+      window.copyText(CHART_PROMPT, 'Chart-Builder Prompt copied!');
+    });
+  </script>
+</body>
+</html>
